@@ -135,12 +135,9 @@
 	Adjustment Properties	色調補正のプロパティ
 	Adjustment visible	色調補正を表示
 	Adobe	Adobe
-	Adobe Every-line Composer	Adobe 全行コンポーザー
-	Adobe PDF Presets…	Adobe PDF プリセット…
 	Adobe rgb	Adobe RGB
 	Adobe RGB (1998)	Adobe RGB (1998)
 	Adobe RGB (1998) compatible	Adobe RGB (1998) 互換
-	Adobe Single-line Composer	Adobe 1 行コンポーザー
 	Advanced Blending	高度な合成
 	Advanced Controls	詳細コントロール
 	Adwaita	Adwaita
@@ -294,6 +291,7 @@ cameraRaw	Amount	適用量
 	Avoid Widows/Orphans	ウィドウ/オーファンを回避
 	Background (Default)	背景（既定）
 	Background (default)	背景（既定）
+	Background (default):	背景 (既定):
 	Background Contents	背景の内容
 	Background Eraser	背景消しゴム
 	Background Eraser Tool	背景消しゴムツール
@@ -430,14 +428,6 @@ fontWeight	Bold	太字
 	Camera Data	カメラデータ
 	Camera Make	カメラのメーカー
 	Camera Model	カメラのモデル
-	Camera Raw	Camera Raw
-	Camera Raw ({name})	Camera Raw ({name})
-	Camera Raw Defaults	Camera Raw の既定値
-	Camera Raw Filter	Camera Raw フィルター
-	Camera Raw Filter ({layer})	Camera Raw フィルター ({layer})
-	Camera Raw Filter…	Camera Raw フィルター…
-	Camera Raw isn't open	Camera Raw は開いていません
-	Camera Raw…	Camera Raw…
 	Cancel (Esc)	キャンセル(Esc)
 	Cancel any current edits (Esc)	現在の編集をキャンセル(Esc)
 	Cancel current crop operation  (Esc)	現在の切り抜きをキャンセル(Esc)
@@ -510,6 +500,7 @@ fontWeight	Bold	太字
 	Clear	消去
 	Clear All	すべて消去
 	Clear Amount	クリアの量
+	Clear aspect ratio values	アスペクト比の値をクリア
 	Clear Brush Controls	ブラシのコントロールを消去
 	Clear Brush Strokes	ブラシストロークを消去
 	Clear Canvas Guides	カンバスガイドを消去
@@ -664,6 +655,7 @@ cameraRaw	Color	カラー
 	Contact Sheet II…	コンタクトシート II…
 	Content-Aware	コンテンツに応じる
 	Content-Aware Fill	コンテンツに応じた塗りつぶし
+	Content-aware fill	コンテンツに応じた塗りつぶし
 	Content-Aware Fill needs a selection on a pixel layer	コンテンツに応じた塗りつぶしには、ピクセルレイヤー上の選択範囲が必要です
 	Content-Aware Fill…	コンテンツに応じた塗りつぶし…
 	Content-Aware Move	コンテンツに応じた移動
@@ -868,6 +860,7 @@ cameraRaw	Color	カラー
 cameraData	Date Taken	撮影日時
 	DateTime Original	撮影日時
 	Day For Night	デイ・フォー・ナイト
+	DDS Import	DDS インポート
 	DDS Options	DDS オプション
 	De-Interlace…	インターレース解除…
 	Decontaminate	混入を除去
@@ -953,6 +946,7 @@ cameraData	Date Taken	撮影日時
 	Detail	ディテール
 	Detailed	詳細
 	Detect Faces	顔を検出
+	Determines if pixel data outside the crop box is retained or deleted	切り抜き枠の外側のピクセルを保持するか削除するかを指定
 	Developing {name}	{name} を現像中
 	Diagonal (Descending)	斜め (下降)
 	Diamond	ダイヤモンド形
@@ -979,6 +973,7 @@ cameraData	Date Taken	撮影日時
 	Display P3	Display P3
 	Display p3	Display P3
 	Display Text	表示テキスト
+	Displays pop-up help for the fill methods	塗りつぶし方法のポップアップヘルプを表示
 	Dissolve	ディザ合成
 	Dissolve is approximated: it blends without Photoshop's dither.	ディザ合成は近似です。Photoshop のディザなしでブレンドします。
 	Distortion	ゆがみ
@@ -1199,10 +1194,12 @@ cameraData	F-Stop	絞り値
 	Fill Light	フィルライト
 	Fill new type layers with placeholder	新規文字レイヤーにプレースホルダーを入れる
 	Fill Opacity	塗りの不透明度
+	Fill options	塗りつぶしオプション
 	Fill Path	パスを塗りつぶし
 	Fill path with foreground color	パスを描画色で塗りつぶす
 	Fill Screen	画面いっぱいに表示
 	Fill Settings	塗りつぶし設定
+	Fill the expanded area with your background color or transparent pixels	拡張領域を背景色または透明ピクセルで塗りつぶす
 	Fill with {mode}-neutral color (50% gray)	{mode} の中間色で塗りつぶす (50% グレー)
 	Fill with {mode}-neutral color (black)	{mode} の中間色で塗りつぶす (黒)
 	Fill with {mode}-neutral color (white)	{mode} の中間色で塗りつぶす (白)
@@ -1260,6 +1257,7 @@ cameraData	F-Stop	絞り値
 	Flip Canvas Vertical	カンバスを垂直方向に反転
 	Flip Horizontal	水平方向に反転
 	Flip Vertical	垂直方向に反転
+	Flip vertically	垂直に反転
 	Flip X	X 反転
 	Flip X Jitter	X 反転のジッター
 	Flip Y	Y 反転
@@ -1492,6 +1490,7 @@ cameraData	Focal Length (35 mm)	焦点距離 (35 mm 換算)
 	Horizontal Type Mask Tool	横書き文字マスクツール
 	Horizontal Type Tool	横書き文字ツール
 	Hotspot	ホットスポット
+	How expanded crop area gets filled	拡張された切り抜き領域の塗りつぶし方法
 	How often fastening points are placed by themselves	固定ポイントが自動で置かれる頻度
 	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	カメラのカラーフィルター配列をどのように補間するか。ファイルを開くときに適用されます。プレビューは開いたときの方式で表示されます。
 	Hsb	HSB
@@ -1514,6 +1513,7 @@ cameraData	Focal Length (35 mm)	焦点距離 (35 mm 換算)
 	Ignore exif profile tag	EXIF のプロファイルタグを無視
 	Image Assets	画像アセット
 	Image Balance	画像のバランス
+	Image Compression	画像圧縮
 	image file path	画像ファイルのパス
 	Image interpolation	画像の補間方法
 	Image Options	画像オプション
@@ -1773,9 +1773,10 @@ cameraRaw	Lights	明部
 	Load settings from a Camera Raw .xmp file	Camera Raw の .xmp ファイルから設定を読み込む
 	Load Settings…	設定を読み込み…
 	Load the brush after each stroke	ストロークごとにブラシに補充
-	Loaded Camera Raw settings from {file}	{file} から Camera Raw の設定を読み込みました
-	Loaded Camera Raw settings from {file} ({n} not supported)	{file} から Camera Raw の設定を読み込みました（未対応: {n}）
+	Load transparency as alpha channel	透明部分をアルファチャンネルとして読み込む
 	Loaded contours from {file}	{file} からカーブを読み込みました
+	Loaded RAW Develop settings from {file}	{file} から RAW現像 の設定を読み込みました
+	Loaded RAW Develop settings from {file} ({n} not supported)	{file} から RAW現像 の設定を読み込みました（未対応: {n}）
 @plural	Loaded {n} action from {file}|Loaded {n} actions from {file}	{file} からアクション {n} 個を読み込みました
 	Loading fonts…	フォントを読み込み中…
 	Load…	読み込み…
@@ -1810,6 +1811,7 @@ cameraRaw	Lights	明部
 	Luminance Smoothness	輝度の滑らかさ
 	Lut	LUT
 	LUT folder	LUT フォルダー
+	LZW	LZW
 	Mac Crisp	Mac クリスプ
 	Mac LCD	Mac LCD
 	Mac OS	Mac OS
@@ -1912,6 +1914,7 @@ fontWeight	Medium	中間
 	Minimum Diameter	最小の直径
 	Minimum Roundness	最小の真円率
 	Minimum…	最小値…
+	Mipmaps as separate layers	ミップマップを個別のレイヤーとして
 	Missing delete command	削除コマンドがありません
 	Missing glyph protection	字形欠落の保護
 	Missing Profiles: Ask When Opening	プロファイルなし: 開くときに確認
@@ -1949,6 +1952,8 @@ cameraData	Model	モデル
 	Move to	移動先
 	Move to New Window	新規ウィンドウに移動
 	Move Tool	移動ツール
+	Move Toolbar to the Left	ツールバーを左へ移動
+	Move Toolbar to the Right	ツールバーを右へ移動
 	Movie Prime	ムービープライム
 	Multichannel	マルチチャンネル
 	Multiple Flames Along Path	パスに沿った複数の炎
@@ -2103,11 +2108,12 @@ cameraData	Model	モデル
 	Open As	形式を指定して開く
 	Open as smart object	スマートオブジェクトとして開く
 	Open As…	形式を指定して開く…
+	Open cancelled	開くのをキャンセルしました
 	Open color-less EXR as ACEScg	色空間のないEXRをACEScgとして開く
 	Open documents as tabs	ドキュメントをタブで開く
 	Open Document…	開く…
 	Open EXR Parts…	EXRパートを開く…
-	Open in camera raw	Camera Raw で開く
+	Open failed: {error}	開くのに失敗しました: {error}
 	Open paths use centered strokes	開いたパスの線は中央に配置されます
 	open source	オープンソース
 	Open the release page to choose an installer for your system.	リリースページでお使いのシステム用のインストーラーを選択してください。
@@ -2394,8 +2400,16 @@ cameraData	Model	モデル
 	Rate	速度
 	Ratio	縦横比
 	Raw Data	Raw データ
+	RAW Defaults	RAWの既定値
 	Raw Defaults	RAW の既定値
+	RAW Defaults…	RAWの既定値…
 	Raw Defaults…	RAW の既定値…
+	RAW Develop	RAW現像
+	RAW Develop ({name})	RAW現像 ({name})
+	RAW Develop Filter	RAW現像 フィルター
+	RAW Develop Filter ({layer})	RAW現像 フィルター ({layer})
+	RAW Develop Filter…	RAW現像 フィルター…
+	RAW Develop isn't open	RAW現像 は開いていません
 	Reading	読み取り
 	Reading…	読み込み中…
 	Real-Time Refinement	リアルタイム調整
@@ -2501,6 +2515,7 @@ fontWeight	Regular	標準
 	Reset Section	セクションをリセット
 	Reset Swatches	スウォッチを初期化
 	Reset the brush to the defaults	ブラシを既定に戻す
+	Reset the crop box, image rotation, and aspect ratio settings	切り抜き枠、画像の回転、アスペクト比をリセット
 	Reset to Default	既定値に戻す
 	Reset to defaults	既定に戻す
 	Reset Tool	ツールをリセット
@@ -2560,6 +2575,8 @@ fontWeight	Regular	標準
 	Rotate Auto	回転 (自動)
 	Rotate Fixed	回転 (固定)
 	Rotate View	表示を回転
+	Rotate View Left	表示を左に回転
+	Rotate View Right	表示を右に回転
 	Rotate View Tool	表示回転ツール
 	Rotate view with trackpad	トラックパッドでビューを回転
 	Rotation Adaptation	回転への適応
@@ -2576,6 +2593,7 @@ fontWeight	Regular	標準
 	Same folder	同じフォルダー
 	Sample a pixel anywhere on the screen	画面上の任意のピクセルから色を取得
 	Sample All Layers	すべてのレイヤーをサンプル
+	Sample content from part of the image and use it to fill a small area	画像の一部から内容をサンプリングして小さな領域を塗りつぶす
 	Sample Size:	サンプルサイズ:
 	Sample:	サンプル:
 	Sample: foreground color	サンプル: 描画色
@@ -2606,6 +2624,7 @@ fontWeight	Regular	標準
 	Save for Web (Legacy)…	Web 用に保存 (従来方式)…
 	Save Full-Size Composite in .pcraft Files	.pcraftファイルにフルサイズの合成画像を保存
 	Save HTML and Images	HTML と画像を保存
+	Save Image Pyramid	画像ピラミッドを保存
 	Save in background	バックグラウンドで保存
 	Save Path	パスを保存
 	Save Pixel Aspect Ratio	ピクセル縦横比を保存
@@ -2617,10 +2636,11 @@ fontWeight	Regular	標準
 	Save these settings as a Camera Raw .xmp file	この設定を Camera Raw の .xmp ファイルとして保存
 	Save these shortcuts as a .kys file	これらのショートカットを .kys ファイルとして保存
 	Save these shortcuts as a new set	これらのショートカットを新規セットとして保存
-	Saved Camera Raw settings to {file}	Camera Raw の設定を {file} に保存しました
+	Save Transparency	透明部分を保存
 	Saved contours to {file}	カーブを {file} に保存しました
 @plural	Saved for Web: {n} file|Saved for Web: {n} files	Web 用に保存: {n} ファイル
 	Saved Multichannel	保存済みマルチチャンネル
+	Saved RAW Develop settings to {file}	RAW現像 の設定を {file} に保存しました
 	Saved {name}	{name} を保存しました
 @plural	Saved {n} action to {file}|Saved {n} actions to {file}	{file} にアクション {n} 個を保存しました
 @plural	Saved {n} color to {file}|Saved {n} colors to {file}	{file} に {n} 色を保存しました
@@ -2667,6 +2687,7 @@ fontWeight	Regular	標準
 	Second Color Readout	2 番目のカラー読み取り
 	seconds	秒
 	Seed	シード
+	Select a preset aspect ratio or crop size	プリセットのアスペクト比または切り抜きサイズを選択
 	Select a type layer or click into text to insert glyphs	文字レイヤーを選択するか、テキスト内をクリックして字形を挿入します
 	Select a type layer to edit its character and paragraph settings.	文字レイヤーを選択すると、文字と段落の設定を編集できます。
 	Select All	すべてを選択
@@ -2728,6 +2749,8 @@ fontWeight	SemiBold	中太
 	Set shape fill type	シェイプの塗りの種類を設定
 	Set shape stroke type	シェイプの線の種類を設定
 	Set Start Timecode…	開始タイムコードを設定…
+	Set the aspect ratio for the crop box	切り抜き枠のアスペクト比を設定
+	Set the overlay options for the Crop Tool	切り抜きオーバーレイのオプションを設定
 	Set the overlay options for the Crop tool	切り抜きツールのオーバーレイオプションを設定
 	Set the text color	文字色を設定
 	Set the tone sliders from the image	画像からトーンスライダーを設定
@@ -3334,6 +3357,7 @@ fontWeight	Thin	極細
 	ZigZag	ジグザグ
 	Zigzag	ジグザグ
 	ZigZag…	ジグザグ…
+	ZIP	ZIP
 	Zoom clicked point to center	クリックした位置を中央にズーム
 	Zoom In	拡大
 	Zoom Out	縮小
@@ -3348,6 +3372,7 @@ fontWeight	Thin	極細
 	{message} ({note})	{message}（{note}）
 	{mode} Color · {bits} bit	{mode} カラー · {bits} ビット
 	{name} (Photoshop)	{name}（Photoshop）
+	{name} ({width} × {height})	{name}（{width} × {height}）
 	{name} can't keep everything in this document	{name} にはこのドキュメントの内容をすべて保存できません
 	{name} options	{name} のオプション
 	{name} Properties	{name} のプロパティ
@@ -3359,6 +3384,7 @@ fontWeight	Thin	極細
 @plural	{n} item|{n} items	{n} 件
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	このカンプに記録されたレイヤー {n} 個が削除されました。カンプを更新するか、警告を消去してください。
 @plural	{n} layer|{n} layers	{n} レイヤー
+@plural	{n} mip level|{n} mip levels	{n} MIPレベル
 	{n} of {max} sample points	{max} 個中 {n} 個のサンプルポイント
 @plural	{n} plane|{n} planes	{n} 個の平面
 @plural	{n} preset|{n} presets	{n} 個のプリセット
@@ -3382,3 +3408,391 @@ fontWeight	Thin	極細
 	…and {n} more	…ほか {n} 件
 	↑↓ navigate   {key} run   esc close	↑↓ 移動   {key} 実行   esc 閉じる
 	↑↓ navigate   ↵ run   esc close	↑↓ 移動   ↵ 実行   esc 閉じる
+	Actual Pixels	実際のピクセル
+	Add Mask	マスクを追加
+	Adjustment Layers	色調補正レイヤー
+	Apply Mask	マスクを適用
+	A:	A:
+	About {app}	{app} について
+	Action playback failed: {error}	アクションの再生に失敗しました: {error}
+	Added swatch {name}	スウォッチ {name} を追加しました
+	Adobe-rgb-compat	Adobe-rgb-compat
+	Adwaita (Dark)	Adwaita (Dark)
+	Adwaita (Light)	Adwaita (Light)
+	After	後
+shape	Appearance	外観
+	Apply to All	すべてに適用
+	Apply {option}: {state}	{option} を適用: {state}
+cameraRaw	Aqua	Aqua
+	Arc Lower	アーチ (下)
+	Arc Upper	アーチ (上)
+	Are you sure you want to quit?	終了してもよろしいですか?
+	Are you sure?	よろしいですか?
+	Ask On Mismatch	不一致時に確認
+	Ask On Missing	欠落時に確認
+	Ask On Paste	ペースト時に確認
+	Author Title	作者のタイトル
+	auto	自動
+	Autosave failed: {error}	自動保存に失敗しました: {error}
+	Back	戻る
+	Backend: {backend} ({type})	バックエンド: {backend} ({type})
+cameraRaw	Balance	バランス
+	Before	前
+	Blend Text Gamma	テキストガンマをブレンド
+cameraRaw	Blue	青
+	blue	青
+	Bpc	BPC
+	Breeze Dark	Breeze Dark
+	Breeze Light	Breeze Light
+	brushes	ブラシ
+	Cancel transform	変形をキャンセル
+	Ccw	反時計回り
+	Change Find	検索と置換を変更
+	Changes have not been saved.	変更は保存されていません。
+	Changes Saved	変更を保存しました
+	Change…	変更…
+	Choose Folder	フォルダーを選択
+cameraRaw	Clarity	明瞭度
+	Clipping Path…	クリッピングパス…
+	Clone source set at {x}, {y}	コピー元を {x}, {y} に設定しました
+	Close Window	ウィンドウを閉じる
+	Cmyk	CMYK
+	Coated-cmyk	コート紙 CMYK
+cameraRaw	Color Detail	カラーの詳細
+cameraRaw	Color Grading	カラーグレーディング
+	Color Indicates Masked Areas	カラーはマスクされた領域を示します
+	Color Indicates Selected Areas	カラーは選択された領域を示します
+	Color management: {error}	カラー管理: {error}
+cameraRaw	Color Mixer	カラーミキサー
+	Color Picker (Background Color)	カラーピッカー (背景色)
+	Color Picker (Custom Canvas Color)	カラーピッカー (カスタムカンバスカラー)
+	Color Picker (Foreground Color)	カラーピッカー (描画色)
+	Color Sampler Tool	カラーサンプラーツール
+	Commit transform	変形を確定
+	Confirm	確認
+cameraRaw	Contrast	コントラスト
+	Copy Complete Stroke	ストローク全体をコピー
+	Copy Fill	塗りをコピー
+	Copyright Url	著作権 URL
+	Could not rename the action: {error}	アクションの名前を変更できませんでした: {error}
+	Couldn't open {name}: {error}	{name} を開けませんでした: {error}
+	Couldn't save preferences: {error}. Retrying…	設定を保存できませんでした: {error}。再試行しています…
+	Create Vector Mask	ベクトルマスクを作成
+	Create…	作成…
+cameraRaw	Curve	カーブ
+	Cw	時計回り
+	Data Set: {name}  ({index}/{total})	データセット: {name}  ({index}/{total})
+	Decrease Type Size	文字サイズを縮小
+	Decrease Type Size by 10	文字サイズを 10 縮小
+	Deep	ディープ
+	Defaults	デフォルト
+	Degrees	度
+cameraRaw	Dehaze	かすみの除去
+cameraRaw	Detail	ディテール
+	Disable	無効にする
+	Disable Mask	マスクを無効にする
+	Disable Symmetry Path	対称パスを無効にする
+	Disabled	無効
+	Discard Changes	変更を破棄
+	Display profile not used	ディスプレイプロファイルは使用されません
+	Display profiles: {reason}	ディスプレイプロファイル: {reason}
+	Display-p3	Display P3
+	Documentation	ドキュメント
+	Dont Enlarge	拡大しない
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	ドラッグして切り抜きボックスを作成 · 内側をドラッグして移動 · 端をドラッグしてサイズ変更 (比率 {ratio}、中心 {centre}) · 描画中は Space で移動 · {commit} で確定 · Esc でキャンセル
+	Drag: draw freehand · Release on the start point: close	ドラッグ: フリーハンドで描画 · 始点で離す: 閉じる
+	Driver: {driver}	ドライバー: {driver}
+@id	edit.purge.undo	取り消し
+@id	edit.stroke	境界線を描く…
+@id	edit.transform.scale	拡大・縮小
+cameraRaw	Effects	エフェクト
+	Enable Mask	マスクを有効化
+	Erase with Brush or Pencil (hold)	ブラシまたは鉛筆で消去 (長押し)
+	Export As: {name}	名前を付けて書き出し: {name}
+	Export Image	画像を書き出し
+	Export Settings	書き出し設定
+	Exported contents to {path}	{path} にコンテンツを書き出しました
+	Exported presets to {path}	{path} にプリセットを書き出しました
+	Exported {path} ({size})	{path} ({size}) を書き出しました
+	Exporting…	書き出し中…
+	Failed	失敗しました
+	Failed to open file	ファイルを開けませんでした
+	Failed to save file	ファイルを保存できませんでした
+	fallback	フォールバック
+	Fallback: {reason}	フォールバック: {reason}
+cameraRaw	Feather	ぼかし
+	Feather Radius	ぼかしの半径
+	File not found	ファイルが見つかりません
+	Filename	ファイル名
+layers	Fill	塗りつぶし
+	Fill Color	塗りつぶしの色
+	Fill Path…	パスを塗りつぶし…
+	Fill with Background Color	背景色で塗りつぶし
+	Fill with Background Color, Preserve Transparency	背景色で塗りつぶし、透明部分を保持
+	Fill with Foreground Color	描画色で塗りつぶし
+	Fill with Foreground Color, Preserve Transparency	描画色で塗りつぶし、透明部分を保持
+layers	Fill:	塗りつぶし:
+@id	filter.sharpen.sharpen	シャープ
+	Fit to Window	ウィンドウに合わせる
+	Forward	進む
+	Free Transform Path	パスを自由変形
+	Freeze Lasso	投げ縄を固定
+	Fullscreen	フルスクリーン
+cameraRaw	Global	グローバル
+	GPU backend preference: {backend}	優先 GPU バックエンド: {backend}
+	GPU device was lost; using the CPU renderer.	GPU デバイスが失われたため、CPU レンダラーを使用します。
+	GPU error; using the CPU renderer.	GPU エラーが発生したため、CPU レンダラーを使用します。
+	GPU retry scheduled	GPU の再試行を予約しました
+	gradients	グラデーション
+	Graphics adapter	グラフィックスアダプター
+	Graphics adapter: {adapter}	グラフィックスアダプター: {adapter}
+	gray	グレー
+	Gray-gamma-2.2	グレー (ガンマ 2.2)
+	green	グリーン
+	Group · {n} layer	グループ · {n} レイヤー
+	Guide Layout…	ガイドレイアウト…
+	Hand Tool (hold)	手のひらツール (長押し)
+	Hide {app}	{app} を隠す
+cameraRaw	Highlights	ハイライト
+cameraRaw	Hue	色相
+	Image compositor: {processor}	イメージコンポジター: {processor}
+	Import Image	画像を読み込む
+	Import Options	読み込みオプション
+	Import Photoshop brushes (.abr)	Photoshop ブラシを読み込む (.abr)
+	Import Settings	読み込み設定
+@plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file} から {n} 個のブラシを読み込みました
+@plural	Imported {n} gradient from {file}|Imported {n} gradients from {file}	{file} から {n} 個のグラデーションを読み込みました
+@plural	Imported {n} pattern from {file}|Imported {n} patterns from {file}	{file} から {n} 個のパターンを読み込みました
+	Importing {what} from {file}…	{file} から {what} を読み込み中…
+	Importing…	読み込み中…
+	Increase Type Size	文字サイズを拡大
+	Increase Type Size by 10	文字サイズを 10 拡大
+	Information	情報
+	Input	入力
+	Input Levels	入力レベル
+	Intent	レンダリングインテント
+	Invalid panel layout; restored the default dock	パネルレイアウトが無効です。既定のドックを復元しました。
+colorRange	Invert	反転
+	Invert Selection	選択範囲を反転
+	Join the ArtCraft Discord ({url})	ArtCraft Discord に参加 ({url})
+	Keyboard	キーボード
+	layer mask	レイヤーマスク
+	Layer Styles	レイヤースタイル
+	Learn More	詳細を見る
+	Linear Dodge	覆い焼き (リニア)
+	Linear-srgb	リニア sRGB
+	Live Preview	ライブプレビュー
+	Loading…	読み込み中…
+	Lock All	すべてをロック
+	Lock Image Pixels	イメージピクセルをロック
+	Lock Position	位置をロック
+	Lock Transparent Pixels	透明ピクセルをロック
+cameraRaw	Luminance	輝度
+cameraRaw	Luminance Detail	輝度のディテール
+cameraRaw	Magenta	マゼンタ
+layerLabel	Magenta	マゼンタ
+	Make Selection from Path	パスから選択範囲を作成
+	Make Selection…	選択範囲を作成…
+	Make Symmetry Path	対称パスを作成
+	Make Work Path…	ワークパスを作成…
+	Manual	手動
+	manual	手動
+	Mask None	マスクなし
+cameraRaw	Masking	マスキング
+cameraRaw	Midpoint	中間点
+cameraRaw	Midtones	中間調
+	Monitor Profile	モニタープロファイル
+	Monitor profile in use on {display}: {profile}	{display} で使用中のモニタープロファイル: {profile}
+	Monitor profile in use: {profile}	使用中のモニタープロファイル: {profile}
+	Monitor profile on {display} (main window): {profile}	{display} (メインウィンドウ) のモニタープロファイル: {profile}
+	Monitor profile on {display}: {profile}	{display} のモニタープロファイル: {profile}
+	Monitor profile: {profile}	モニタープロファイル: {profile}
+	Mouse	マウス
+	Nearest	ニアレストネイバー
+	New Brush Preset	新規ブラシプリセット
+layerLabel	No Color	カラーなし
+	No custom shape "{name}": pick one in the options bar or Window › Shapes	カスタムシェイプ "{name}" がありません。オプションバーまたは ウィンドウ › シェイプ から選択してください
+	No Image	画像なし
+	No Layers	レイヤーなし
+	No layers	レイヤーなし
+	No Results	結果なし
+	No Results Found	結果が見つかりません
+	none	なし
+	Nothing to paste: the clipboard holds no image	貼り付けるものがありません。クリップボードに画像が含まれていません
+	Nothing to Redo	やり直す操作がありません
+	Nothing to Undo	元に戻す操作がありません
+	off	オフ
+	on	オン
+	Open File	ファイルを開く
+	Open Folder	フォルダーを開く
+	Open Image	画像を開く
+	Open Recent is unavailable on the web	最近使用した項目を開く機能は Web では利用できません
+	Opened {url}	{url} を開きました
+	Operation canceled	操作がキャンセルされました
+	Operation cancelled	操作がキャンセルされました
+	Operation completed	操作が完了しました
+	Operation failed	操作に失敗しました
+cameraRaw	Orange	オレンジ
+	orange	オレンジ
+document	Orientation	方向
+	Out of memory	メモリ不足
+	Output Levels	出力レベル
+	Page Setup…	ページ設定…
+	Paste Complete Stroke	ストローク全体をペースト
+	Paste Fill	塗りをペースト
+	Pattern Fill…	パターン塗りつぶし…
+	Permission denied	アクセスが拒否されました
+	PhotoCraft keeps retrying; until a save succeeds, preference changes are lost when it closes.	PhotoCraft は再試行を続けています。保存に成功するまで、環境設定の変更は終了時に失われます。
+	Pick Color From Image	画像から色を選択
+	Platform: {os} {arch}	プラットフォーム: {os} {arch}
+	Please wait…	お待ちください…
+	Policy Cmyk	ポリシー CMYK
+	Policy Gray	ポリシー グレー
+	Policy Rgb	ポリシー RGB
+	Preferences can't be saved	環境設定を保存できません
+	Preferences saved	環境設定を保存しました
+	Preferences were reset: {error}	環境設定がリセットされました: {error}
+	Preview Image	プレビュー画像
+	previous reading kept; the last re-read failed: {reason}	前回の読み取り結果を保持しています。直近の再読み込みに失敗しました: {reason}
+	Printed to {path}	{path} へ出力しました
+	Processing…	処理中…
+	Proof Setup…	校正設定…
+	Prophoto-compat	ProPhoto 互換
+cameraRaw	Purple	パープル
+	Quit	終了
+	Quit PhotoCraft	PhotoCraft を終了
+	Quit {app}	{app} を終了
+	R G B	R G B
+cameraRaw	Radius	半径
+	Ran script {name}	スクリプト {name} を実行しました
+	Rec2020	Rec2020
+	Reconstruct All	すべて再構築
+	Recovered {name}	{name} を復元しました
+layerLabel	Red	赤
+	red	赤
+	Remove All	すべて削除
+	Rendering…	レンダリング中…
+	Report a Bug	バグを報告
+	Reset All	すべてリセット
+	Restart	再起動
+	Restart Required	再起動が必要です
+	Retry	再試行
+cameraRaw	Roughness	粗さ
+cameraRaw	Roundness	真円率
+cameraRaw	Saturation	彩度
+	Save before closing?	閉じる前に保存しますか?
+	Save Changes	変更を保存
+	Save File	ファイルを保存
+	Save Image	画像を保存
+	Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains active for this session.	作業内容を保存し、PhotoCraft を再起動して GPU アクセラレーションを再試行してください。このセッションでは CPU レンダリングが引き続き使用されます。
+	Saved a copy as {path}	コピーを {path} として保存しました
+	Saved {path}; image assets: {n} in {dir}	{path} を保存しました。画像アセット: {dir} に {n} 個
+	Saving…	保存中…
+	Scroll menu down	メニューを下にスクロール
+	Scroll menu up	メニューを上にスクロール
+	Select Inverse	選択範囲を反転
+	Selected at launch: {backend}	起動時に選択: {backend}
+	Sent to the printer ({spooler})	プリンターに送信しました ({spooler})
+	Sgray	Sgray
+cameraRaw	Shadows	シャドウ
+	Shallow	浅い
+	Simulate Paper	紙色をシミュレート
+cameraRaw	Size	サイズ
+	Skip	スキップ
+	Software adapter	ソフトウェアアダプター
+	Solarized Dark	Solarized Dark
+	Space	スペース
+	Step {step} ({id}) failed: {error}	ステップ {step} ({id}) が失敗しました: {error}
+	Tablet	タブレット
+	Target Channel 3	ターゲットチャンネル 3
+	Target Channel 4	ターゲットチャンネル 4
+	Target Channel 5	ターゲットチャンネル 5
+	Target Channel 6	ターゲットチャンネル 6
+	Target Channel 7	ターゲットチャンネル 7
+	Target Channel 8	ターゲットチャンネル 8
+	Target Channel 9	ターゲットチャンネル 9
+	Target Composite Channel	ターゲット合成チャンネル
+cameraRaw	Temperature	色温度
+	Temporary	一時的
+	Text Layer	テキストレイヤー
+cameraRaw	Texture	テクスチャ
+	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	キャンバスは sRGB で表示されています。編集 › カラー設定でモニタープロファイルを選択してください。
+	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	{display} 上のキャンバスは sRGB で表示されています。編集 › カラー設定でモニタープロファイルを選択してください。
+	The current gradient (pick one in Window › Gradients)	現在のグラデーション (ウィンドウ › グラデーションで選択)
+	The document does not have an embedded colour profile. Working space: {working}.	このドキュメントにはカラープロファイルが埋め込まれていません。作業用スペース: {working}。
+	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}	このドキュメントには、作業用スペースと一致しないカラープロファイルが埋め込まれています。\n埋め込み: {embedded}\n作業用: {working}
+	The file could not be opened.	ファイルを開けませんでした。
+	The file could not be saved.	ファイルを保存できませんでした。
+	This adjustment ({key}) is kept as imported and can't be edited yet.	この調整 ({key}) はインポートされたまま保持されており、まだ編集できません。
+	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	続行する前にこのレイヤーの塗りつぶしをラスタライズする必要があります。塗りつぶしとして編集できなくなります。塗りつぶしをラスタライズしますか?
+	This layer must be rasterized before proceeding.	続行する前にこのレイヤーをラスタライズする必要があります。
+	This session: {reason}	このセッション: {reason}
+	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	続行する前にこのシェイプレイヤーをラスタライズする必要があります。シェイプとして編集できなくなります。シェイプをラスタライズしますか?
+	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	このスマートオブジェクトは、続行する前にラスタライズする必要があります。「コンテンツを編集」は使用できなくなります。スマートオブジェクトをラスタライズしますか?
+	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	このタイプレイヤーは、続行する前にラスタライズする必要があります。テキストは編集できなくなります。タイプをラスタライズしますか?
+cameraRaw	Tint	色合い
+	Toggle Layer Mask Overlay	レイヤーマスクオーバーレイを切り替え
+	Toggle the Brush Settings panel	ブラシ設定パネルを切り替え
+	Tool Options	ツールオプション
+	Transformation	変形
+	unknown	不明
+	unknown type	不明なタイプ
+	Unlink	リンク解除
+	Unlocked	ロック解除
+	Unsaved Changes	未保存の変更
+	Unsupported file format	サポートされていないファイル形式です
+	Unsupported format	サポートされていない形式です
+	vector mask	ベクトルマスク
+cameraRaw	Vibrance	自然な彩度
+	violet	バイオレット
+	Warming Filter (85)	暖色フィルター (85)
+	Whole Word	単語単位
+	Window renderer: {renderer}	ウィンドウレンダラー: {renderer}
+	Working Cmyk	作業用 CMYK
+	Working Gray	作業用グレー
+	Working Rgb	作業用 RGB
+	Working-cmyk	作業用 CMYK
+cameraRaw	Yellow	イエロー
+	yellow	イエロー
+navigator	Zoom	ズーム
+	Zoom In (hold, drag to scrub)	拡大 (長押し、ドラッグでスクラブ)
+	Zoom Out (hold)	ズームアウト (長押し)
+	{index} of {total}	{index} / {total}
+	{label} is not available: {reason}	{label} は利用できません: {reason}
+	{message} (notes: {n}; {warning})	{message} (注: {n}、{warning})
+	{shortcut} assigned.	{shortcut} を割り当てました。
+	✓ Color Indicates Masked Areas	✓ カラーはマスク範囲を示します
+	✓ Color Indicates Selected Areas	✓ カラーは選択範囲を示します
+
+# PhotoCraft native import/report additions (photocraft@0ec85da).
+	Import Conversion Report	インポート変換レポート
+	Import-time outcomes. Editing uses native PhotoCraft rules.	インポート時の処理結果です。編集にはPhotoCraft標準のルールを使用します。
+	A newer report format is retained. Its details cannot be displayed.	新しい形式のレポートが保持されています。詳細は表示できません。
+	No conversion report was recorded.	変換レポートは記録されていません。
+	No entries on this page.	このページに項目はありません。
+	Layer mask	レイヤーマスク
+	Source item	元の項目
+	{first}–{last} of {total}	{total}件中 {first}–{last}件
+	Native equivalent	ネイティブの同等表現
+	Native approximation	ネイティブによる近似
+	Retained, not applied	保持済み・未適用
+	Nonessential data skipped	必須でないデータを省略
+	Unknown outcome	不明な処理結果
+	Native rules	ネイティブのルール
+	Native capability limit	ネイティブ機能の制限
+	Conversion not implemented	変換は未実装
+	Resource unavailable	リソースを利用できません
+	Invalid optional data	任意データが不正です
+	Retention limit	保持容量の上限
+	Precision conversion	精度変換
+	Unknown reason	不明な理由
+	Native layer {id} (removed; historical reference)	ネイティブレイヤー {id}（削除済み・過去の参照）
+	Native layer: {name}	ネイティブレイヤー: {name}
+	Alpha Percentile	アルファのパーセンタイル
+	Alpha Weighted	アルファで重み付け
+	Color Percentile	色のパーセンタイル
+	Connectivity	連結性
+	Disc	円形近傍
+	Each	各チャンネル
+	The saved panel layout could not be restored.	保存されたパネルレイアウトを復元できませんでした。
+	It has been preserved. Editing panels or resetting the workspace will replace it.	レイアウトは保持されています。パネルの編集またはワークスペースのリセットを行うと置き換えられます。
