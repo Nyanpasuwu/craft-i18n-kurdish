@@ -1,0 +1,8851 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n wordcraft\n"
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(All)"
+msgstr "(هەموو)"
+
+msgid "(no style)"
+msgstr "(بێ شێواز)"
+
+msgid "(no suggestions)"
+msgstr "(بێ پێشنیار)"
+
+msgid "(normal text)"
+msgstr "(دەقی ئاسایی)"
+
+msgid "(not matched)"
+msgstr "(نەدۆزرایەوە)"
+
+msgid "(picture or object)"
+msgstr "(وێنە یان شت)"
+
+msgid "*Bold* and _italic_ as real formatting"
+msgstr "*قەڵەو* و _لار_ وەک فۆرماتکردنی ڕاستەقینە"
+
+msgid "0 or More Characters"
+msgstr "0 یان زیاتر لە پیت"
+
+msgid "1. Formatting restrictions"
+msgstr "1. سنووردارکردنەکانی فۆرماتکردن"
+
+msgid "1.5 Line Spacing"
+msgstr "1.5 بۆشایی دێڕ"
+
+msgid "1/4 Em Space"
+msgstr "1/4 بۆشایی ئێم"
+
+msgid "100%"
+msgstr ""
+
+msgid "1×2 Empty Matrix"
+msgstr "ماتریکسی بۆش 1×2"
+
+msgid "1×3 Empty Matrix"
+msgstr "ماتریکسی بۆش 1×3"
+
+msgid "2. Editing restrictions"
+msgstr "2. سنووردارکردنەکانی دەستکاریکردن"
+
+msgid "2×1 Empty Matrix"
+msgstr "ماتریکسی بۆش 2×1"
+
+msgid "2×2 Determinant"
+msgstr "دیترمینانتی 2×2"
+
+msgid "2×2 Empty Matrix"
+msgstr "ماتریکسی بۆش 2×2"
+
+msgid "2×2 Identity Matrix"
+msgstr "ماتریکسی ناسنامەی 2×2"
+
+msgid "2×2 Identity Matrix (sparse)"
+msgstr "ماتریکسی ناسنامەی 2×2 (تەنک)"
+
+msgid "2×2 Matrix in Brackets"
+msgstr "ماتریکسی 2×2 لەناو کەوانەدا"
+
+msgid "2×2 Matrix in Double Bars"
+msgstr "ماتریکسی 2×2 لەناو دوو هێڵی ستوونیدا"
+
+msgid "2×2 Matrix in Parentheses"
+msgstr "ماتریکسی 2×2 لەناو کەوانەی بازنەییدا"
+
+msgid "2×3 Empty Matrix"
+msgstr "ماتریکسی بۆش 2×3"
+
+msgid "3-D"
+msgstr "سێ ڕەهەندی"
+
+msgid "3. Start enforcement"
+msgstr "3. جێبەجێکردنی دەستپێک"
+
+msgid "3×1 Empty Matrix"
+msgstr "ماتریکسی بۆش 3×1"
+
+msgid "3×2 Empty Matrix"
+msgstr "ماتریکسی بۆش 3×2"
+
+msgid "3×3 Empty Matrix"
+msgstr "ماتریکسی بۆش 3×3"
+
+msgid "3×3 Identity Matrix"
+msgstr "ماتریکسی ناسنامەی 3×3"
+
+msgid "3×3 Identity Matrix (sparse)"
+msgstr "ماتریکسی ناسنامەی 3×3 (تەنک)"
+
+msgid "<< Less"
+msgstr "<< کەمتر"
+
+msgid "<< Remove"
+msgstr "<< لابردن"
+
+msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
+msgstr ""
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "a diagram holds at most {MAX_ITEMS} items"
+msgstr ""
+
+msgid "a drawing canvas can't be ungrouped"
+msgstr "کانواسی وێنەکێشان ناتوانرێت کۆمەڵەەکەی هەڵبوەشێنرێتەوە"
+
+msgid "a drawing canvas can't go inside a text box"
+msgstr "کانواسی وێنەکێشان ناتوانرێت بچێتە ناو سندوقی دەق"
+
+msgid "A file dialog is already open."
+msgstr "پەنجەرەیەکی فایل هەر ئێستا کراوەیە."
+
+msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
+msgstr "وەرگرێکی نووسینی بێبەرامبەر و سەرچاوەکراوە کە لە سفرەوە بە Rust نووسراوە.\nبەشێک لە Crafting Apps لە تیمی ArtCraft."
+
+msgid "a group holding Word ink can't be ungrouped yet"
+msgstr "کۆمەڵەیەک کە نووسینی دەستی Wordی تێدایە هێشتا ناتوانرێت هەڵبوەشێنرێتەوە"
+
+msgid "A mail merge field"
+msgstr "خانەیەکی یەکخستنی نامە"
+
+msgid "A numbered sequence (figures, tables…)"
+msgstr "زنجیرەیەکی ژمارەکراو (وێنەکان، خشتەکان…)"
+
+msgid "A password is required to open this document."
+msgstr "بۆ کردنەوەی ئەم بەڵگەنامەیە وشەی نهێنی پێویستە."
+
+msgid "a shape inside a drawing canvas is placed by the canvas"
+msgstr ""
+
+msgid "A table of contents"
+msgstr "پێڕستی ناوەڕۆک"
+
+msgid "A window for “{name}” could not be opened, so that document has no window."
+msgstr ""
+
+msgid "A xor B"
+msgstr "A یان B"
+
+msgid "A, B, C, …"
+msgstr "A، B، C، …"
+
+msgid "a, b, c, …"
+msgstr "a، b، c، …"
+
+msgid "AaBbCcDd"
+msgstr ""
+
+msgid "AaBbYyZz"
+msgstr ""
+
+msgid "About WordCraft"
+msgstr "دەربارەی WordCraft"
+
+msgid "Above Chart"
+msgstr "سەرووی هێلکاری"
+
+msgid "Above the item"
+msgstr "سەرووی بەندەکە"
+
+msgid "Above/below"
+msgstr "سەرەوە/خوارەوە"
+
+msgid "Absolute value cases"
+msgstr "حاڵەتەکانی نرخی ڕەها"
+
+msgid "Accent"
+msgstr "ڕەنگی جەخت"
+
+msgid "Accent Gradient"
+msgstr "ڕەنگگۆڕینی جەخت"
+
+msgid "Accent with Reflection"
+msgstr "جەخت لەگەڵ ڕەنگدانەوە"
+
+msgid "Accent {n}"
+msgstr "جەختی {n}"
+
+msgid "Accents"
+msgstr "جەختەکان"
+
+msgid "Accept"
+msgstr "پەسەندکردن"
+
+msgid "Accept All Changes"
+msgstr "پەسەندکردنی هەموو گۆڕانکارییەکان"
+
+msgid "Accept All Changes and Stop Tracking"
+msgstr "پەسەندکردنی هەموو گۆڕانکارییەکان و وەستاندنی شوێنکەوتن"
+
+msgid "Accept and Move to Next"
+msgstr "پەسەندکردن و چوون بۆ داهاتوو"
+
+msgid "Accept This Change"
+msgstr "پەسەندکردنی ئەم گۆڕانکارییە"
+
+msgid "Accessed on"
+msgstr "دەستگەیشتنی لە"
+
+msgid "Accessibility findings"
+msgstr ""
+
+msgid "Accessibility Pane"
+msgstr "پانێڵی دەستگەیشتن"
+
+msgid "Account"
+msgstr "هەژمار"
+
+msgid "Acute"
+msgstr "ئاکیوتی تیژ"
+
+msgid "Add >>"
+msgstr "زیادکردن >>"
+
+msgid "Add a language"
+msgstr "زمانێک زیاد بکە"
+
+msgid "Add a language…"
+msgstr "زمانێک زیاد بکە…"
+
+msgid "Add a period with double-space"
+msgstr "خاڵێک زیاد بکە بە دوو بۆشایی"
+
+msgid "Add a Table"
+msgstr "خشتەیەک زیاد بکە"
+
+msgid "Add at least one field."
+msgstr "لانیکەم یەک خانە زیاد بکە."
+
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
+msgid "Add Chart Element"
+msgstr "توخمێکی هێلکاری زیاد بکە"
+
+msgid "Add Condition"
+msgstr "مەرجێک زیاد بکە"
+
+msgid "Add Field"
+msgstr "خانەیەک زیاد بکە"
+
+msgid "Add Font…"
+msgstr "خەت زیاد بکە…"
+
+msgid "Add gradient stop"
+msgstr "وێستگەی ڕەنگگۆڕین زیاد بکە"
+
+msgid "Add line numbering"
+msgstr "ژمارەکردنی دێڕ زیاد بکە"
+
+msgid "Add New Source…"
+msgstr "سەرچاوەی نوێ زیاد بکە…"
+
+msgid "Add Object to Selection"
+msgstr "شت زیاد بکە بۆ هەڵبژاردە"
+
+msgid "Add Pen"
+msgstr "قەڵەم زیاد بکە"
+
+msgid "Add Row"
+msgstr "ڕیز زیاد بکە"
+
+msgid "Add Series"
+msgstr "زنجیرە زیاد بکە"
+
+msgid "Add Shape"
+msgstr "شێوە زیاد بکە"
+
+msgid "Add Space Before Paragraph"
+msgstr "بۆشایی زیاد بکە پێش پاراگراف"
+
+msgid "Add space between Asian and Latin text"
+msgstr "بۆشایی زیاد بکە لە نێوان دەقی ئاسیایی و لاتینی"
+
+msgid "Add space between Asian text and numbers"
+msgstr "بۆشایی زیاد بکە لە نێوان دەقی ئاسیایی و ژمارەکان"
+
+msgid "Add tab stop at:"
+msgstr "وێستگەی تاب زیاد بکە لە:"
+
+msgid "Add Text"
+msgstr "دەق زیاد بکە"
+
+msgid "Add the chapter number"
+msgstr "ژمارەی بەش زیاد بکە"
+
+msgid "Add to AutoCorrect"
+msgstr "زیادکردن بۆ ڕاستکردنەوەی خۆکار"
+
+msgid "Add to Document"
+msgstr "زیادکردن بۆ بەڵگەنامە"
+
+msgid "Add to Quick Access Toolbar"
+msgstr "زیادکردن بۆ شریتی ئامرازی دەستگەیشتنی خێرا"
+
+msgid "Add to Style Gallery"
+msgstr "زیادکردن بۆ گەلەری شێوازەکان"
+
+msgid "Add whether it is above or below"
+msgstr "زیاد بکە کە سەرەوەیە یان خوارەوە"
+
+msgid "Add/Edit\nBibliography"
+msgstr "زیادکردن/دەستکاریکردنی\nکتێبنامە"
+
+msgid "Add/Edit\nCitation"
+msgstr "زیادکردن/دەستکاریکردنی\nئاماژە"
+
+msgid "Add\nNote"
+msgstr "زیادکردنی\nتێبینی"
+
+msgid "Add\nPen"
+msgstr "زیادکردنی\nقەڵەم"
+
+msgid "Add\nShape"
+msgstr "زیادکردنی\nشێوە"
+
+msgid "Added 1 font"
+msgstr "1 خەت زیادکرا"
+
+msgid "Added Fonts"
+msgstr "خەتە زیادکراوەکان"
+
+msgid "Added {n} fonts"
+msgstr "{n} خەت زیادکرا"
+
+msgid "Address"
+msgstr "ناونیشان"
+
+msgid "Address Block"
+msgstr "بلۆکی ناونیشان"
+
+msgid "Address labels"
+msgstr "نیشانەی ناونیشان"
+
+msgid "Address part"
+msgstr ""
+
+msgid "Address parts"
+msgstr ""
+
+msgid "Address:"
+msgstr "ناونیشان:"
+
+msgid "Address\nBlock"
+msgstr "ناونیشان\nبلۆک"
+
+msgid "Advanced Find"
+msgstr "گەڕانی پێشکەوتوو"
+
+msgid "Advanced Find…"
+msgstr "گەڕانی پێشکەوتوو…"
+
+msgid "Advanced Properties…"
+msgstr "تایبەتمەندییە پێشکەوتووەکان…"
+
+msgid "Afrikaans"
+msgstr "ئەفریکانس"
+
+msgid "After"
+msgstr ""
+
+msgid "After:"
+msgstr "دوای:"
+
+msgid "Agents"
+msgstr "ئەیجەنتەکان"
+
+msgid "Agents can't open or save files: there is no agent folder. Choose one below."
+msgstr ""
+
+msgid "Agents can't open or save files: {error}"
+msgstr ""
+
+msgid "Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not."
+msgstr "ئەیجەنتەکانی پەیوەندیکراوی WordCraft دەتوانن لە ڕێگەی یاریدەدەرەوە نامەت پیشان بدەن. کاتێک بێدەنگ کراون، پێیان دەگوترێت کە حەزت لەوە نییە."
+
+msgid "Ah, Latin. The language of deadlines."
+msgstr "ئاخ، لاتینی. زمانی وادەکان."
+
+msgid "Ah, the editing phase. My favourite. Very decisive."
+msgstr "ئاخ، قۆناغی دەستکاریکردن. دڵخوازترینم. زۆر بڕیاردەر."
+
+msgid "Albanian"
+msgstr "ئەلبانی"
+
+msgid "Align Bottom Center"
+msgstr "لێکجێکردنی خوارەوە ناوەڕاست"
+
+msgid "Align Bottom Left"
+msgstr "لێکجێکردنی خوارەوە چەپ"
+
+msgid "Align Bottom Right"
+msgstr "لێکجێکردنی خوارەوە ڕاست"
+
+msgid "Align Center"
+msgstr "لێکجێکردنی ناوەڕاست"
+
+msgid "Align Center Left"
+msgstr "لێکجێکردنی ناوەڕاست چەپ"
+
+msgid "Align Center Right"
+msgstr "لێکجێکردنی ناوەڕاست ڕاست"
+
+msgid "Align Top Center"
+msgstr "لێکجێکردنی سەرەوە ناوەڕاست"
+
+msgid "Align Top Left"
+msgstr "لێکجێکردنی سەرەوە چەپ"
+
+msgid "Align Top Right"
+msgstr "لێکجێکردنی سەرەوە ڕاست"
+
+msgid "Aligned at:"
+msgstr "لێکجێکراو لە:"
+
+msgid "All - Linear"
+msgstr "هەموو - هێڵی"
+
+msgid "All - Professional"
+msgstr "هەموو - پیشەیی"
+
+msgid "All Borders"
+msgstr "هەموو چوارچێوەکان"
+
+msgid "All caps"
+msgstr "هەموو پیتەکان گەورە"
+
+msgid "All Commands"
+msgstr "هەموو فەرمانەکان"
+
+msgid "All documents based on the Normal template?"
+msgstr "هەموو ئەو بەڵگەنامانەی لەسەر قاڵبی Normal دانراون؟"
+
+msgid "All Fonts"
+msgstr "هەموو خەتەکان"
+
+msgid "All Levels"
+msgstr "هەموو ئاستەکان"
+
+msgid "All Markup"
+msgstr "هەموو نیشانەکان"
+
+msgid "All pages in the range"
+msgstr "هەموو پەڕەکانی ناو مەودا"
+
+msgid "All symbol sets"
+msgstr "هەموو کۆمەڵە هێماکان"
+
+msgid "All system fonts are already available."
+msgstr "هەموو خەتەکانی سیستەم هەر ئێستا بەردەستن."
+
+msgid "Allow hanging punctuation"
+msgstr "ڕێگە بدە بە هێمای هەڵواسراو"
+
+msgid "Allow Latin text to wrap in the middle of a word"
+msgstr "ڕێگە بدە بە دەقی لاتینی بشکێت لە ناوەڕاستی وشەیەکدا"
+
+msgid "Allow line breaks"
+msgstr "ڕێگە بدە بە شکانی دێڕ"
+
+msgid "Allow row to break across pages"
+msgstr "ڕێگە بدە بە ڕیز بشکێت بەسەر پەڕەکاندا"
+
+msgid "Alphabetical"
+msgstr "ئەلفوبێیی"
+
+msgid "Alt Text"
+msgstr "دەقی جێگرەوە"
+
+msgid "Alt text"
+msgstr "دەقی جێگرەوە"
+
+msgid "Alt Text Pane"
+msgstr "پانێڵی دەقی جێگرەوە"
+
+msgid "Alt:"
+msgstr "جێگرەوە:"
+
+msgid "Alt\nText"
+msgstr "دەقی\nجێگرەوە"
+
+msgid "an agent"
+msgstr "ئەیجەنتێک"
+
+msgid "An installed Language pack is used after this folder."
+msgstr "پاکێجی زمانێکی دامەزراو دوای ئەم بوخچەیە بەکاردێت."
+
+msgid "And"
+msgstr "و"
+
+msgid "Angle Brackets"
+msgstr "کەوانەی گۆشەیی"
+
+msgid "Angle Brackets with Separator"
+msgstr "کەوانەی گۆشەیی لەگەڵ جیاکەرەوە"
+
+msgid "Angle Brackets with Two Separators"
+msgstr "کەوانەی گۆشەیی لەگەڵ دوو جیاکەرەوە"
+
+msgid "Angola"
+msgstr "ئەنگۆلا"
+
+msgid "Animate the caret (it glides and fades)"
+msgstr "جووڵە بە نیشانەکەر بدە (دەخلیسکێت و ون دەبێت)"
+
+msgid "Animation effects are turned off because the window is drawn using software rendering."
+msgstr ""
+
+msgid "Animation effects:"
+msgstr "کاریگەرییەکانی جووڵە:"
+
+msgid "Annotation Reference"
+msgstr "ئاماژەی تێبینی"
+
+msgid "Annotation Subject"
+msgstr "بابەتی تێبینی"
+
+msgid "Annotation Text"
+msgstr "دەقی تێبینی"
+
+msgid "Annoying"
+msgstr "بێزارکەر"
+
+msgid "Another file"
+msgstr "فایلێکی تر"
+
+msgid "Any Character"
+msgstr "هەر پیتێک"
+
+msgid "Any Digit"
+msgstr "هەر ژمارەیەک"
+
+msgid "Any field"
+msgstr "هەر خانەیەک"
+
+msgid "Any Letter"
+msgstr "هەر پیتێک"
+
+msgid "Anyone can open this document. Encrypt it with a password to keep it private."
+msgstr "هەرکەسێک دەتوانێت ئەم بەڵگەنامەیە بکاتەوە. بە وشەی نهێنی کۆدی بکە بۆ پاراستنی تایبەتمەندی."
+
+msgid "Anyone who opens the document will need this password."
+msgstr "هەرکەسێک بەڵگەنامەکە بکاتەوە پێویستی بەم وشەی نهێنییە دەبێت."
+
+msgid "APA"
+msgstr "APA"
+
+msgid "Applies the next time WordCraft starts."
+msgstr ""
+
+msgid "Apply as you type"
+msgstr "جێبەجێکردن لە کاتی نووسین"
+
+msgid "Apply Asian line-breaking rules (kinsoku)"
+msgstr "یاساکانی شکانی دێڕی ئاسیایی جێبەجێ بکە (کینسۆکو)"
+
+msgid "Apply formatting to:"
+msgstr "فۆرماتکردن جێبەجێ بکە بۆ:"
+
+msgid "Apply Style"
+msgstr "شێواز جێبەجێ بکە"
+
+msgid "Apply Styles"
+msgstr "شێوازەکان جێبەجێ بکە"
+
+msgid "Apply to the whole document"
+msgstr ""
+
+msgid "Arabic"
+msgstr "عەرەبی"
+
+msgctxt "numerals"
+msgid "Arabic"
+msgstr "عەرەبی"
+
+msgid "Arch Down"
+msgstr "کەوانەی خوارەوە"
+
+msgid "Arch Up"
+msgstr "کەوانەی سەرەوە"
+
+msgid "Argentina"
+msgstr "ئەرجەنتین"
+
+msgid "Armenian"
+msgstr "ئەرمەنی"
+
+msgid "Arrange All"
+msgstr ""
+
+msgid "Arrange\nAll"
+msgstr "ڕێکخستنی\nهەموو"
+
+msgid "Article I."
+msgstr "مادەی I."
+
+msgid "Artistic Effects"
+msgstr "کاریگەرییە هونەرییەکان"
+
+msgid "As Recommended"
+msgstr "وەک پێشنیارکراوە"
+
+msgid "As you type"
+msgstr "لە کاتی نووسین"
+
+msgid "ASAP"
+msgstr "هەرچی زووتر"
+
+msgid "Asian text font:"
+msgstr "خەتی دەقی ئاسیایی:"
+
+msgid "Asian Typography"
+msgstr "تایپۆگرافیای ئاسیایی"
+
+msgid "Assistant"
+msgstr "یاریدەدەر"
+
+msgid "Assistant Suggestions"
+msgstr "پێشنیارەکانی یاریدەدەر"
+
+msgid "At least"
+msgstr "لانیکەم"
+
+msgid "At least {n}"
+msgstr "لانیکەم {n}"
+
+msgid "Atelier"
+msgstr "ئەتەلیێ"
+
+msgid "Atmosphere"
+msgstr "کەشوهەوا"
+
+msgid "Attach Template"
+msgstr "قاڵب هاوپێچ بکە"
+
+msgid "Attach…"
+msgstr "هاوپێچکردن…"
+
+msgid "Australia"
+msgstr "ئوسترالیا"
+
+msgid "Austria"
+msgstr "نەمسا"
+
+msgid "Auto orientation"
+msgstr "ئاراستەی خۆکار"
+
+msgid "AutoCorrect"
+msgstr "ڕاستکردنەوەی خۆکار"
+
+msgid "AutoCorrect Options"
+msgstr "هەڵبژاردەکانی ڕاستکردنەوەی خۆکار"
+
+msgid "AutoCorrect Options…"
+msgstr "هەڵبژاردەکانی ڕاستکردنەوەی خۆکار…"
+
+msgid "AutoFit"
+msgstr "خۆگونجاندن"
+
+msgid "AutoFit behavior"
+msgstr "ڕەفتاری خۆگونجاندن"
+
+msgid "AutoFit Column by Double-Clicking"
+msgstr "خۆگونجاندنی ستوون بە دوو کلیک"
+
+msgid "AutoFit Contents"
+msgstr "خۆگونجاندن لەگەڵ ناوەڕۆک"
+
+msgid "AutoFit to contents"
+msgstr "خۆگونجاندن لەگەڵ ناوەڕۆک"
+
+msgid "AutoFit to window"
+msgstr "خۆگونجاندن لەگەڵ پەنجەرە"
+
+msgid "AutoFit Window"
+msgstr "خۆگونجاندنی پەنجەرە"
+
+msgid "AutoFormat As You Type"
+msgstr "فۆرماتکردنی خۆکار لە کاتی نووسین"
+
+msgid "Automatic ({language})"
+msgstr "خۆکار ({language})"
+
+msgid "Automatic ({region})"
+msgstr "خۆکار ({region})"
+
+msgid "Automatic bulleted lists"
+msgstr "پێڕستە خاڵدارەکانی خۆکار"
+
+msgid "Automatic follows your system's language. Menus and commands change; your documents don't."
+msgstr "خۆکار شوێنی زمانی سیستەمەکەت دەکەوێت. پێڕست و فەرمانەکان دەگۆڕێن؛ بەڵام بەڵگەنامەکانت ناگۆڕێن."
+
+msgid "Automatic numbered lists"
+msgstr "پێڕستە ژمارەکراوەکانی خۆکار"
+
+msgid "Automatic Table 1 (3 levels)"
+msgstr "خشتەی خۆکاری 1 (3 ئاست)"
+
+msgid "Automatic Table 2 (2 levels)"
+msgstr "خشتەی خۆکاری 2 (2 ئاست)"
+
+msgid "Automatically add words to list (First Letter)"
+msgstr "وشەکان بە خۆکاری زیاد بکە بۆ پێڕست (پیتی یەکەم)"
+
+msgid "Automatically add words to list (INitial CAps)"
+msgstr "وشەکان بە خۆکاری زیاد بکە بۆ پێڕست (پیتی سەرەتایی گەورە)"
+
+msgid "Automatically as you type"
+msgstr ""
+
+msgid "Automatically hyphenate document"
+msgstr "بەڵگەنامە بە خۆکاری هایفێن بکە"
+
+msgid "Automatically Update Document Styles"
+msgstr "شێوازەکانی بەڵگەنامە بە خۆکاری نوێ بکەرەوە"
+
+msgid "Automatically update document styles"
+msgstr "شێوازەکانی بەڵگەنامە بە خۆکاری نوێ بکەرەوە"
+
+msgid "AutoSave documents you have saved in WordCraft"
+msgstr "ئەو بەڵگەنامانەی لە WordCraft پاشەکەوتت کردوون بە خۆکاری پاشەکەوت بکە"
+
+msgid "AutoSave failed: {error}. Save the document to turn AutoSave back on."
+msgstr "پاشەکەوتکردنی خۆکار شکستیهێنا: {error}. بەڵگەنامەکە پاشەکەوت بکە بۆ هەڵکردنەوەی پاشەکەوتکردنی خۆکار."
+
+msgid "AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy."
+msgstr "پاشەکەوتکردنی خۆکار لە وێبگەڕدا بەردەست نییە: ناتوانێت بنووسێتە ناو فایلەکانت. پاشەکەوتکردن کۆپییەک دەکاتە خوارەوە."
+
+msgid "AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave."
+msgstr "پاشەکەوتکردنی خۆکار تەنها فایلی .docx و .odt و .rtf دەپارێزێت؛ {name} ناتوانێت هەموو فۆرماتکردنەکان بپارێزێت. وەک .docx پاشەکەوت بکە بۆ هەڵکردنی پاشەکەوتکردنی خۆکار."
+
+msgid "AutoSave saves every change to the file (needs a saved document)"
+msgstr "پاشەکەوتکردنی خۆکار هەموو گۆڕانکارییەک لە فایلەکە پاشەکەوت دەکات (بەڵگەنامەیەکی پاشەکەوتکراو پێویستە)"
+
+msgid "AutoSave writes your changes to the file a moment after you stop typing."
+msgstr "پاشەکەوتکردنی خۆکار گۆڕانکارییەکانت لە فایلەکە دەنووسێت ساتێک دوای ئەوەی واز لە نووسین دەهێنیت."
+
+msgid "AutoText"
+msgstr "دەقی خۆکار"
+
+msgid "B4 (JIS)   10.12\" × 14.33\""
+msgstr "B4 (JIS)   10.12\" × 14.33\""
+
+msgid "B5 (JIS)   7.17\" × 10.12\""
+msgstr "B5 (JIS)   7.17\" × 10.12\""
+
+msgid "Balloons"
+msgstr "باڵۆنەکان"
+
+msgid "Banded Columns"
+msgstr "ستوونەکانی شریتی"
+
+msgid "Banded Rows"
+msgstr "ڕیزەکانی شریتی"
+
+msgid "Base text:"
+msgstr "دەقی بنەڕەت:"
+
+msgid "Based on: {style}"
+msgstr "لەسەر بنەمای: {style}"
+
+msgid "Baseline Dots"
+msgstr "خاڵەکانی هێڵی بنەڕەت"
+
+msgid "Basic Cycle"
+msgstr "سایکلی بنەڕەتی"
+
+msgid "Basic List"
+msgstr "پێڕستی بنەڕەتی"
+
+msgid "Basic Math"
+msgstr "بیرکاری بنەڕەتی"
+
+msgid "Basic Matrix"
+msgstr "ماتریکسی بنەڕەتی"
+
+msgid "Basic Process"
+msgstr "پرۆسەی بنەڕەتی"
+
+msgid "Basic Pyramid"
+msgstr "هەرەمی بنەڕەتی"
+
+msgid "Basic Radial"
+msgstr "تیشکی بنەڕەتی"
+
+msgid "Basic Venn"
+msgstr "ڤێنی بنەڕەتی"
+
+msgid "Bayes' rule"
+msgstr "یاسای بایس"
+
+msgid "Before"
+msgstr ""
+
+msgid "Before:"
+msgstr "پێش:"
+
+msgid "Beginning of Word"
+msgstr "دەستپێکی وشە"
+
+msgid "Behind Text"
+msgstr "لە پشتی دەق"
+
+msgid "Belarus"
+msgstr "بیلاڕووس"
+
+msgid "Belarusian"
+msgstr "بیلاڕووسی"
+
+msgid "Belgium"
+msgstr "بەلجیکا"
+
+msgid "Below text"
+msgstr "لە ژێر دەق"
+
+msgid "Below the item"
+msgstr "لە ژێر بەندەکە"
+
+msgid "Between"
+msgstr "لە نێوان"
+
+msgid "Bibliography"
+msgstr "کتێبنامە"
+
+msgid "Binomial Coefficient"
+msgstr "هاوکۆفیشێنتی دووڕگی"
+
+msgid "Binomial Coefficient (angle)"
+msgstr "هاوکۆفیشێنتی دووڕگی (گۆشە)"
+
+msgid "Binomial Coefficient with Angle Brackets"
+msgstr "هاوکۆفیشێنتی دووڕگی لەگەڵ کەوانەی گۆشەیی"
+
+msgid "Binomial expansion of (x+a)ⁿ"
+msgstr "فراوانکردنی دووڕگی (x+a)ⁿ"
+
+msgid "Blank"
+msgstr "بۆش"
+
+msgid "Blank (Three Columns)"
+msgstr "بۆش (سێ ستوون)"
+
+msgid "Blank document"
+msgstr "بەڵگەنامەی بۆش"
+
+msgid "Blank Page"
+msgstr "پەڕەی بۆش"
+
+msgid "Block\nAuthors"
+msgstr "بلۆکی\nنووسەران"
+
+msgid "Blue:"
+msgstr "شین:"
+
+msgid "Body Text"
+msgstr "دەقی سەرەکی"
+
+msgid "Body text in a short paragraph to show spacing."
+msgstr "دەقی سەرەکی لە پاراگرافێکی کورت بۆ پیشاندانی بۆشایی."
+
+msgid "Bold choice. Ctrl+Z is right there if you need it."
+msgstr "هەڵبژاردنێکی قەڵەو. Ctrl+Z لەوێیە ئەگەر پێویستت پێی بوو."
+
+msgid "Bolivia"
+msgstr "بۆلیڤیا"
+
+msgid "Book"
+msgstr "کتێب"
+
+msgid "Book Title"
+msgstr "ناونیشانی کتێب"
+
+msgid "Book title"
+msgstr "ناونیشانی کتێب"
+
+msgid "Booklets: duplex on the short edge. Blank pages are added at the end."
+msgstr ""
+
+msgid "Bookmark"
+msgstr "نیشانە"
+
+msgid "Bookmark name:"
+msgstr "ناوی نیشانە:"
+
+msgid "Bookmark text"
+msgstr "دەقی نیشانە"
+
+msgid "Bookmark:"
+msgstr ""
+
+msgid "Bookmarks"
+msgstr "نیشانەکان"
+
+msgid "Border lines"
+msgstr "هێڵەکانی چوارچێوە"
+
+msgid "Border Painter"
+msgstr "ڕەنگکێشی چوارچێوە"
+
+msgid "Border\nPainter"
+msgstr "ڕەنگکێشی\nچوارچێوە"
+
+msgid "Borders and Shading"
+msgstr "چوارچێوە و سێبەر"
+
+msgid "Borders and Shading…"
+msgstr "چوارچێوە و سێبەر…"
+
+msgid "Bosnia and Herzegovina"
+msgstr "بۆسنیا و هەرسەک"
+
+msgid "Bosnian"
+msgstr "بۆسنەیی"
+
+msgid "Both Sides"
+msgstr "هەردوو لاو"
+
+msgid "Bottom Border"
+msgstr "چوارچێوەی خوارەوە"
+
+msgid "Bottom Left Cell"
+msgstr "خانەی خوارەوەی چەپ"
+
+msgid "Bottom Margin"
+msgstr "پەراوێزی خوارەوە"
+
+msgid "Bottom of Page"
+msgstr "خوارەوەی پەڕە"
+
+msgid "Bottom Right Cell"
+msgstr "خانەی خوارەوەی ڕاست"
+
+msgid "Box"
+msgstr "سندوق"
+
+msgid "Boxed Formula"
+msgstr "فۆرمولەی سندوقکراو"
+
+msgid "Boxed Formula (example)"
+msgstr "فۆرمولەی سندوقکراو (نموونە)"
+
+msgid "Boxed Formulas"
+msgstr "فۆرمولە سندوقکراوەکان"
+
+msgid "Braces"
+msgstr "کەوانەی چەماوە"
+
+msgid "Braces with Separator"
+msgstr "کەوانەی چەماوە لەگەڵ جیاکەرەوە"
+
+msgid "Bracket"
+msgstr "کەوانە"
+
+msgid "Brackets"
+msgstr "کەوانەکان"
+
+msgid "Brackets with Separators"
+msgstr "کەوانەکان لەگەڵ جیاکەرەوەکان"
+
+msgid "Brazil"
+msgstr "بەڕازیل"
+
+msgid "Breaks"
+msgstr "شکانەکان"
+
+msgid "Breve"
+msgstr "برێڤ"
+
+msgid "Bright Green"
+msgstr "سەوزی ڕووناک"
+
+msgid "Brighter +20%"
+msgstr "ڕووناکتر +20%"
+
+msgid "Brightness, contrast and sharpness"
+msgstr "ڕووناکی، کۆنتراست و تیژی"
+
+msgid "Browse in WordCraft…"
+msgstr "گەڕان لە WordCraft…"
+
+msgid "Building Block Gallery Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی گەلەری بلۆکی بیناسازی"
+
+msgid "Built in"
+msgstr "دامەزراو"
+
+msgid "Built-In"
+msgstr "دامەزراو"
+
+msgid "Built-in Heading styles"
+msgstr "شێوازەکانی سەردێڕی دامەزراو"
+
+msgid "Built-in style"
+msgstr "شێوازی دامەزراو"
+
+msgid "Built-in styles can't be deleted."
+msgstr "شێوازە دامەزراوەکان ناتوانرێن بسڕێنەوە."
+
+msgid "Bulgarian"
+msgstr "بولگاری"
+
+msgid "Bullet character"
+msgstr ""
+
+msgid "Bullet Library"
+msgstr "کتێبخانەی خاڵەکان"
+
+msgid "Bullets"
+msgstr "خاڵەکان"
+
+msgid "By author"
+msgstr "بەپێی نووسەر"
+
+msgid "Cabo Verde"
+msgstr "کەیپ ڤێرد"
+
+msgid "Calendar"
+msgstr "ڕۆژژمێر"
+
+msgid "Can't be deleted"
+msgstr "ناتوانرێت بسڕێتەوە"
+
+msgid "Can't find a command? Press Alt+Q and type what you want to do."
+msgstr "فەرمانێک نادۆزیتەوە؟ Alt+Q دابگرە و ئەوە بنووسە کە دەتەوێت بیکەیت."
+
+msgid "Can't find a command? Press {key} and type what you want to do."
+msgstr "فەرمانێک نادۆزیتەوە؟ {key} دابگرە و ئەوە بنووسە کە دەتەوێت بیکەیت."
+
+msgid "can't split at the first row"
+msgstr "ناتوانرێت لە یەکەم ڕیزدا دابەش بکرێت"
+
+msgid "Canada"
+msgstr "کانادا"
+
+msgid "Cancel printing"
+msgstr ""
+
+msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
+msgstr ""
+
+msgid "Canvas Member"
+msgstr "ئەندامی کانواس"
+
+msgid "Cap type"
+msgstr ""
+
+msgid "Capitalize Each Word"
+msgstr "هەر وشەیەک گەورە بکە"
+
+msgid "Capitalize first letter of sentences"
+msgstr "پیتی یەکەمی ڕستەکان گەورە بکە"
+
+msgid "Capitalize first letter of table cells"
+msgstr "پیتی یەکەمی خانەکانی خشتە گەورە بکە"
+
+msgid "Capitalize names of days"
+msgstr "ناوی ڕۆژەکان گەورە بکە"
+
+msgid "Capitalize the first word of a sentence"
+msgstr "یەکەم وشەی ڕستەیەک گەورە بکە"
+
+msgid "Caption Numbering"
+msgstr "ژمارەکردنی ژێرنووس"
+
+msgid "Caption text"
+msgstr "دەقی ژێرنووس"
+
+msgid "Caption:"
+msgstr "ژێرنووس:"
+
+msgid "Captions"
+msgstr "ژێرنووسەکان"
+
+msgid "Careful, any further back and we'll undo the invention of paper."
+msgstr "وری بە، زیاتر بگەڕێیەوە داهێنانی کاغەز هەڵدەوەشێنینەوە."
+
+msgid "Caret Character"
+msgstr "پیتی نیشانەکەر"
+
+msgid "Case changes"
+msgstr "گۆڕانکارییەکانی حاڵەت"
+
+msgid "Cases (Three Conditions)"
+msgstr "حاڵەتەکان (سێ مەرج)"
+
+msgid "Cases (Two Conditions)"
+msgstr "حاڵەتەکان (دوو مەرج)"
+
+msgid "Cases and Stacks"
+msgstr "حاڵەتەکان و کۆکراوەکان"
+
+msgid "Catalan"
+msgstr "کەتەلانی"
+
+msgid "Catalan (Valencian)"
+msgstr "کەتەلانی (ڤالێنسیایی)"
+
+msgid "Categories"
+msgstr "پۆلەکان"
+
+msgid "Categories:"
+msgstr "پۆلەکان:"
+
+msgid "Category {n}"
+msgstr "پۆلی {n}"
+
+msgid "Ceiling"
+msgstr "سەقف"
+
+msgid "Cell"
+msgstr "خانە"
+
+msgid "Cell Margins"
+msgstr "پەراوێزەکانی خانە"
+
+msgid "Cell\nMargins"
+msgstr "پەراوێزەکانی\nخانە"
+
+msgid "Center Glow"
+msgstr "درەوشانەوەی ناوەڕاست"
+
+msgid "Centered as Group"
+msgstr "بە کۆمەڵە ناوەڕاستکراو"
+
+msgid "Change Chart Type"
+msgstr "جۆری هێلکاری بگۆڕە"
+
+msgid "Change Colors"
+msgstr "ڕەنگەکان بگۆڕە"
+
+msgid "Change in y over change in x"
+msgstr "گۆڕانی y بەسەر گۆڕانی x"
+
+msgid "Change Layout"
+msgstr "شێوەڕێکخستن بگۆڕە"
+
+msgid "Change List Level"
+msgstr "ئاستی پێڕست بگۆڕە"
+
+msgid "Change Password…"
+msgstr "وشەی نهێنی بگۆڕە…"
+
+msgid "Change Picture"
+msgstr "وێنە بگۆڕە"
+
+msgid "Change Picture…"
+msgstr "وێنە بگۆڕە…"
+
+msgid "Change Shape"
+msgstr "شێوە بگۆڕە"
+
+msgid "Change Structure"
+msgstr "پێکهاتە بگۆڕە"
+
+msgid "Change to Display"
+msgstr "بگۆڕە بۆ پیشاندان"
+
+msgid "Change to Inline"
+msgstr "بگۆڕە بۆ ناوهێڵ"
+
+msgid "Change to Level 1"
+msgstr "بگۆڕە بۆ ئاستی 1"
+
+msgid "Change to Level 2"
+msgstr "بگۆڕە بۆ ئاستی 2"
+
+msgid "Change to Level 3"
+msgstr "بگۆڕە بۆ ئاستی 3"
+
+msgid "Change to Level 4"
+msgstr "بگۆڕە بۆ ئاستی 4"
+
+msgid "Change to Level 5"
+msgstr "بگۆڕە بۆ ئاستی 5"
+
+msgid "Change to Level 6"
+msgstr "بگۆڕە بۆ ئاستی 6"
+
+msgid "Change to Level 7"
+msgstr "بگۆڕە بۆ ئاستی 7"
+
+msgid "Change to Level 8"
+msgstr "بگۆڕە بۆ ئاستی 8"
+
+msgid "Change to Level 9"
+msgstr "بگۆڕە بۆ ئاستی 9"
+
+msgid "Change to Level {n}"
+msgstr ""
+
+msgid "Change to:"
+msgstr "بگۆڕە بۆ:"
+
+msgid "Change\nChart Type"
+msgstr "گۆڕینی\nجۆری هێلکاری"
+
+msgid "Change\nColors"
+msgstr "گۆڕینی\nڕەنگەکان"
+
+msgid "Changed lines:"
+msgstr "دێڕە گۆڕدراوەکان:"
+
+msgid "Changes"
+msgstr "گۆڕانکارییەکان"
+
+msgid "Change…"
+msgstr "گۆڕین…"
+
+msgid "Chapter 1"
+msgstr "بەشی 1"
+
+msgid "Chapter in a book"
+msgstr "بەشێک لە کتێب"
+
+msgid "Chapters begin at:"
+msgstr "بەشەکان دەست پێدەکەن لە:"
+
+msgid "Character Border"
+msgstr "چوارچێوەی پیت"
+
+msgid "Character code:"
+msgstr "کۆدی پیت:"
+
+msgid "Character in Range"
+msgstr "پیت لە مەودادا"
+
+msgid "Character level"
+msgstr "ئاستی پیت"
+
+msgid "Character Position"
+msgstr "شوێنی پیت"
+
+msgid "Character Scale"
+msgstr "پێوەری پیت"
+
+msgid "Character Shading"
+msgstr "سێبەری پیت"
+
+msgid "Character Spacing"
+msgstr "بۆشایی پیت"
+
+msgid "Character spacing"
+msgstr "بۆشایی پیت"
+
+msgid "Character style"
+msgstr "شێوازی پیت"
+
+msgid "Characters (no spaces)"
+msgstr "پیتەکان (بێ بۆشایی)"
+
+msgid "Characters (with spaces)"
+msgstr "پیتەکان (لەگەڵ بۆشایی)"
+
+msgid "Characters per line:"
+msgstr "پیت لە هەر دێڕێک:"
+
+msgid "Chart"
+msgstr "هێلکاری"
+
+msgid "Chart data"
+msgstr ""
+
+msgid "Chart Design"
+msgstr "دیزاینی هێلکاری"
+
+msgid "Chart Layouts"
+msgstr "شێوەڕێکخستنەکانی هێلکاری"
+
+msgid "Chart Title"
+msgstr "ناونیشانی هێلکاری"
+
+msgid "Chart types"
+msgstr ""
+
+msgid "charts and diagrams can't be moved or resized yet"
+msgstr "هێلکاری و دیاگرامەکان هێشتا ناتوانرێن بجووڵێنرێن یان قەبارەیان بگۆڕدرێت"
+
+msgid "Check"
+msgstr "پشکنین"
+
+msgid "Check Accessibility"
+msgstr "دەستگەیشتن بپشکنە"
+
+msgid "Check Again"
+msgstr ""
+
+msgid "Check box"
+msgstr ""
+
+msgid "Check Box Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی سندوقی هەڵبژاردن"
+
+msgid "Check Compatibility"
+msgstr "گونجان بپشکنە"
+
+msgid "Check for Errors"
+msgstr "هەڵەکان بپشکنە"
+
+msgid "Check for\nUpdates…"
+msgstr "پشکنین بۆ\nنوێکردنەوەکان…"
+
+msgid "Check Spelling as You Type"
+msgstr "ڕێنووس بپشکنە لە کاتی نووسین"
+
+msgid "Check spelling as you type"
+msgstr "ڕێنووس بپشکنە لە کاتی نووسین"
+
+msgid "Check\nAccessibility"
+msgstr "پشکنینی\nدەستگەیشتن"
+
+msgid "Checked styles are allowed:"
+msgstr "ئەو شێوازانەی نیشانەکراون ڕێگەپێدراون:"
+
+msgid "Checked symbol"
+msgstr "هێمای نیشانەکراو"
+
+msgid "Checking for updates…"
+msgstr "پشکنین بۆ نوێکردنەوەکان…"
+
+msgid "Chevron Down"
+msgstr "تیری خوارەوە"
+
+msgid "Chevron Up"
+msgstr "تیری سەرەوە"
+
+msgid "Chicago"
+msgstr "شیکاگۆ"
+
+msgid "Chile"
+msgstr "چیلی"
+
+msgid "China"
+msgstr "چین"
+
+msgid "Chinese (Simplified)"
+msgstr "چینی (سادەکراو)"
+
+msgid "Chinese (Traditional)"
+msgstr "چینی (نەریتی)"
+
+msgid "Choose a command"
+msgstr "فەرمانێک هەڵبژێرە"
+
+msgid "Choose a shortcut"
+msgstr "کورتەڕێیەک هەڵبژێرە"
+
+msgid "Choose date"
+msgstr ""
+
+msgid "Choose item"
+msgstr ""
+
+msgid "Choose List Item"
+msgstr "بەندی پێڕست هەڵبژێرە"
+
+msgid "Choose the sheet that holds the recipients."
+msgstr "ئەو پەڕەیە هەڵبژێرە کە وەرگرەکانی تێدایە."
+
+msgid "Circle area from its radius"
+msgstr "ڕووبەری بازنە لە نیوەتیرەکەیەوە"
+
+msgid "Circled Dot"
+msgstr "خاڵی بازنەکراو"
+
+msgid "Circled Plus"
+msgstr "کۆکردنەوەی بازنەکراو"
+
+msgid "Circled Times"
+msgstr "لێکدانی بازنەکراو"
+
+msgid "Citation Provider"
+msgstr ""
+
+msgid "Citation Style"
+msgstr "شێوازی ئاماژە"
+
+msgid "Citations"
+msgstr "ئاماژەکان"
+
+msgid "Citations & Bibliography"
+msgstr "ئاماژەکان و کتێبنامە"
+
+msgid "Clear All Formatting"
+msgstr "هەموو فۆرماتکردنەکان پاک بکەرەوە"
+
+msgid "Clear Character Formatting"
+msgstr "فۆرماتکردنی پیت پاک بکەرەوە"
+
+msgid "Clear Character Style"
+msgstr "شێوازی پیت پاک بکەرەوە"
+
+msgid "Clear Formatting Level"
+msgstr "ئاستی فۆرماتکردن پاک بکەرەوە"
+
+msgid "Clear Paragraph Formatting"
+msgstr "فۆرماتکردنی پاراگراف پاک بکەرەوە"
+
+msgid "Click a border between two cells to merge them. Esc stops."
+msgstr "کلیک لە چوارچێوەی نێوان دوو خانە بکە بۆ یەکخستنیان. Esc دەروەستێنێت."
+
+msgid "Click an item to paste it."
+msgstr "کلیک لە بەندێک بکە بۆ لکاندنی."
+
+msgid "Click level to modify:"
+msgstr "کلیک لە ئاست بکە بۆ دەستکاریکردن:"
+
+msgid "Click the empty text box the text should continue in (Esc cancels)"
+msgstr "کلیک لە سندوقی دەقی بەتاڵ بکە کە دەقەکە دەبێت بەردەوام بێت تێیدا (Esc هەڵدەوەشێنێتەوە)"
+
+msgid "Click to switch back to inserting"
+msgstr "کلیک بکە بۆ گەڕانەوە بۆ خستنەناو"
+
+msgid "Clipboard Contents"
+msgstr "ناوەڕۆکی تەختەی هەڵگرتن"
+
+msgid "Clipboard Items"
+msgstr "بەندەکانی تەختەی هەڵگرتن"
+
+msgid "Clipboard Pane"
+msgstr "پانێڵی تەختەی هەڵگرتن"
+
+msgid "Close Document"
+msgstr "بەڵگەنامە دابخە"
+
+msgid "Close Equation"
+msgstr "هاوکێشە دابخە"
+
+msgid "Close Header and Footer"
+msgstr "سەرپەڕە و ژێرپەڕە دابخە"
+
+msgid "Close Outline View"
+msgstr "بینینی پێڕستە دابخە"
+
+msgid "Close Outline\nView"
+msgstr "دابخستنی بینینی\nپێڕستە"
+
+msgid "Close\nOutline View"
+msgstr ""
+
+msgid "Clustered Bar"
+msgstr "هێڵکاری کۆکراوە"
+
+msgid "Clustered Column"
+msgstr "ستوونی کۆکراوە"
+
+msgid "cm"
+msgstr "سم"
+
+msgid "Col #:"
+msgstr "ژمارەی ستوون:"
+
+msgid "Collapse Selection"
+msgstr "هەڵبژاردە کۆبکەرەوە"
+
+msgid "Collate copies"
+msgstr "کۆپییەکان ڕێکبخە"
+
+msgid "Collect entries from:"
+msgstr "بەندەکان کۆبکەرەوە لە:"
+
+msgid "Colombia"
+msgstr "کۆلۆمبیا"
+
+msgid "Colon Equal"
+msgstr "دووخاڵ یەکسان"
+
+msgid "Color model:"
+msgstr "مۆدێلی ڕەنگ:"
+
+msgid "Color only"
+msgstr "ڕەنگ تەنها"
+
+msgid "Color: {color}"
+msgstr "ڕەنگ: {color}"
+
+msgid "Colorful"
+msgstr "ڕەنگاوڕەنگ"
+
+msgid "Column"
+msgstr "ستوون"
+
+msgid "Column Break"
+msgstr "شکانی ستوون"
+
+msgid "Column Selection"
+msgstr "هەڵبژاردنی ستوون"
+
+msgid "Column {n}"
+msgstr "ستوونی {n}"
+
+msgid "Column:"
+msgstr "ستوون:"
+
+msgid "Combine Documents"
+msgstr "بەڵگەنامەکان یەکبخە"
+
+msgid "Combo Box Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی سندوقی تێکەڵ"
+
+msgid "Commands"
+msgstr "فەرمانەکان"
+
+msgid "Commas"
+msgstr "کۆماکان"
+
+msgid "Comment edits paused. Reopen the comment with the draft."
+msgstr ""
+
+msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
+msgstr "لێدوان لە تەنیشت هەر پەڕەیەک و گۆڕانکارییە شوێنکەوتووەکان لە PDF و چاپ و وێنەکاندا؛ پێڕستی لێدوان لە کۆتایی پەڕەکانی وێب و Markdown و دەق."
+
+msgid "Comments Pane"
+msgstr "پانێڵی لێدوانەکان"
+
+msgid "Common Accent Objects"
+msgstr "شتە جەختییە باوەکان"
+
+msgid "Common Brackets"
+msgstr "کەوانە باوەکان"
+
+msgid "Common Fractions"
+msgstr "کەسرە باوەکان"
+
+msgid "Common Functions"
+msgstr "فانکشنە باوەکان"
+
+msgid "Common Large Operators"
+msgstr "ئۆپەراتۆرە گەورە باوەکان"
+
+msgid "Common Operator Structures"
+msgstr "پێکهاتە ئۆپەراتۆرییە باوەکان"
+
+msgid "Common Operators"
+msgstr "ئۆپەراتۆرە باوەکان"
+
+msgid "Common Radicals"
+msgstr "ڕادیکاڵە باوەکان"
+
+msgid "Common Subscripts and Superscripts"
+msgstr "ژێرنووس و سەرنووسی باو"
+
+msgid "Communication"
+msgstr "پەیوەندی"
+
+msgid "Community\nDiscord"
+msgstr "کۆمەڵگەی\nDiscord"
+
+msgid "Compact"
+msgstr "کۆمپاکت"
+
+msgid "Compare Documents"
+msgstr "بەڵگەنامەکان بەراورد بکە"
+
+msgid "Compare to"
+msgstr "بەراورد لەگەڵ"
+
+msgid "Compared: {changes} changes"
+msgstr "بەراوردکرا: {changes} گۆڕانکاری"
+
+msgid "Comparing with another file needs the desktop app."
+msgstr "بەراوردکردن لەگەڵ فایلێکی تر ئەپی سەر شیزنگە پێویستە."
+
+msgid "Comparison settings"
+msgstr "ڕێکخستنەکانی بەراورد"
+
+msgid "Compress Pictures"
+msgstr "وێنەکان پەستێنە"
+
+msgid "Compress punctuation at the start of a line"
+msgstr "هێماکانی سەرەتای دێڕ پەستێنە"
+
+msgid "Conference"
+msgstr "کۆنفرانس"
+
+msgid "Conference paper"
+msgstr "وتاری کۆنفرانس"
+
+msgid "CONFIDENTIAL"
+msgstr "نهێنی"
+
+msgid "Confirm password:"
+msgstr "وشەی نهێنی پشتڕاست بکەرەوە:"
+
+msgid "Connect Shapes"
+msgstr "شێوەکان ببەستەرەوە"
+
+msgid "Connection sites"
+msgstr ""
+
+msgid "Container Title"
+msgstr "ناونیشانی گلدانکەر"
+
+msgid "Content Control at Selection"
+msgstr "کۆنترۆڵی ناوەڕۆک لە هەڵبژاردە"
+
+msgid "Content Control Properties"
+msgstr "تایبەتمەندییەکانی کۆنترۆڵی ناوەڕۆک"
+
+msgid "Content controls"
+msgstr ""
+
+msgid "Contents can't be edited"
+msgstr "ناوەڕۆک ناتوانرێت دەستکاری بکرێت"
+
+msgid "Context"
+msgstr "چوارچێوە"
+
+msgctxt "numerals"
+msgid "Context"
+msgstr "چوارچێوە"
+
+msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual Tabs"
+msgstr ""
+
+msgid "Continue from previous section"
+msgstr "بەردەوام بە لە بەشی پێشوو"
+
+msgid "Continue without restoring"
+msgstr "بەردەوام بە بەبێ گەڕاندنەوە"
+
+msgid "Continuous"
+msgstr "بەردەوام"
+
+msgid "Continuous numbering"
+msgstr "ژمارەکردنی بەردەوام"
+
+msgid "Contour Integral"
+msgstr "ئینتێگراڵی کۆنتور"
+
+msgid "Contour Integral with Limits"
+msgstr "ئینتێگراڵی کۆنتور لەگەڵ سنوورەکان"
+
+msgid "Contour Integral with Stacked Limits"
+msgstr "ئینتێگراڵی کۆنتور لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Contour Integrals"
+msgstr "ئینتێگراڵەکانی کۆنتور"
+
+msgid "Controls"
+msgstr "کۆنترۆڵەکان"
+
+msgid "Conversions"
+msgstr "گۆڕینەکان"
+
+msgid "Convert between built-up and linear form"
+msgstr "بگۆڕە لە نێوان شێوەی بنیاتنراو و هێڵی"
+
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
+msgid "Convert Notes"
+msgstr "تێبینییەکان بگۆڕە"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
+
+msgid "Convert Text to Table"
+msgstr "دەق بگۆڕە بۆ خشتە"
+
+msgid "Convert Text to Table…"
+msgstr "دەق بگۆڕە بۆ خشتە…"
+
+msgid "Convert to Shapes"
+msgstr "بگۆڕە بۆ شێوەکان"
+
+msgid "Convert to Text"
+msgstr "بگۆڕە بۆ دەق"
+
+msgid "Coproduct"
+msgstr "هاوبەرهەم"
+
+msgid "Coproduct with Limits"
+msgstr "هاوبەرهەم لەگەڵ سنوورەکان"
+
+msgid "Coproduct with Lower Limit"
+msgstr "هاوبەرهەم لەگەڵ سنووری خوارەوە"
+
+msgid "Coproduct with Subscript-Superscript Limits"
+msgstr "هاوبەرهەم لەگەڵ سنوورەکانی ژێرنووس-سەرنووس"
+
+msgid "Copy Formatting"
+msgstr "فۆرماتکردن کۆپی بکە"
+
+msgid "Copy of the text a bookmark marks"
+msgstr "کۆپیی ئەو دەقەی نیشانەکە نیشانی دەدات"
+
+msgid "Copy Styles"
+msgstr "شێوازەکان کۆپی بکە"
+
+msgid "Copy to"
+msgstr "کۆپی بکە بۆ"
+
+msgid "Copyright Sign"
+msgstr "هێمای مافی لەبەرگرتنەوە"
+
+msgid "Corporate Author"
+msgstr "نووسەری کۆمپانیا"
+
+msgid "Correct accidental usage of cAPS LOCK key"
+msgstr "بەکارهێنانی هەڵەی کلیلی CAPS LOCK ڕاست بکەرەوە"
+
+msgid "Correct TWo INitial CApitals"
+msgstr "دوو پیتی سەرەتایی گەورە ڕاست بکەرەوە"
+
+msgid "Corrections"
+msgstr "ڕاستکردنەوەکان"
+
+msgid "Cosecant Function"
+msgstr "فانکشنی کۆسیکانت"
+
+msgid "Cosine 2x"
+msgstr "کۆساینوسی 2x"
+
+msgid "Cosine Function"
+msgstr "فانکشنی کۆساینوس"
+
+msgid "Costa Rica"
+msgstr "کۆستاریکا"
+
+msgid "Cotangent Function"
+msgstr "فانکشنی کۆتانجەنت"
+
+msgid "Could not check for updates:\n{error}"
+msgstr "نەتوانرا پشکنین بۆ نوێکردنەوەکان بکرێت:\n{error}"
+
+msgid "Could not save the preferences: {error}"
+msgstr ""
+
+msgid "Couldn't download {name}: {error}"
+msgstr "نەتوانرا {name} دابەزێنرێت: {error}"
+
+msgid "Couldn't get the list of languages: {error}"
+msgstr "نەتوانرا پێڕستی زمانەکان بەدەست بێت: {error}"
+
+msgid "Couldn't install: {error}"
+msgstr "نەتوانرا دامەزرێنرێت: {error}"
+
+msgid "Couldn't make WordCraft the default: {error}"
+msgstr "نەتوانرا WordCraft بکرێتە بنەڕەت: {error}"
+
+msgid "Couldn't open {path}: {error}"
+msgstr "نەتوانرا {path} بکرێتەوە: {error}"
+
+msgid "Couldn't remove: {error}"
+msgstr "نەتوانرا لاببردرێت: {error}"
+
+msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr "نەتوانرا {name} پاشەکەوت بکرێت، بۆیە هێشتا کراوەیە و هیچ ون نەبوو: {error}"
+
+msgid "Couldn't turn on downloading: {error}"
+msgstr "نەتوانرا دابەزاندن هەڵبکرێت: {error}"
+
+msgid "Count by:"
+msgstr "ژماردن بەپێی:"
+
+msgid "Count words in text boxes and notes"
+msgstr "وشەکان بژمێرە لە سندوقەکانی دەق و تێبینییەکاندا"
+
+msgid "Courtesy Title"
+msgstr "ناونیشانی ڕێز"
+
+msgid "Cover Page"
+msgstr "پەڕەی بەرگ"
+
+msgid "Craft"
+msgstr "کرافت"
+
+msgid "Create a Style"
+msgstr "شێوازێک دروست بکە"
+
+msgid "Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document."
+msgstr "پێڕستێکی چالاکی بەڵگەنامەکەت دروست بکە.\n\nڕێگەیەکی زۆر باشە بۆ ئەوەی بزانیت لە کوێیت یان بە خێرایی ناوەڕۆکەکەت بجووڵێنیت.\n\nبۆ دەستپێکردن، بڕۆ بۆ تابی Home و شێوازەکانی سەردێڕ لەسەر سەردێڕەکانی بەڵگەنامەکەت جێبەجێ بکە."
+
+msgid "Create Graphic"
+msgstr "گرافیک دروست بکە"
+
+msgid "Create Link"
+msgstr "بەستەر دروست بکە"
+
+msgid "Create New Style"
+msgstr "شێوازی نوێ دروست بکە"
+
+msgid "Create Source"
+msgstr "سەرچاوە دروست بکە"
+
+msgid "Croatian"
+msgstr "کرواتی"
+
+msgid "Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes"
+msgstr "بڕین لەسەر پەڕە تەنها لەسەر وێنە نەسووڕاوەکان کاردەکات: سەرەتا سووڕانەوە بکە 0°، یان سندوقەکانی بڕین بەکاربهێنە"
+
+msgid "Cross-reference"
+msgstr "ئاماژەی ناوخۆیی"
+
+msgid "Cross-reference text:"
+msgstr ""
+
+msgid "Cross-reference:"
+msgstr "ئاماژەی ناوخۆیی:"
+
+msgid "Ctrl+Enter starts a new page. Much tidier than pressing Enter until it happens."
+msgstr "Ctrl+Enter پەڕەیەکی نوێ دەست پێدەکات. زۆر جوانترە لە لێدانی Enter تا ڕوودەدات."
+
+msgid "Ctrl+H finds and replaces text, formatting and special characters."
+msgstr "Ctrl+H دەق و فۆرماتکردن و پیتە تایبەتەکان دەدۆزێتەوە و دەیگۆڕێت."
+
+msgid "Ctrl+K turns the selected text into a link."
+msgstr "Ctrl+K دەقی هەڵبژێردراو دەکاتە بەستەر."
+
+msgid "Ctrl+Shift+G counts your words, characters and paragraphs."
+msgstr "Ctrl+Shift+G وشە و پیت و پاراگرافەکانت دەژمێرێت."
+
+msgid "Cuba"
+msgstr "کوبا"
+
+msgid "Cube Root"
+msgstr "ڕەگی سێیەم"
+
+msgid "Current - Linear"
+msgstr "ئێستا - هێڵی"
+
+msgid "Current - Professional"
+msgstr "ئێستا - پیشەیی"
+
+msgid "Current Document"
+msgstr "بەڵگەنامەی ئێستا"
+
+msgid "Current Position"
+msgstr "شوێنی ئێستا"
+
+msgid "Current record"
+msgstr "تۆمارەکەی ئێستا"
+
+msgid "Current style: {style}"
+msgstr "شێوازی ئێستا: {style}"
+
+msgid "Curved Arrow Connector"
+msgstr "بەستەرەوەی تیری چەماوە"
+
+msgid "Curved Connector"
+msgstr "بەستەرەوەی چەماوە"
+
+msgid "Custom dictionary"
+msgstr "فەرهەنگی تایبەت"
+
+msgid "Custom Document Properties"
+msgstr "تایبەتمەندییەکانی بەڵگەنامەی تایبەت"
+
+msgid "Custom Margins…"
+msgstr "پەراوێزی تایبەت…"
+
+msgid "Custom mark:"
+msgstr "نیشانەی تایبەت:"
+
+msgid "Custom Properties"
+msgstr ""
+
+msgid "Custom range"
+msgstr "مەودای تایبەت"
+
+msgid "Custom size"
+msgstr "قەبارەی تایبەت"
+
+msgid "Custom Table of Contents…"
+msgstr "پێڕستی ناوەڕۆکی تایبەت…"
+
+msgid "Custom Watermark"
+msgstr "نیشانەی ئاوی تایبەت"
+
+msgid "Custom Watermark…"
+msgstr "نیشانەی ئاوی تایبەت…"
+
+msgid "Customize"
+msgstr "تایبەتکردن"
+
+msgid "Customize Keyboard"
+msgstr "تەختەکلیل تایبەت بکە"
+
+msgid "Customize Quick Access Toolbar"
+msgstr "شریتی ئامرازی دەستگەیشتنی خێرا تایبەت بکە"
+
+msgid "Customize Quick Access Toolbar…"
+msgstr "شریتی ئامرازی دەستگەیشتنی خێرا تایبەت بکە…"
+
+msgid "Customize Ribbon"
+msgstr "شریتی ئامرازەکان تایبەت بکە"
+
+msgid "Customize the Ribbon…"
+msgstr "شریتی ئامرازەکان تایبەت بکە…"
+
+msgid "Cycle"
+msgstr "سایکل"
+
+msgid "Cyprus"
+msgstr "قوبرس"
+
+msgid "Czech"
+msgstr "چیکی"
+
+msgid "Danish"
+msgstr "دانیمارکی"
+
+msgid "Dark Blue"
+msgstr "شینی تاریک"
+
+msgid "Dark Mode"
+msgstr "دۆخی تاریک"
+
+msgid "Dark page (white text on black)"
+msgstr "پەڕەی تاریک (دەقی سپی لەسەر ڕەش)"
+
+msgid "Dark Red"
+msgstr "سووری تاریک"
+
+msgid "Dark Variations"
+msgstr "جیاوازییە تاریکەکان"
+
+msgid "Dark with Shadow"
+msgstr "تاریک لەگەڵ سێبەر"
+
+msgid "Dark Yellow"
+msgstr "زەردی تاریک"
+
+msgid "Darker −20%"
+msgstr "تاریکتر −20%"
+
+msgid "Darkroom"
+msgstr "ژووری تاریک"
+
+msgid "Dash type"
+msgstr ""
+
+msgid "Data Labels"
+msgstr "نیشانەکانی داتا"
+
+msgid "Date & Time"
+msgstr "بەروار و کات"
+
+msgid "Date formats:"
+msgstr "فۆرماتەکانی بەروار:"
+
+msgid "Date Picker Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی هەڵبژاردنی بەروار"
+
+msgid "Day"
+msgstr "ڕۆژ"
+
+msgid "Decimal"
+msgstr "دەیی"
+
+msgid "Decorative objects only add visual interest: screen readers skip them."
+msgstr "شتە ڕازاوەکان تەنها سەرنجی بینراو زیاد دەکەن: خوێنەرەوەکانی شاشە پەڕیان پێدا دەکەن."
+
+msgid "Decorative Text"
+msgstr ""
+
+msgid "Decorative Text Styles"
+msgstr ""
+
+msgid "Decrease Indent"
+msgstr "چوونەژوورەوە کەم بکەرەوە"
+
+msgid "Deep"
+msgstr "قووڵ"
+
+msgid "Default (field language)"
+msgstr ""
+
+msgid "Default format saved."
+msgstr ""
+
+msgid "Default formatting"
+msgstr "فۆرماتکردنی بنەڕەتی"
+
+msgid "Default Paragraph Font"
+msgstr "خەتی بنەڕەتی پاراگراف"
+
+msgid "Default tab stops:"
+msgstr "وێستگەکانی تابی بنەڕەتی:"
+
+msgid "Define New Bullet"
+msgstr "خاڵی نوێ پێناسە بکە"
+
+msgid "Define New Bullet…"
+msgstr ""
+
+msgid "Define New Multilevel List"
+msgstr "پێڕستی نوێی چەندئاستی پێناسە بکە"
+
+msgid "Define New Multilevel List…"
+msgstr "پێڕستی نوێی چەندئاستی پێناسە بکە…"
+
+msgid "Define New Number Format"
+msgstr "فۆرماتی نوێی ژمارە پێناسە بکە"
+
+msgid "Deflate"
+msgstr "پەستێنەر"
+
+msgid "Delete All Comments in Document"
+msgstr ""
+
+msgid "Delete All Resolved Comments"
+msgstr ""
+
+msgid "Delete Around Caret in Equation"
+msgstr "دەوروبەری نیشانەکەر بسڕەوە لە هاوکێشەدا"
+
+msgid "Delete Back in Equation"
+msgstr "بۆ دواوە بسڕەوە لە هاوکێشەدا"
+
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
+msgid "Delete Bookmark"
+msgstr "نیشانە بسڕەوە"
+
+msgid "Delete Cells"
+msgstr "خانەکان بسڕەوە"
+
+msgid "Delete Clipboard Item"
+msgstr "بەندی تەختەی هەڵگرتن بسڕەوە"
+
+msgid "Delete Columns"
+msgstr "ستوونەکان بسڕەوە"
+
+msgid "Delete Comment"
+msgstr "لێدوان بسڕەوە"
+
+msgid "Delete in Equation"
+msgstr "لە هاوکێشەدا بسڕەوە"
+
+msgid "Delete Label"
+msgstr "نیشانە بسڕەوە"
+
+msgid "Delete Next Word"
+msgstr "وشەی داهاتوو بسڕەوە"
+
+msgid "Delete Previous Sentence"
+msgstr ""
+
+msgid "Delete Previous Word"
+msgstr "وشەی پێشوو بسڕەوە"
+
+msgid "Delete Rows"
+msgstr "ڕیزەکان بسڕەوە"
+
+msgid "Delete Selected Ink"
+msgstr "نووسینی دەستی هەڵبژێردراو بسڕەوە"
+
+msgid "Delete Table"
+msgstr "خشتە بسڕەوە"
+
+msgid "Delete Table Style"
+msgstr "شێوازی خشتە بسڕەوە"
+
+msgid "Deletions:"
+msgstr "سڕینەوەکان:"
+
+msgid "Delivery address:"
+msgstr "ناونیشانی گەیاندن:"
+
+msgid "Delta Equal To"
+msgstr "دێلتا یەکسان بە"
+
+msgid "Delta over arrow"
+msgstr "دێلتا بەسەر تیر"
+
+msgid "Demote"
+msgstr "دابەزاندن"
+
+msgid "Demote to Body Text"
+msgstr "دابەزێنە بۆ دەقی سەرەکی"
+
+msgid "Derivative as a limit"
+msgstr "گرتە وەک سنوور"
+
+msgid "Describe what this object shows, for people who can't see it."
+msgstr "باس بکە ئەم شتە چی نیشان دەدات، بۆ ئەو کەسانەی ناتوانن بیبینن."
+
+msgid "Describe what this table shows, for people who can't see it."
+msgstr "باس بکە ئەم خشتەیە چی نیشان دەدات، بۆ ئەو کەسانەی ناتوانن بیبینن."
+
+msgid "Design"
+msgstr "دیزاین"
+
+msgid "Design Mode"
+msgstr "دۆخی دیزاین"
+
+msgid "Detach Template"
+msgstr "قاڵب جیابکەرەوە"
+
+msgid "Detect language automatically"
+msgstr "زمان بە خۆکاری بناسە"
+
+msgid "Developer"
+msgstr "گەشەپێدەر"
+
+msgid "development build"
+msgstr "وەشانی گەشەپێدان"
+
+msgid "Diagonal Dots"
+msgstr "خاڵە لارەکان"
+
+msgid "Diagram"
+msgstr ""
+
+msgid "Diagram Design"
+msgstr ""
+
+msgid "Diagram Styles"
+msgstr ""
+
+msgid "Dictate"
+msgstr "دیکتەکردن"
+
+msgid "Dictionaries"
+msgstr "فەرهەنگەکان"
+
+msgid "Dictionaries folder:"
+msgstr "بوخچەی فەرهەنگەکان:"
+
+msgid "Dictionary file:"
+msgstr ""
+
+msgid "Dictionary files"
+msgstr "فایلەکانی فەرهەنگ"
+
+msgid "Different First Page"
+msgstr "پەڕەی یەکەمی جیاواز"
+
+msgid "Different Odd & Even Pages"
+msgstr "پەڕە تاک و جووتەکانی جیاواز"
+
+msgid "Differential"
+msgstr "دیفەرێنشیال"
+
+msgid "Differential theta"
+msgstr "دیفەرێنشیالی تێتا"
+
+msgid "Differential x"
+msgstr "دیفەرێنشیالی x"
+
+msgid "Differential y"
+msgstr "دیفەرێنشیالی y"
+
+msgid "Differentials"
+msgstr "دیفەرێنشیالەکان"
+
+msgid "Direct formatting"
+msgstr "فۆرماتکردنی ڕاستەوخۆ"
+
+msgid "Directory"
+msgstr "بوخچە"
+
+msgid "Discard recovery copy"
+msgstr ""
+
+msgid "Discard the recovery copy of {name}?"
+msgstr "کۆپیی گەڕاندنەوەی {name} فڕێبدرێت؟"
+
+msgid "Discard…"
+msgstr "فڕێدان…"
+
+msgid "Discord community"
+msgstr "کۆمەڵگەی Discord"
+
+msgid "Display for Review"
+msgstr "پیشاندان بۆ پێداچوونەوە"
+
+msgid "Display server:"
+msgstr ""
+
+msgid "Display text"
+msgstr "پیشاندانی دەق"
+
+msgid "Distance from text"
+msgstr "دووری لە دەق"
+
+msgid "Distance from text:"
+msgstr "دووری لە دەق:"
+
+msgid "Distribute Columns"
+msgstr "ستوونەکان بڵاو بکەرەوە"
+
+msgid "Distribute letters"
+msgstr "پیتەکان بڵاو بکەرەوە"
+
+msgid "Distribute Rows"
+msgstr "ڕیزەکان بڵاو بکەرەوە"
+
+msgid "Distribute spacing"
+msgstr "بۆشایی بڵاو بکەرەوە"
+
+msgid "Distributed"
+msgstr "بڵاوکراوە"
+
+msgid "Do Not Check Spelling or Grammar"
+msgstr "ڕێنووس یان ڕێزمان مەپشکنە"
+
+msgid "Do not check spelling or grammar"
+msgstr "ڕێنووس یان ڕێزمان مەپشکنە"
+
+msgid "DO NOT COPY"
+msgstr "کۆپی مەکە"
+
+msgid "Do Not Show in TOC"
+msgstr "لە پێڕستی ناوەڕۆکدا پیشان مەدە"
+
+msgid "Do you want to save changes to {name}?"
+msgstr "دەتەوێت گۆڕانکارییەکان لە {name} پاشەکەوت بکەیت؟"
+
+msgid "Dock Left"
+msgstr "لە چەپ جێگیر بکە"
+
+msgid "Dock Right"
+msgstr "لە ڕاست جێگیر بکە"
+
+msgid "Document End"
+msgstr "کۆتایی بەڵگەنامە"
+
+msgid "Document Formatting"
+msgstr "فۆرماتکردنی بەڵگەنامە"
+
+msgid "Document Grid"
+msgstr "تۆڕی بەڵگەنامە"
+
+msgid "Document Information"
+msgstr "زانیاری بەڵگەنامە"
+
+msgid "Document name"
+msgstr "ناوی بەڵگەنامە"
+
+msgid "Document Property"
+msgstr "تایبەتمەندی بەڵگەنامە"
+
+msgid "Document Start"
+msgstr "دەستپێکی بەڵگەنامە"
+
+msgid "Document template:"
+msgstr "قاڵبی بەڵگەنامە:"
+
+msgid "Document Text"
+msgstr "دەقی بەڵگەنامە"
+
+msgid "Document1"
+msgstr "بەڵگەنامە1"
+
+msgid "Document\nPreferences"
+msgstr "هەڵبژاردەکانی\nبەڵگەنامە"
+
+msgid "Documents you open will show up here."
+msgstr "ئەو بەڵگەنامانەی دەیکەیتەوە لێرە دەردەکەون."
+
+msgid "Does not contain"
+msgstr "تێیدا نییە"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "Dominican Republic"
+msgstr "کۆماری دۆمینیکان"
+
+msgid "Don't add space between paragraphs of the same style"
+msgstr "بۆشایی زیاد مەکە لە نێوان پاراگرافەکانی هەمان شێواز"
+
+msgid "Don't capitalize after:"
+msgstr "دوای ئەمە گەورە مەکە:"
+
+msgid "Don't hyphenate"
+msgstr "هایفێن مەکە"
+
+msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
+msgstr "ئاماژە و کتێبنامەکانی Zotero و Mendeley و EndNote مەخوێنەوە"
+
+msgid "Don't show me this tip again"
+msgstr "ئیتر ئەم ئامۆژگارییەم پیشان مەدە"
+
+msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot dash"
+msgstr "خاڵ-هێڵ"
+
+msgid "Dot-dash"
+msgstr "خاڵ-هێڵ"
+
+msgid "Dot-dot-dash"
+msgstr "خاڵ-خاڵ-هێڵ"
+
+msgid "Double"
+msgstr "دووانە"
+
+msgid "Double Bar"
+msgstr "هێڵی دووانە"
+
+msgid "Double Closing Quote"
+msgstr "نیشانەی وتەی کۆتایی دووانە"
+
+msgid "Double Dot"
+msgstr "خاڵی دووانە"
+
+msgid "Double Integral"
+msgstr "ئینتێگراڵی دووانە"
+
+msgid "Double Integral with Limits"
+msgstr "ئینتێگراڵی دووانە لەگەڵ سنوورەکان"
+
+msgid "Double Integral with Stacked Limits"
+msgstr "ئینتێگراڵی دووانە لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Double Left Arrow with Text Above"
+msgstr "تیری چەپی دووانە لەگەڵ دەق لە سەرەوە"
+
+msgid "Double Left Arrow with Text Below"
+msgstr "تیری چەپی دووانە لەگەڵ دەق لە خوارەوە"
+
+msgid "Double Left Right Arrow with Text Above"
+msgstr "تیری چەپ-ڕاستی دووانە لەگەڵ دەق لە سەرەوە"
+
+msgid "Double Left Right Arrow with Text Below"
+msgstr "تیری چەپ-ڕاستی دووانە لەگەڵ دەق لە خوارەوە"
+
+msgid "Double Opening Quote"
+msgstr "نیشانەی وتەی دەستپێکی دووانە"
+
+msgid "Double Right Arrow with Text Above"
+msgstr "تیری ڕاستی دووانە لەگەڵ دەق لە سەرەوە"
+
+msgid "Double Right Arrow with Text Below"
+msgstr "تیری ڕاستی دووانە لەگەڵ دەق لە خوارەوە"
+
+msgid "Double Spacing"
+msgstr "بۆشایی دووانە"
+
+msgid "Double Square Brackets"
+msgstr "کەوانەی چوارگۆشەیی دووانە"
+
+msgid "Double Strikethrough"
+msgstr "خەتکێشانی دووانە"
+
+msgid "Double strikethrough"
+msgstr "خەتکێشانی دووانە"
+
+msgid "Double summation"
+msgstr "کۆکردنەوەی دووانە"
+
+msgid "Double Underline"
+msgstr "ژێرهێڵی دووانە"
+
+msgid "Double Vertical Bars"
+msgstr "هێڵی ستوونی دووانە"
+
+msgid "Doughnut"
+msgstr "دۆنات"
+
+msgid "Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads."
+msgstr "داگرتن فەرهەنگ لە کۆمەڵەی فەرهەنگی LibreOffice دەهێنێت بۆ بوخچەی فەرهەنگەکان. هەریەکە مۆڵەتی خۆی (GPL، LGPL یان MPL) دەپارێزێت و وەک فایلێکی جیاواز دەمێنێتەوە کە WordCraft تەنها دەیخوێنێتەوە."
+
+msgid "Download the font. If it comes as a .zip file, unpack it."
+msgstr ""
+
+msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
+msgstr "داگرتن کوژاوە. کلیککردن لە زیادکردنی زمان… یان دامەزراندن هەڵی دەکات: پاشان WordCraft پاکێجەکانی زمان و خەتەکان لە GitHub دادەبەزێنێت."
+
+msgid "Downloading the {language} dictionary…"
+msgstr "داگرتنی فەرهەنگی {language}…"
+
+msgid "Downloading…"
+msgstr "داگرتن…"
+
+msgid "DRAFT"
+msgstr "ڕەشنووس"
+
+msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
+msgstr "چوارگۆشەیەک ڕابکێشە بۆ کێشانی خشتەیەک، یان هێڵێک بەسەر خانەکاندا بۆ دابەشکردنیان. Esc دەروەستێنێت."
+
+msgid "Draw Ink"
+msgstr "نووسینی دەستی بکێشە"
+
+msgid "Draw Table"
+msgstr "خشتە بکێشە"
+
+msgid "Draw\nTable"
+msgstr "کێشانی\nخشتە"
+
+msgid "Drawing Canvas"
+msgstr "کانواسی وێنەکێشان"
+
+msgid "Drawing Tools"
+msgstr "ئامرازەکانی وێنەکێشان"
+
+msgid "Drawing\nCanvas"
+msgstr "کانواسی\nوێنەکێشان"
+
+msgid "Drop Cap"
+msgstr "پیتی دەستپێک"
+
+msgid "Drop cap"
+msgstr "پیتی دەستپێک"
+
+msgid "Drop Cap Options…"
+msgstr "هەڵبژاردەکانی پیتی دەستپێک…"
+
+msgid "drop caps can't go in a table"
+msgstr "پیتەکانی دەستپێک ناتوانرێن بچنە ناو خشتەیەک"
+
+msgid "Drop-Down List Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی پێڕستی دابەزێنراو"
+
+msgid "Dropped"
+msgstr "فڕێدرا"
+
+msgid "Drops all formatting and pastes plain text."
+msgstr "هەموو فۆرماتکردنەکان لادەبەرێت و دەقی سادە دەلکێنێت."
+
+msgid "Dutch, Nederlands or nl"
+msgstr "هۆڵەندی، Nederlands یان nl"
+
+msgid "E-mail Messages"
+msgstr "نامەکانی ئیمەیل"
+
+msgid "East"
+msgstr "ڕۆژهەڵات"
+
+msgid "Ecuador"
+msgstr "ئێکوادۆر"
+
+msgid "Edit Comment"
+msgstr "لێدوان دەستکاری بکە"
+
+msgid "Edit Data"
+msgstr "داتا دەستکاری بکە"
+
+msgid "Edit Document"
+msgstr "بەڵگەنامە دەستکاری بکە"
+
+msgid "Edit Equation"
+msgstr "هاوکێشە دەستکاری بکە"
+
+msgid "Edit Field Code"
+msgstr "کۆدی خانە دەستکاری بکە"
+
+msgid "Edit Field…"
+msgstr "خانە دەستکاری بکە…"
+
+msgid "Edit Footer"
+msgstr "ژێرپەڕە دەستکاری بکە"
+
+msgid "Edit Header"
+msgstr "سەرپەڕە دەستکاری بکە"
+
+msgid "Edit Individual Documents…"
+msgstr "بەڵگەنامە تاکەکانی دەستکاری بکە…"
+
+msgid "Edit Items"
+msgstr "بەندەکان دەستکاری بکە"
+
+msgid "Edit Recipient List"
+msgstr "پێڕستی وەرگرەکان دەستکاری بکە"
+
+msgid "Edit Source"
+msgstr "سەرچاوە دەستکاری بکە"
+
+msgid "Edit\nData"
+msgstr "دەستکاریکردنی\nداتا"
+
+msgid "Edit\nRecipient List"
+msgstr "دەستکاریکردنی\nپێڕستی وەرگرەکان"
+
+msgid "Edited"
+msgstr "دەستکاریکرا"
+
+msgid "Editing endnote"
+msgstr "دەستکاریکردنی کۆتایینووس"
+
+msgid "Editing footnote"
+msgstr "دەستکاریکردنی پێنووس"
+
+msgid "Editing header/footer"
+msgstr "دەستکاریکردنی سەرپەڕە/ژێرپەڕە"
+
+msgid "Editing in this document is restricted."
+msgstr "دەستکاریکردن لەم بەڵگەنامەیەدا سنووردارە."
+
+msgid "Editing is blocked in Viewing mode."
+msgstr "دەستکاریکردن لە دۆخی بینیندا بلۆک کراوە."
+
+msgid "Editing — edit the document directly"
+msgstr "دەستکاریکردن — بەڵگەنامەکە ڕاستەوخۆ دەستکاری بکە"
+
+msgid "Edition"
+msgstr "وەشان"
+
+msgid "Editor"
+msgstr "دەستکاریکەر"
+
+msgid "Egypt"
+msgstr "میسر"
+
+msgid "El Salvador"
+msgstr "ئێلسەلڤادۆر"
+
+msgid "Elbow Arrow Connector"
+msgstr "بەستەرەوەی تیری ئەنگوستیلە"
+
+msgid "Elbow Connector"
+msgstr "بەستەرەوەی ئەنگوستیلە"
+
+msgid "Emphasis"
+msgstr "جەختکردنەوە"
+
+msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Empty Matrices"
+msgstr "ماتریکسە بۆشەکان"
+
+msgid "Enclose Characters"
+msgstr "پیتەکان بپۆشە"
+
+msgid "Enclosure"
+msgstr "پۆشەر"
+
+msgid "Encrypt with Password"
+msgstr "بە وشەی نهێنی کۆدی بکە"
+
+msgid "Encrypt with Password…"
+msgstr "بە وشەی نهێنی کۆدی بکە…"
+
+msgid "End of document"
+msgstr "کۆتایی بەڵگەنامە"
+
+msgid "End of section"
+msgstr "کۆتایی بەش"
+
+msgid "End of Word"
+msgstr "کۆتایی وشە"
+
+msgid "Endnote Reference"
+msgstr "ئاماژەی کۆتایینووس"
+
+msgid "Endnote Text"
+msgstr "دەقی کۆتایینووس"
+
+msgid "Endnotes"
+msgstr "کۆتایینووسەکان"
+
+msgid "Endnotes to footnotes"
+msgstr "کۆتایینووسەکان بۆ پێنووسەکان"
+
+msgid "English (Australia)"
+msgstr "ئینگلیزی (ئوسترالیا)"
+
+msgid "English (Canada)"
+msgstr "ئینگلیزی (کانادا)"
+
+msgid "English (India)"
+msgstr "ئینگلیزی (هیندستان)"
+
+msgid "English (Ireland)"
+msgstr "ئینگلیزی (ئیرلەندا)"
+
+msgid "English (New Zealand)"
+msgstr "ئینگلیزی (نیوزیلەندا)"
+
+msgid "English (South Africa)"
+msgstr "ئینگلیزی (ئەفریقای باشوور)"
+
+msgid "English (United Kingdom)"
+msgstr "ئینگلیزی (شانشینی یەکگرتوو)"
+
+msgid "English (United States)"
+msgstr "ئینگلیزی (ویلایەتە یەکگرتووەکان)"
+
+msgid "English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation."
+msgstr "ئینگلیزی، زمانەکانی ئەم بەڵگەنامەیە و هەموو پاکێجە دامەزراوەکانی زمان. پاکێجەکانی زمان فەرهەنگی ڕێنووس و هایفێنکردن زیاد دەکەن."
+
+msgid "Engrave"
+msgstr "نەقشکردن"
+
+msgid "Enlarge symbol"
+msgstr "هێما گەورە بکە"
+
+msgid "Enter a number."
+msgstr "ژمارەیەک بنووسە."
+
+msgid "Enter bookmark name:"
+msgstr "ناوی نیشانە بنووسە:"
+
+msgid "Enter formatting for number:"
+msgstr "فۆرماتکردن بۆ ژمارە بنووسە:"
+
+msgid "Enter in Equation"
+msgstr "لە هاوکێشەدا بنووسە"
+
+msgid "Enter page number:"
+msgstr "ژمارەی پەڕە بنووسە:"
+
+msgid "Entire caption"
+msgstr "هەموو ژێرنووسەکە"
+
+msgid "Entry marked."
+msgstr "بەند نیشانەکرا."
+
+msgid "Envelope #10"
+msgstr "زەرفی #10"
+
+msgid "Envelope #10   4.12\" × 9.50\""
+msgstr "زەرفی #10   4.12\" × 9.50\""
+
+msgid "Envelope Address"
+msgstr "ناونیشانی زەرف"
+
+msgid "Envelope DL   4.33\" × 8.66\""
+msgstr "زەرفی DL   4.33\" × 8.66\""
+
+msgid "Envelope Return"
+msgstr "گەڕانەوەی زەرف"
+
+msgid "Envelope size:"
+msgstr "قەبارەی زەرف:"
+
+msgid "Envelopes"
+msgstr "زەرفەکان"
+
+msgid "Equal by Definition"
+msgstr "یەکسان بە پێناسە"
+
+msgid "Equal column width"
+msgstr "پانی یەکسانی ستوون"
+
+msgid "Equal Equal"
+msgstr "یەکسان یەکسان"
+
+msgid "Equal to"
+msgstr "یەکسان بە"
+
+msgid "Equals:"
+msgstr "یەکسانە لەگەڵ:"
+
+msgid "Equation"
+msgstr "هاوکێشە"
+
+msgid "Equation frame"
+msgstr ""
+
+msgid "Equation Gallery"
+msgstr "گەلەری هاوکێشە"
+
+msgid "Equation Info"
+msgstr "زانیاری هاوکێشە"
+
+msgid "Equation Number"
+msgstr "ژمارەی هاوکێشە"
+
+msgid "Equation Options"
+msgstr "هەڵبژاردەکانی هاوکێشە"
+
+msgid "Equation options"
+msgstr ""
+
+msgid "Equatorial Guinea"
+msgstr "گینەی ئێکوادۆریاڵ"
+
+msgid "Erase Ink"
+msgstr "نووسینی دەستی بسڕەوە"
+
+msgid "Errors ({n})"
+msgstr "هەڵەکان ({n})"
+
+msgid "Esperanto"
+msgstr "ئێسپێرانتۆ"
+
+msgid "Estonian"
+msgstr "ئیستۆنی"
+
+msgid "Euler's identity"
+msgstr "ناسنامەی ئۆیلەر"
+
+msgid "Even Banded Columns"
+msgstr "ستوونە شریتییە جووتەکان"
+
+msgid "Even Banded Rows"
+msgstr "ڕیزە شریتییە جووتەکان"
+
+msgid "Even Page"
+msgstr "پەڕەی جووت"
+
+msgid "Every change is recorded as a tracked change."
+msgstr "هەموو گۆڕانکارییەک وەک گۆڕانکارییەکی شوێنکەوتوو تۆمار دەکرێت."
+
+msgid "Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel."
+msgstr "هەموو فەرمانێک بۆ سکریپت و ئەیجەنتەکانی AI بەردەستە: `wordcraft-cli mcp` بکە بۆ سێرڤەری MCP، یان ئەپەکە بە `--control <port>` دەست پێبکە بۆ کەناڵی کۆنترۆڵی JSON."
+
+msgid "Every field needs a name."
+msgstr "هەر خانەیەک پێویستی بە ناوێکە."
+
+msgid "Everyone"
+msgstr "هەمووان"
+
+msgid "Exactly"
+msgstr "بە تەواوی"
+
+msgid "Exactly {n}"
+msgstr "بە تەواوی {n}"
+
+msgid "Exceptions (optional)"
+msgstr "نائاساییەکان (ئارەزوومەندانە)"
+
+msgid "Exceptions…"
+msgstr "نائاساییەکان…"
+
+msgid "Executive   7.25\" × 10.50\""
+msgstr "Executive   7.25\" × 10.50\""
+
+msgid "Existing File or Web Page"
+msgstr "فایلی هەبوو یان پەڕەی وێب"
+
+msgid "Exit Focus"
+msgstr ""
+
+msgid "Exit Focus (Esc)"
+msgstr ""
+
+msgid "Expand or Collapse Heading"
+msgstr "سەردێڕ فراوان بکە یان کۆبکەرەوە"
+
+msgid "Exponential"
+msgstr "توانی"
+
+msgid "Exponential series"
+msgstr "زنجیرەی توانی"
+
+msgid "Export a copy to share (PDF, Word document)"
+msgstr "کۆپییەک هەناردە بکە بۆ هاوبەشکردن (PDF، بەڵگەنامەی Word)"
+
+msgid "Export Page as PNG"
+msgstr "پەڕەکە وەک PNG هەناردە بکە"
+
+msgid "Extend Selection"
+msgstr "هەڵبژاردە فراوان بکە"
+
+msgid "Extend Selection by Units"
+msgstr "هەڵبژاردە بە یەکەکان فراوان بکە"
+
+msgid "Extra space"
+msgstr "بۆشایی زیادە"
+
+msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
+msgstr "F4 دوایین کردارەکەت دووبارە دەکاتەوە. فۆرماتکردنی دە سەردێڕ لە ناکاو دەبێتە یەک کلیک و نۆ لێدان."
+
+msgid "F7 checks the spelling and grammar of the whole document."
+msgstr "F7 ڕێنووس و ڕێزمانی هەموو بەڵگەنامەکە دەپشکنێت."
+
+msgid "Faster: {command} is {key} on the keyboard."
+msgstr "خێراتر: {command} بریتییە لە {key} لەسەر تەختەکلیل."
+
+msgid "Field Code"
+msgstr ""
+
+msgid "Field code:"
+msgstr "کۆدی خانە:"
+
+msgid "Field Codes"
+msgstr "کۆدەکانی خانە"
+
+msgid "Field codes"
+msgstr ""
+
+msgid "Field codes:"
+msgstr "کۆدەکانی خانە:"
+
+msgid "Field name"
+msgstr "ناوی خانە"
+
+msgid "Field name:"
+msgstr "ناوی خانە:"
+
+msgid "Field names must be different."
+msgstr "ناوی خانەکان دەبێت جیاواز بن."
+
+msgid "Field names:"
+msgstr "ناوی خانەکان:"
+
+msgid "Field:"
+msgstr "خانە:"
+
+msgid "Field…"
+msgstr "خانە…"
+
+msgid "Figure"
+msgstr "وێنە"
+
+msgid "File locations"
+msgstr "شوێنەکانی فایل"
+
+msgid "File name:"
+msgstr "ناوی فایل:"
+
+msgid "File type"
+msgstr "جۆری فایل"
+
+msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
+msgstr "فایل › نوێ ئەم قاڵبانەی .dotx و .dotm لێرە لەژێر کەسی پیشان دەدات؛ پاشەکەوتکردن وەک قاڵبی Word لێرە دەست پێدەکات."
+
+msgid "Fill color:"
+msgstr "ڕەنگی پڕکردنەوە:"
+
+msgid "Filling in forms"
+msgstr "پڕکردنەوەی فۆرمەکان"
+
+msgid "Film"
+msgstr "فیلم"
+
+msgid "Filter and Sort"
+msgstr "فلتەر و ڕیزکردن"
+
+msgid "Filter Recipients"
+msgstr "وەرگرەکان فلتەر بکە"
+
+msgid "Find in list:"
+msgstr "لە پێڕستدا بگەڕێ:"
+
+msgid "Find Next Editable Region"
+msgstr "ناوچەی دەستکاریکردنی داهاتوو بدۆزەرەوە"
+
+msgid "Find Previous"
+msgstr "پێشوو بدۆزەرەوە"
+
+msgid "Find Recipient"
+msgstr "وەرگر بدۆزەرەوە"
+
+msgid "Find What Expression"
+msgstr "دۆزینەوەی ئێکسپرێشن"
+
+msgid "Find What Text"
+msgstr "دەقی بگەڕێ بدۆزەرەوە"
+
+msgid "Find what:"
+msgstr "بگەڕێ بۆ:"
+
+msgid "Find “{text}” in the document"
+msgstr "«{text}» لە بەڵگەنامەکەدا بدۆزەرەوە"
+
+msgid "Finding printers…"
+msgstr "دۆزینەوەی چاپکەرەکان…"
+
+msgid "Finish & Merge"
+msgstr "تەواوکردن و یەکخستن"
+
+msgid "Finish &\nMerge"
+msgstr "تەواوکردن و\nیەکخستن"
+
+msgid "Finished"
+msgstr "تەواوبوو"
+
+msgid "Finland"
+msgstr "فینلەندا"
+
+msgid "Finnish"
+msgstr "فینلەندی"
+
+msgid "First Column"
+msgstr "یەکەم ستوون"
+
+msgid "First line"
+msgstr "یەکەم دێڕ"
+
+msgid "First line:"
+msgstr "یەکەم دێڕ:"
+
+msgid "First Name"
+msgstr "ناوی یەکەم"
+
+msgid "First Record"
+msgstr "یەکەم تۆمار"
+
+msgid "First row of data contains column headers"
+msgstr "یەکەم ڕیزی داتا سەردێڕی ستوونەکانی تێدایە"
+
+msgid "Fit One Page"
+msgstr ""
+
+msgid "Fit\nOne Page"
+msgstr ""
+
+msgid "Fix Position on Page"
+msgstr "شوێن لەسەر پەڕە جێگیر بکە"
+
+msgid "Fixed Column Width"
+msgstr "پانی ستوونی جێگیر"
+
+msgid "Flat OpenDocument Text (*.fodt)"
+msgstr ""
+
+msgid "Float"
+msgstr "سەلکە"
+
+msgid "Floor"
+msgstr "زەوی"
+
+msgid "Folder path"
+msgstr "ڕێڕەوی بوخچە"
+
+msgid "Follow number with:"
+msgstr "ژمارەکە بەمە بشۆ:"
+
+msgid "Font Color"
+msgstr "ڕەنگی خەت"
+
+msgid "Font color"
+msgstr "ڕەنگی خەت"
+
+msgid "Font color:"
+msgstr "ڕەنگی خەت:"
+
+msgid "Font Dialog"
+msgstr "پەنجەرەی خەت"
+
+msgid "Font: {font}"
+msgstr "خەت: {font}"
+
+msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
+msgstr ""
+
+msgid "Font…"
+msgstr "خەت…"
+
+msgid "Footer"
+msgstr "ژێرپەڕە"
+
+msgid "Footnote and Endnote"
+msgstr "پێنووس و کۆتایینووس"
+
+msgid "Footnote Reference"
+msgstr "ئاماژەی پێنووس"
+
+msgid "Footnote Text"
+msgstr "دەقی پێنووس"
+
+msgid "Footnotes"
+msgstr "پێنووسەکان"
+
+msgid "Footnotes and endnotes"
+msgstr "پێنووسەکان و کۆتایینووسەکان"
+
+msgid "Footnotes to endnotes"
+msgstr "پێنووسەکان بۆ کۆتایینووسەکان"
+
+msgid "For which item:"
+msgstr "بۆ کام بەند:"
+
+msgid "Format Page Numbers"
+msgstr "فۆرماتی ژمارەکانی پەڕە بکە"
+
+msgid "Format Page Numbers…"
+msgstr "فۆرماتی ژمارەکانی پەڕە بکە…"
+
+msgid "Format Painter"
+msgstr "ڕەنگکێشی فۆرمات"
+
+msgid "Format Shape"
+msgstr "شێوە ڕێکبخە"
+
+msgid "Format Shape Pane"
+msgstr "پانێڵی فۆرماتکردنی شێوە"
+
+msgid "Format Shape…"
+msgstr "شێوە ڕێکبخە…"
+
+msgid "Formatted"
+msgstr "فۆرماتکرا"
+
+msgid "Formatted Text"
+msgstr "دەقی فۆرماتکراو"
+
+msgid "Formatting"
+msgstr "فۆرماتکردن"
+
+msgid "Formatting at Selection"
+msgstr "فۆرماتکردن لە هەڵبژاردە"
+
+msgid "Formatting exceptions"
+msgstr "نائاساییەکانی فۆرماتکردن"
+
+msgid "Formatting marks"
+msgstr "نیشانەکانی فۆرماتکردن"
+
+msgid "Formatting saved for new documents:"
+msgstr "فۆرماتکردنی پاشەکەوتکراو بۆ بەڵگەنامە نوێیەکان:"
+
+msgid "Formatting, case changes, white space and tables are compared; the other settings are kept for later."
+msgstr "فۆرماتکردن، گۆڕینی حاڵەت، بۆشایی سپی و خشتەکان بەراورد دەکرێن؛ ڕێکخستنەکانی تر بۆ دواتر دەپارێزرێن."
+
+msgid "Formula"
+msgstr "فۆرمولە"
+
+msgid "Formula:"
+msgstr "فۆرمولە:"
+
+msgid "Forward"
+msgstr "پێشەوە"
+
+msgid "Fraction"
+msgstr "کەسر"
+
+msgid "Fractions (1/2) as fraction characters (½)"
+msgstr "کەسرەکان (1/2) وەک پیتەکانی کەسر (½)"
+
+msgid "Frames and effects"
+msgstr "چوارچێوەکان و کاریگەرییەکان"
+
+msgid "France"
+msgstr "فەرەنسا"
+
+msgid "French (France)"
+msgstr "فەرەنسی (فەرەنسا)"
+
+msgid "From Bottom Left Corner"
+msgstr "لە گۆشەی خوارەوەی چەپەوە"
+
+msgid "From Bottom Right Corner"
+msgstr "لە گۆشەی خوارەوەی ڕاستەوە"
+
+msgid "From Center"
+msgstr "لە ناوەڕاستەوە"
+
+msgid "From text:"
+msgstr "لە دەقەوە:"
+
+msgid "From Top Left Corner"
+msgstr "لە گۆشەی سەرەوەی چەپەوە"
+
+msgid "From Top Right Corner"
+msgstr "لە گۆشەی سەرەوەی ڕاستەوە"
+
+msgid "from Unicode (hex)"
+msgstr "لە Unicode (هێکس)"
+
+msgid "From {name}"
+msgstr "لە {name}"
+
+msgid "From:"
+msgstr "لە:"
+
+msgid "Full page of the same label"
+msgstr "پەڕەی تەواو لە هەمان نیشانە"
+
+msgid "Full Saturation 100%"
+msgstr "تێری تەواو 100%"
+
+msgid "Full Screen View"
+msgstr "بینینی شاشەی تەواو"
+
+msgid "Full\nScreen"
+msgstr "شاشەی\nتەواو"
+
+msgid "Fun fact: a blank page is just a draft that hasn't been told yet."
+msgstr "خاڵێکی سەرنجڕاکێش: پەڕەیەکی بەتاڵ تەنها ڕەشنووسێکە کە هێشتا نەگوتراوە."
+
+msgid "Function"
+msgstr "فانکشن"
+
+msgid "Galician"
+msgstr "گالیسی"
+
+msgid "Gallery"
+msgstr "گەلەری"
+
+msgid "GB/T 7714"
+msgstr "GB/T 7714"
+
+msgid "Georgian"
+msgstr "گورجی"
+
+msgid "German (Germany)"
+msgstr "ئەڵمانی (ئەڵمانیا)"
+
+msgid "Germany"
+msgstr "ئەڵمانیا"
+
+msgid "Get the list of languages again"
+msgstr "پێڕستی زمانەکان دووبارە بەدەست بهێنە"
+
+msgid "Get the Missing Fonts"
+msgstr ""
+
+msgid "Get the Missing Fonts…"
+msgstr ""
+
+msgid "getartcraft.com/apps/wordcraft"
+msgstr "getartcraft.com/apps/wordcraft"
+
+msgid "Gets the list of Language packs, then this language's pack if there is one."
+msgstr "پێڕستی پاکێجەکانی زمان دەهێنێت، پاشان پاکێجی ئەم زمانە ئەگەر هەبوو."
+
+msgid "Getting the list of languages…"
+msgstr "بەدەستهێنانی پێڕستی زمانەکان…"
+
+msgid "Glow Colors"
+msgstr "ڕەنگەکانی درەوشانەوە"
+
+msgid "Go Back"
+msgstr "بگەڕێوە"
+
+msgid "Go To"
+msgstr "بڕۆ بۆ"
+
+msgid "Go to"
+msgstr "بڕۆ بۆ"
+
+msgid "Go To (⌘⌥G)"
+msgstr "بڕۆ بۆ (⌘⌥G)"
+
+msgid "Go to Record"
+msgstr "بڕۆ بۆ تۆمار"
+
+msgid "Go to what:"
+msgstr "بڕۆ بۆ چی:"
+
+msgid "Go To…"
+msgstr "بڕۆ بۆ…"
+
+msgid "Gone! Like it was never written. Mostly because it now wasn't."
+msgstr "ڕۆیشت! وەک ئەوەی هەر نەنووسرابێت. زیاتر لەبەر ئەوەی ئێستا نەنووسراوە."
+
+msgid "Good afternoon"
+msgstr "دوای نیوەڕۆ باش"
+
+msgid "Good evening"
+msgstr "ئێوارە باش"
+
+msgid "Good morning"
+msgstr "بەیانی باش"
+
+msgid "GOST (name sort)"
+msgstr "GOST (ڕیزکردن بە ناو)"
+
+msgid "GOST (title sort)"
+msgstr "GOST (ڕیزکردن بە ناونیشان)"
+
+msgid "Grab bag"
+msgstr "کیسەی هەمەجۆر"
+
+msgid "Gradient fill"
+msgstr "پڕکردنەوەی ڕەنگگۆڕین"
+
+msgid "Gradient stops"
+msgstr "وێستگەکانی ڕەنگگۆڕین"
+
+msgid "Grammar built in"
+msgstr "ڕێزمانی دامەزراو"
+
+msgid "Grave"
+msgstr "گرەیڤ"
+
+msgid "Gray 0%"
+msgstr "خۆڵەمێشی 0%"
+
+msgid "Gray-25%"
+msgstr "خۆڵەمێشی-25%"
+
+msgid "Gray-50%"
+msgstr "خۆڵەمێشی-50%"
+
+msgid "Greater than"
+msgstr "گەورەتر لە"
+
+msgid "Greater than or equal"
+msgstr "گەورەتر لە یان یەکسان"
+
+msgid "Greek"
+msgstr "یۆنانی"
+
+msgid "Greek Letters"
+msgstr "پیتە یۆنانییەکان"
+
+msgid "Green:"
+msgstr "سەوز:"
+
+msgid "Greeting Line"
+msgstr "دێڕی سڵاوکردن"
+
+msgid "Greeting\nLine"
+msgstr "دێڕی\nسڵاوکردن"
+
+msgid "Grid Table 1 Light"
+msgstr "خشتەی تۆڕی 1 ڕووناک"
+
+msgid "Grid Table 4 – Blue"
+msgstr "خشتەی تۆڕی 4 – شین"
+
+msgid "Grid Table 4 – Green"
+msgstr "خشتەی تۆڕی 4 – سەوز"
+
+msgid "Grid Table 4 – Orange"
+msgstr "خشتەی تۆڕی 4 – پرتەقاڵی"
+
+msgid "Grid Table 4 – Purple"
+msgstr "خشتەی تۆڕی 4 – مۆر"
+
+msgid "Gridlines"
+msgstr "هێڵەکانی تۆڕ"
+
+msgid "Grouping Character Above"
+msgstr "پیتی کۆمەڵەکردن لە سەرەوە"
+
+msgid "Grouping Character Below"
+msgstr "پیتی کۆمەڵەکردن لە خوارەوە"
+
+msgid "Grow Font 1 Point"
+msgstr "خەت 1 خاڵ گەورە بکە"
+
+msgid "Guatemala"
+msgstr "گواتیمالا"
+
+msgid "Gujarati"
+msgstr ""
+
+msgid "H:"
+msgstr "ب:"
+
+msgid "Hanging Indent"
+msgstr "چوونەژوورەوەی هەڵواسراو"
+
+msgid "Harvard (Anglia)"
+msgstr "هارڤارد (ئەنگلیا)"
+
+msgid "Hat"
+msgstr "کڵاو"
+
+msgid "Header"
+msgstr "سەرپەڕە"
+
+msgid "Header & Footer"
+msgstr "سەرپەڕە و ژێرپەڕە"
+
+msgid "Header Row"
+msgstr "ڕیزی سەرپەڕە"
+
+msgid "Header row"
+msgstr "ڕیزی سەرپەڕە"
+
+msgid "Header/Footer Position"
+msgstr "شوێنی سەرپەڕە/ژێرپەڕە"
+
+msgid "Headers and footers"
+msgstr "سەرپەڕە و ژێرپەڕەکان"
+
+msgid "Heading"
+msgstr "سەردێڕ"
+
+msgid "Heading 1"
+msgstr "سەردێڕ 1"
+
+msgid "Heading 2"
+msgstr "سەردێڕ 2"
+
+msgid "Heading 3"
+msgstr "سەردێڕ 3"
+
+msgid "Heading styles (levels 1–{n})"
+msgstr "شێوازەکانی سەردێڕ (ئاستەکان 1–{n})"
+
+msgid "Heading text"
+msgstr "دەقی سەردێڕ"
+
+msgid "Heading {n}"
+msgstr "سەردێڕ {n}"
+
+msgid "Hebrew"
+msgstr "عیبری"
+
+msgid "Hex:"
+msgstr "هێکس:"
+
+msgid "Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?"
+msgstr "سڵاو! من Nibم، یاریدەدەری نووسینت. ئامۆژگاری و کورتەڕێ و هەندێ جار ڕای بێ داواکاری پێشکەش دەکەم. بمێنمەوە؟"
+
+msgid "Hidden bookmarks"
+msgstr "نیشانە شاراوەکان"
+
+msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide Codes"
+msgstr "کۆدەکان بشارەوە"
+
+msgid "Hide from style lists"
+msgstr "لە پێڕستەکانی شێواز بشارەوە"
+
+msgid "Hide Ink"
+msgstr "نووسینی دەستی بشارەوە"
+
+msgid "Hide Quick Access Toolbar"
+msgstr "شریتی ئامرازی دەستگەیشتنی خێرا بشارەوە"
+
+msgid "Hide White Space"
+msgstr "بۆشایی سپی بشارەوە"
+
+msgid "Hide\nInk"
+msgstr "شاردنەوەی\nنووسینی دەستی"
+
+msgid "Hierarchy"
+msgstr "پلەبەندی"
+
+msgid "Highlight"
+msgstr "ڕووناککردنەوە"
+
+msgid "Highlight Merge Fields"
+msgstr "خانەکانی یەکخستن ڕووناک بکەرەوە"
+
+msgid "Highlight\nMerge Fields"
+msgstr "ڕووناککردنەوەی\nخانەکانی یەکخستن"
+
+msgid "Highlighter"
+msgstr "ڕووناککەرەوە"
+
+msgctxt "numerals"
+msgid "Hindi"
+msgstr "هیندی"
+
+msgid "Home folder"
+msgstr "بوخچەی سەرەکی"
+
+msgid "Honduras"
+msgstr "هۆندوراس"
+
+msgid "Hong Kong SAR"
+msgstr "هۆنگ کۆنگ SAR"
+
+msgid "Horizontal Line"
+msgstr "هێڵی ئاسۆیی"
+
+msgid "How many pages the whole document has"
+msgstr "بەڵگەنامەکە بەتەواوی چەند پەڕەیە"
+
+msgid "How many pages this section has"
+msgstr "ئەم بەشە چەند پەڕەیە"
+
+msgid "How many words the document holds"
+msgstr "بەڵگەنامەکە چەند وشەی تێدایە"
+
+msgid "HTML Format"
+msgstr "فۆرماتی HTML"
+
+msgid "Hue:"
+msgstr "ڕەنگی بنەڕەت:"
+
+msgid "Hungarian"
+msgstr "هەنگاری"
+
+msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's."
+msgstr "فایلەکانی Hunspell ی .aff و .dic لێرە (pl_PL، pt_BR، it_IT، hr_HR، tr_TR) پێش یەکانی سیستەم بەکاردێن."
+
+msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder."
+msgstr ""
+
+msgid "Hyperbolic Cosecant Function"
+msgstr "فانکشنی کۆسیکانتی هایپەربۆلیک"
+
+msgid "Hyperbolic Cosine Function"
+msgstr "فانکشنی کۆساینوسی هایپەربۆلیک"
+
+msgid "Hyperbolic Cotangent Function"
+msgstr "فانکشنی کۆتانجەنتی هایپەربۆلیک"
+
+msgid "Hyperbolic Functions"
+msgstr "فانکشنە هایپەربۆلیکەکان"
+
+msgid "Hyperbolic Secant Function"
+msgstr "فانکشنی سێکانتی هایپەربۆلیک"
+
+msgid "Hyperbolic Sine Function"
+msgstr "فانکشنی ساینوسی هایپەربۆلیک"
+
+msgid "Hyperbolic Tangent Function"
+msgstr "فانکشنی تانجەنتی هایپەربۆلیک"
+
+msgid "Hyperlink"
+msgstr "هایپەرلینک"
+
+msgid "Hyphenate at:"
+msgstr "هایفێن لە:"
+
+msgid "Hyphenate words in CAPS"
+msgstr "وشەکانی بە CAPS هایفێن بکە"
+
+msgid "Hyphenation Options…"
+msgstr "هەڵبژاردەکانی هایفێنکردن…"
+
+msgid "Hyphenation zone:"
+msgstr "ناوچەی هایفێنکردن:"
+
+msgid "Hyphens (--) as dashes (—)"
+msgstr "هایفێنەکان (--) وەک هێڵی درێژ (—)"
+
+msgid "Hypotenuse"
+msgstr "هایپۆتێنوس"
+
+msgid "I promise it's saved. I checked. Twice."
+msgstr "بەڵێن دەدەم پاشەکەوت کراوە. پشکنیم کرد. دوو جار."
+
+msgid "I'd write something myself, but I'm all nib and no ink."
+msgstr "خۆم شتێکم دەنووسی، بەڵام من هەموو نوکم و مەرەکەبم نییە."
+
+msgid "I, II, III, …"
+msgstr "I، II، III، …"
+
+msgid "i, ii, iii, …"
+msgstr "i، ii، iii، …"
+
+msgid "Icelandic"
+msgstr "ئایسلەندی"
+
+msgid "Icon Color"
+msgstr "ڕەنگی ئایکۆن"
+
+msgid "Icons"
+msgstr "ئایکۆنەکان"
+
+msgid "Identity Matrices"
+msgstr "ماتریکسە ناسنامەییەکان"
+
+msgid "IEEE"
+msgstr "IEEE"
+
+msgid "If…Then…Else"
+msgstr "ئەگەر…ئەوا…ئەگەرنا"
+
+msgid "If…Then…Else…"
+msgstr "ئەگەر…ئەوا…ئەگەرنا…"
+
+msgid "Ignore Once"
+msgstr ""
+
+msgid "Ignore punctuation characters"
+msgstr "پیتەکانی خاڵبەندی پشتگوێ بخە"
+
+msgid "Ignore web and file addresses"
+msgstr "ناونیشانی وێب و فایل پشتگوێ بخە"
+
+msgid "Ignore white-space characters"
+msgstr "پیتەکانی بۆشایی سپی پشتگوێ بخە"
+
+msgid "Ignore words in capitals"
+msgstr "وشەکانی بە پیتی گەورە پشتگوێ بخە"
+
+msgid "Ignore words with numbers"
+msgstr "وشەکانی ژمارەدار پشتگوێ بخە"
+
+msgid "Illustrations"
+msgstr "وێنەکارییەکان"
+
+msgid "Immersive"
+msgstr "قووڵ"
+
+msgid "Immersive Reader"
+msgstr "خوێنەرەوەی قووڵ"
+
+msgid "Immersive\nReader"
+msgstr "خوێنەرەوەی\nقووڵ"
+
+msgid "Imported 1 source"
+msgstr "1 سەرچاوە هاوردەکرا"
+
+msgid "Imported {n} sources"
+msgstr "{n} سەرچاوە هاوردەکرا"
+
+msgid "In Default apps, choose WordCraft for the document types you want it to open."
+msgstr "لە ئەپەکانی بنەڕەتدا، WordCraft بۆ ئەو جۆرە بەڵگەنامانە هەڵبژێرە کە دەتەوێت بیکاتەوە."
+
+msgid "In equations, typing a name after a backslash replaces it with its symbol."
+msgstr "لە هاوکێشەکاندا، نووسینی ناوێک دوای بەکسلاش هێماکەی دەگۆڕێت."
+
+msgid "In Front of Text"
+msgstr "لە پێش دەق"
+
+msgid "In Line with Text"
+msgstr "لە هێڵ لەگەڵ دەق"
+
+msgid "In margin"
+msgstr "لە پەراوێزدا"
+
+msgid "In the margin"
+msgstr "لە پەراوێزدا"
+
+msgid "Include label and number"
+msgstr "نیشانە و ژمارە لەخۆ بگرە"
+
+msgid "Include level number from:"
+msgstr "ژمارەی ئاست لەخۆ بگرە لە:"
+
+msgid "Include page numbers"
+msgstr "ژمارەکانی پەڕە لەخۆ بگرە"
+
+msgid "Increase Indent"
+msgstr "چوونەژوورەوە زیاد بکە"
+
+msgid "Indent"
+msgstr "چوونەژوورەوە"
+
+msgid "Indent from left"
+msgstr ""
+
+msgid "Indent from left:"
+msgstr "چوونەژوورەوە لە چەپەوە:"
+
+msgid "Indent Leading Spaces"
+msgstr ""
+
+msgid "Indentation"
+msgstr "چوونەژوورەوە"
+
+msgid "Indented"
+msgstr "چووەتە ژوورەوە"
+
+msgid "Indents"
+msgstr "چوونەژوورەوەکان"
+
+msgid "Indents and Spacing"
+msgstr "چوونەژوورەوە و بۆشایی"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
+
+msgid "Index and Tables"
+msgstr "پێڕست و خشتەکان"
+
+msgid "Index Heading"
+msgstr "سەردێڕی پێڕست"
+
+msgid "Index {n}"
+msgstr "پێڕستی {n}"
+
+msgid "India"
+msgstr "هیندستان"
+
+msgid "Indonesian"
+msgstr "ئیندۆنیزی"
+
+msgid "Initial column width:"
+msgstr "پانی سەرەتایی ستوون:"
+
+msgid "Initials:"
+msgstr "پیتی سەرەتایی:"
+
+msgid "Ink"
+msgstr "نووسینی دەستی"
+
+msgid "Ink Replay"
+msgstr "دووبارەکردنەوەی نووسینی دەستی"
+
+msgid "Ink to Shape"
+msgstr "نووسینی دەستی بۆ شێوە"
+
+msgid "Ink to\nMath"
+msgstr "نووسینی دەستی بۆ\nبیرکاری"
+
+msgid "Ink to\nShape"
+msgstr "نووسینی دەستی بۆ\nشێوە"
+
+msgid "Ink\nReplay"
+msgstr "دووبارەکردنەوەی\nنووسینی دەستی"
+
+msgid "Inline"
+msgstr "ناوهێڵ"
+
+msgid "Input Format"
+msgstr "فۆرماتی داخڵکردن"
+
+msgid "Insert a new equation (Alt+=)"
+msgstr "هاوکێشەیەکی نوێ بخەرە ناو (Alt+=)"
+
+msgid "Insert Above"
+msgstr "لە سەرەوە بخەرە ناو"
+
+msgid "Insert Below"
+msgstr "لە خوارەوە بخەرە ناو"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
+
+msgid "Insert Caption"
+msgstr "ژێرنووس بخەرە ناو"
+
+msgid "Insert Caption…"
+msgstr "ژێرنووس بخەرە ناو…"
+
+msgid "Insert Chart"
+msgstr "هێلکاری بخەرە ناو"
+
+msgid "Insert Citation"
+msgstr "ئاماژە بخەرە ناو"
+
+msgid "Insert Columns to the Left"
+msgstr "ستوون لە چەپەوە بخەرە ناو"
+
+msgid "Insert Columns to the Right"
+msgstr "ستوون لە ڕاستەوە بخەرە ناو"
+
+msgid "Insert Date Field"
+msgstr "خانەی بەروار بخەرە ناو"
+
+msgid "Insert Diagram"
+msgstr ""
+
+msgid "Insert Endnote"
+msgstr "کۆتایینووس بخەرە ناو"
+
+msgid "Insert Footnote"
+msgstr "پێنووس بخەرە ناو"
+
+msgid "Insert Hyperlink"
+msgstr "هایپەرلینک بخەرە ناو"
+
+msgid "Insert Index"
+msgstr "پێڕست بخەرە ناو"
+
+msgid "Insert Left"
+msgstr "لە چەپ بخەرە ناو"
+
+msgid "Insert Merge Field"
+msgstr "خانەی یەکخستن بخەرە ناو"
+
+msgid "Insert Merge\nField"
+msgstr "خستنەناوی\nخانەی یەکخستن"
+
+msgid "Insert New Equation"
+msgstr "هاوکێشەی نوێ بخەرە ناو"
+
+msgid "Insert one text or another, depending on a field's value."
+msgstr "دەقێک یان ئەوی تر بخەرە ناو، بەپێی نرخی خانەیەک."
+
+msgid "Insert Page Field"
+msgstr "خانەی پەڕە بخەرە ناو"
+
+msgid "Insert reference to:"
+msgstr "ئاماژە بخەرە ناو بۆ:"
+
+msgid "Insert Right"
+msgstr "لە ڕاست بخەرە ناو"
+
+msgid "Insert Row or Column by Clicking"
+msgstr "ڕیز یان ستوون بە کلیککردن بخەرە ناو"
+
+msgid "Insert Rows Above"
+msgstr "ڕیز لە سەرەوە بخەرە ناو"
+
+msgid "Insert Rows Below"
+msgstr "ڕیز لە خوارەوە بخەرە ناو"
+
+msgid "Insert Shapes"
+msgstr "شێوەکان بخەرە ناو"
+
+msgid "Insert SmartArt"
+msgstr "SmartArt بخەرە ناو"
+
+msgid "Insert Spike"
+msgstr "سپایک بخەرە ناو"
+
+msgid "Insert Structure"
+msgstr "پێکهاتە بخەرە ناو"
+
+msgid "Insert Symbol"
+msgstr "هێما بخەرە ناو"
+
+msgid "Insert Table"
+msgstr "خشتە بخەرە ناو"
+
+msgid "Insert Table of Authorities"
+msgstr "خشتەی دەسەلاتدارەکان بخەرە ناو"
+
+msgid "Insert Table of Figures"
+msgstr "خشتەی وێنەکان بخەرە ناو"
+
+msgid "Insert Table…"
+msgstr "خشتە بخەرە ناو…"
+
+msgid "Insert Time Field"
+msgstr "خانەی کات بخەرە ناو"
+
+msgid "Insert\nAbove"
+msgstr "خستنەناو لە\nسەرەوە"
+
+msgid "Insert\nCaption"
+msgstr "خستنەناوی\nژێرنووس"
+
+msgid "Insert\nCitation"
+msgstr "خستنەناوی\nئاماژە"
+
+msgid "Insert\nFootnote"
+msgstr "خستنەناوی\nپێنووس"
+
+msgid "Inserted"
+msgstr ""
+
+msgid "Insertions and Deletions"
+msgstr "خستنەناوەکان و سڕینەوەکان"
+
+msgid "Insertions:"
+msgstr "خستنەناوەکان:"
+
+msgid "Inside Borders"
+msgstr "چوارچێوەکانی ناوەوە"
+
+msgid "Inside Horizontal Border"
+msgstr "چوارچێوەی ئاسۆیی ناوەوە"
+
+msgid "Inside Vertical Border"
+msgstr "چوارچێوەی ستوونی ناوەوە"
+
+msgid "Inside:"
+msgstr "ناوەوە:"
+
+msgid "Inspect Styles at Selection"
+msgstr "شێوازەکان لە هەڵبژاردە بپشکنە"
+
+msgid "Install"
+msgstr "دامەزراندن"
+
+msgid "Install ({size})"
+msgstr "دامەزراندن ({size})"
+
+msgid "Install Language Pack"
+msgstr "پاکێجی زمان دامەزرێنە"
+
+msgid "Install spelling ({size})"
+msgstr "ڕێنووس دامەزرێنە ({size})"
+
+msgid "Installed"
+msgstr "دامەزراوە"
+
+msgid "Installing turns on downloading of fonts and Language packs from GitHub."
+msgstr "دامەزراندن داگرتنی خەت و پاکێجەکانی زمان لە GitHub هەڵدەکات."
+
+msgid "Installing… {percent}%"
+msgstr "دامەزراندن… {percent}%"
+
+msgid "Institution"
+msgstr "دامەزراوە"
+
+msgid "Integral"
+msgstr "ئینتێگراڵ"
+
+msgid "Integral of e^(−x²)"
+msgstr "ئینتێگراڵی e^(−x²)"
+
+msgid "Integral with Limits"
+msgstr "ئینتێگراڵ لەگەڵ سنوورەکان"
+
+msgid "Integral with Stacked Limits"
+msgstr "ئینتێگراڵ لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Integrals"
+msgstr "ئینتێگراڵەکان"
+
+msgid "Intense Emphasis"
+msgstr "جەختی توند"
+
+msgid "Intense Quote"
+msgstr "وتەی توند"
+
+msgid "Intense Reference"
+msgstr "ئاماژەی توند"
+
+msgid "Interface language:"
+msgstr "زمانی ڕووکار:"
+
+msgid "Interface size:"
+msgstr "قەبارەی ڕووکار:"
+
+msgid "Interface theme:"
+msgstr "شێوازی ڕووکار:"
+
+msgid "Interface\nTheme"
+msgstr "شێوازی\nڕووکار"
+
+msgid "Internet addresses as links"
+msgstr "ناونیشانەکانی ئینتەرنێت وەک بەستەر"
+
+msgid "Intersection with Limits"
+msgstr "یەکتربڕین لەگەڵ سنوورەکان"
+
+msgid "Intersection with Lower Limit"
+msgstr "یەکتربڕین لەگەڵ سنووری خوارەوە"
+
+msgid "Intersection with Subscript-Superscript Limits"
+msgstr "یەکتربڕین لەگەڵ سنوورەکانی ژێرنووس-سەرنووس"
+
+msgid "Inverse"
+msgstr ""
+
+msgid "Inverse Cosecant Function"
+msgstr "فانکشنی کۆسیکانتی پێچەوانە"
+
+msgid "Inverse Cosine Function"
+msgstr "فانکشنی کۆساینوسی پێچەوانە"
+
+msgid "Inverse Cotangent Function"
+msgstr "فانکشنی کۆتانجەنتی پێچەوانە"
+
+msgid "Inverse Functions"
+msgstr "فانکشنە پێچەوانەکان"
+
+msgid "Inverse Hyperbolic Cosecant Function"
+msgstr "فانکشنی کۆسیکانتی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Hyperbolic Cosine Function"
+msgstr "فانکشنی کۆساینوسی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Hyperbolic Cotangent Function"
+msgstr "فانکشنی کۆتانجەنتی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Hyperbolic Functions"
+msgstr "فانکشنە هایپەربۆلیکە پێچەوانەکان"
+
+msgid "Inverse Hyperbolic Secant Function"
+msgstr "فانکشنی سێکانتی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Hyperbolic Sine Function"
+msgstr "فانکشنی ساینوسی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Hyperbolic Tangent Function"
+msgstr "فانکشنی تانجەنتی هایپەربۆلیکی پێچەوانە"
+
+msgid "Inverse Secant Function"
+msgstr "فانکشنی سێکانتی پێچەوانە"
+
+msgid "Inverse Sine Function"
+msgstr "فانکشنی ساینوسی پێچەوانە"
+
+msgid "Inverse Tangent Function"
+msgstr "فانکشنی تانجەنتی پێچەوانە"
+
+msgid "Ionosphere"
+msgstr "ئایۆنۆسفێر"
+
+msgid "Iraq"
+msgstr "عێراق"
+
+msgid "Ireland"
+msgstr "ئیرلەندا"
+
+msgid "Irish"
+msgstr "ئیرلەندی"
+
+msgid "Is blank"
+msgstr "بەتاڵە"
+
+msgid "Is not blank"
+msgstr "بەتاڵ نییە"
+
+msgid "ISO 690 (author-date)"
+msgstr "ISO 690 (نووسەر-بەروار)"
+
+msgid "ISO 690 (numerical)"
+msgstr "ISO 690 (ژمارەیی)"
+
+msgid "Issue"
+msgstr "ژمارە"
+
+msgid "It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?"
+msgstr "وا دیارە نامەیەک دەنووسیت. دەتەوێت زەرفێکی بۆ، یان قاڵبێکی نامە بۆ دەستپێکردن؟"
+
+msgid "Italy"
+msgstr "ئیتالیا"
+
+msgid "Item Color"
+msgstr ""
+
+msgid "Its dictionary couldn't be read: {reason}"
+msgstr "فەرهەنگەکەی نەخوێندرایەوە: {reason}"
+
+msgid "Its licence limits who may use it: read the terms first."
+msgstr ""
+
+msgid "Jamaica"
+msgstr "جامایکا"
+
+msgid "Join Lines"
+msgstr ""
+
+msgid "Join the ArtCraft community on Discord"
+msgstr "بەشداری کۆمەڵگەی ArtCraft بکە لە Discord"
+
+msgid "Join us on Discord: discord.gg/artcraft"
+msgstr "پێکەوە بین لە Discord: discord.gg/artcraft"
+
+msgid "Jordan"
+msgstr "ئوردن"
+
+msgid "Journal"
+msgstr "گۆڤار"
+
+msgid "Journal article"
+msgstr "وتاری گۆڤار"
+
+msgid "Justification of a display equation"
+msgstr "هاوتەریبکردنی هاوکێشەی نیشاندەر"
+
+msgid "Justified"
+msgstr "هاوتەریبکراو"
+
+msgid "Kazakhstan"
+msgstr "کازاخستان"
+
+msgid "Keep Lines Together"
+msgstr "دێڕەکان پێکەوە بهێڵەرەوە"
+
+msgid "Keep lines together"
+msgstr "دێڕەکان پێکەوە بهێڵەرەوە"
+
+msgid "Keep me around"
+msgstr "بمهێڵەرەوە"
+
+msgid "Keep Text Only"
+msgstr "تەنها دەق بهێڵەرەوە"
+
+msgid "Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password."
+msgstr "وشەی نهێنی لە شوێنێکی سەلامەت دابنێ: بەبێ ئەو هیچ کەس، تەنانەت WordCraftیش، ناتوانێت بەڵگەنامەکە بکاتەوە. هەردوو سندوقەکە بەتاڵ بهێڵەرەوە بۆ لابردنی وشەی نهێنی."
+
+msgid "Keep with Next"
+msgstr "لەگەڵ داهاتوو بهێڵەرەوە"
+
+msgid "Keep with next"
+msgstr "لەگەڵ داهاتوو بهێڵەرەوە"
+
+msgid "Keeps the fonts and formatting of the copied text."
+msgstr "خەت و فۆرماتکردنی دەقی کۆپیکراو دەپارێزێت."
+
+msgid "Kerning for fonts:"
+msgstr "کێرنینگ بۆ خەتەکان:"
+
+msgid "Keyboard shortcuts:"
+msgstr "کورتەڕێکانی تەختەکلیل:"
+
+msgid "Keys for this command:"
+msgstr "کلیلەکانی ئەم فەرمانە:"
+
+msgid "Kuwait"
+msgstr "کوەیت"
+
+msgid "Label changes with:"
+msgstr "نیشانە دەگۆڕێت لەگەڵ:"
+
+msgid "Label:"
+msgstr "نیشانە:"
+
+msgid "Language data"
+msgstr "داتای زمان"
+
+msgid "Language Packs"
+msgstr "پاکێجەکانی زمان"
+
+msgid "Language packs"
+msgstr ""
+
+msgid "Language packs aren't available in the browser"
+msgstr ""
+
+msgid "Language packs aren't available in the browser."
+msgstr "پاکێجەکانی زمان لە وێبگەڕدا بەردەست نین."
+
+msgid "Language packs come from a test source: {source}"
+msgstr "پاکێجەکانی زمان لە سەرچاوەیەکی تاقیکارییەوە دێن: {source}"
+
+msgid "Language packs need the font store folder, and there is none on this computer."
+msgstr "پاکێجەکانی زمان پێویستیان بە بوخچەی کۆگای خەت هەیە، و لەم کۆمپیوتەرەدا نییە."
+
+msgid "Language Preferences…"
+msgstr "هەڵبژاردەکانی زمان…"
+
+msgid "Languages"
+msgstr ""
+
+msgid "Large\nOperator"
+msgstr "ئۆپەراتۆری\nگەورە"
+
+msgid "Largest Only"
+msgstr "تەنها گەورەترین"
+
+msgid "Lasso Select"
+msgstr "هەڵبژاردنی لاسۆ"
+
+msgid "Lasso selection"
+msgstr ""
+
+msgid "Last Column"
+msgstr "دوایین ستوون"
+
+msgid "Last Modified"
+msgstr ""
+
+msgid "Last Name"
+msgstr "ناوی کۆتایی"
+
+msgid "Last Record"
+msgstr "دوایین تۆمار"
+
+msgid "Last, First; Last, First"
+msgstr "کۆتایی، یەکەم؛ کۆتایی، یەکەم"
+
+msgid "Latin text font:"
+msgstr "خەتی دەقی لاتینی:"
+
+msgid "Latvian"
+msgstr "لاتیڤی"
+
+msgid "Layout & Properties"
+msgstr ""
+
+msgid "Layout Summary"
+msgstr "کورتەی شێوەڕێکخستن"
+
+msgid "Layouts"
+msgstr "شێوەڕێکخستنەکان"
+
+msgid "Leader"
+msgstr "پڕکەرەوە"
+
+msgid "Leave a recipient out of the merge when a field has this value."
+msgstr "وەرگرێک لە یەکخستنەکە لابدە کاتێک خانەیەک ئەم نرخەی هەیە."
+
+msgid "Leave Equation"
+msgstr "هاوکێشە جێبهێڵە"
+
+msgid "Leave out the date and time of comments and tracked changes when saving"
+msgstr "کات و بەرواری لێدوان و گۆڕانکارییە شوێنکەوتووەکان لە کاتی پاشەکەوتکردن لابدە"
+
+msgid "Leave the equation (Esc)"
+msgstr "هاوکێشەکە جێبهێڵە (Esc)"
+
+msgid "leave the equation first"
+msgstr "سەرەتا هاوکێشەکە جێبهێڵە"
+
+msgid "Leave the label out of the caption"
+msgstr "نیشانەکە لە ژێرنووسەکە لابدە"
+
+msgid "Lebanon"
+msgstr "لوبنان"
+
+msgid "Left Arrow with Text Above"
+msgstr "تیری چەپ لەگەڵ دەق لە سەرەوە"
+
+msgid "Left Arrow with Text Below"
+msgstr "تیری چەپ لەگەڵ دەق لە خوارەوە"
+
+msgid "Left Border"
+msgstr "چوارچێوەی چەپ"
+
+msgid "Left border"
+msgstr "چوارچێوەی چەپ"
+
+msgid "Left Bracket Twice"
+msgstr "کەوانەی چەپ دوو جار"
+
+msgid "Left indent"
+msgstr "چوونەژوورەوەی چەپ"
+
+msgid "Left Margin"
+msgstr "پەراوێزی چەپ"
+
+msgid "Left Only"
+msgstr "تەنها چەپ"
+
+msgid "Left Right Arrow Above"
+msgstr "تیری چەپ-ڕاست لە سەرەوە"
+
+msgid "Left Right Arrow with Text Above"
+msgstr "تیری چەپ-ڕاست لەگەڵ دەق لە سەرەوە"
+
+msgid "Left Right Arrow with Text Below"
+msgstr "تیری چەپ-ڕاست لەگەڵ دەق لە خوارەوە"
+
+msgid "Left Subscript-Superscript"
+msgstr "ژێرنووس-سەرنووسی چەپ"
+
+msgid "Left-to-right"
+msgstr "چەپ بۆ ڕاست"
+
+msgid "Left-to-Right Text Direction"
+msgstr "ئاراستەی دەقی چەپ بۆ ڕاست"
+
+msgid "Leftwards Arrow Above"
+msgstr "تیری چەپەوە لە سەرەوە"
+
+msgid "Leftwards Harpoon Above"
+msgstr "هارپوونی چەپەوە لە سەرەوە"
+
+msgid "Legal   8.50\" × 14.00\""
+msgstr "Legal   8.50\" × 14.00\""
+
+msgid "Legal style numbering"
+msgstr "ژمارەکردنی شێوازی یاسایی"
+
+msgid "Legend"
+msgstr "ڕوونکەرەوە"
+
+msgid "Less Contrast −20%"
+msgstr "کۆنتراستی کەمتر −20%"
+
+msgid "Less than"
+msgstr "کەمتر لە"
+
+msgid "Less than or equal"
+msgstr "کەمتر لە یان یەکسان"
+
+msgctxt "template"
+msgid "Letter"
+msgstr "نامە"
+
+msgid "Letter   8.50\" × 11.00\""
+msgstr "Letter   8.50\" × 11.00\""
+
+msgid "Letter headings"
+msgstr "سەردێڕەکانی نامە"
+
+msgid "Letter template"
+msgstr "قاڵبی نامە"
+
+msgid "Letter-Like Symbols"
+msgstr "هێماکانەی وەک پیت"
+
+msgid "Letters"
+msgstr "پیتەکان"
+
+msgid "Level 5"
+msgstr "ئاستی 5"
+
+msgid "Level 6"
+msgstr "ئاستی 6"
+
+msgid "Level 7"
+msgstr "ئاستی 7"
+
+msgid "Level 8"
+msgstr "ئاستی 8"
+
+msgid "Level 9"
+msgstr "ئاستی 9"
+
+msgid "Level {n}"
+msgstr "ئاستی {n}"
+
+msgid "Levels:"
+msgstr "ئاستەکان:"
+
+msgid "Licence: {licence}. Source: {source}"
+msgstr "مۆڵەت: {licence}. سەرچاوە: {source}"
+
+msgid "Liechtenstein"
+msgstr "لیختنشتاین"
+
+msgid "Light Variations"
+msgstr "جیاوازییە ڕووناکەکان"
+
+msgid "Light with Outline"
+msgstr "ڕووناک لەگەڵ هێڵکاری"
+
+msgid "Limit"
+msgstr "سنوور"
+
+msgid "Limit and"
+msgstr "سنوور و"
+
+msgid "Limit and\nLog"
+msgstr "سنوور و\nلۆگ"
+
+msgid "Limit consecutive hyphens to:"
+msgstr "هایفێنە یەک لەدوای یەکەکان سنووردار بکە بە:"
+
+msgid "Limit Example"
+msgstr "نموونەی سنوور"
+
+msgid "Limit formatting to a selection of styles"
+msgstr "فۆرماتکردن سنووردار بکە بە هەڵبژاردەیەکی شێوازەکان"
+
+msgid "Line and Page Breaks"
+msgstr "شکانی دێڕ و پەڕە"
+
+msgid "Line and Paragraph Spacing"
+msgstr "بۆشایی دێڕ و پاراگراف"
+
+msgid "Line between"
+msgstr "هێڵ لە نێوان"
+
+msgid "Line Break"
+msgstr "شکانی دێڕ"
+
+msgid "Line breaking"
+msgstr "شکانی دێڕ"
+
+msgid "Line End"
+msgstr "کۆتایی دێڕ"
+
+msgid "Line Number"
+msgstr "ژمارەی دێڕ"
+
+msgid "Line Numbering Options…"
+msgstr "هەڵبژاردەکانی ژمارەکردنی دێڕ…"
+
+msgid "Line Numbers"
+msgstr "ژمارەکانی دێڕ"
+
+msgid "Line Spacing"
+msgstr "بۆشایی دێڕ"
+
+msgid "Line Spacing Options…"
+msgstr "هەڵبژاردەکانی بۆشایی دێڕ…"
+
+msgid "Line spacing:"
+msgstr "بۆشایی دێڕ:"
+
+msgid "Line Start"
+msgstr "دەستپێکی دێڕ"
+
+msgid "Linear Diagonal - Bottom Left to Top Right"
+msgstr "لاری هێڵی - خوارەوەی چەپ بۆ سەرەوەی ڕاست"
+
+msgid "Linear Diagonal - Bottom Right to Top Left"
+msgstr "لاری هێڵی - خوارەوەی ڕاست بۆ سەرەوەی چەپ"
+
+msgid "Linear Diagonal - Top Left to Bottom Right"
+msgstr "لاری هێڵی - سەرەوەی چەپ بۆ خوارەوەی ڕاست"
+
+msgid "Linear Diagonal - Top Right to Bottom Left"
+msgstr "لاری هێڵی - سەرەوەی ڕاست بۆ خوارەوەی چەپ"
+
+msgid "Linear Down"
+msgstr "هێڵی خوارەوە"
+
+msgid "Linear Fraction"
+msgstr "کەسری هێڵی"
+
+msgid "Linear Left"
+msgstr "هێڵی چەپ"
+
+msgid "Linear Right"
+msgstr "هێڵی ڕاست"
+
+msgid "Linear Up"
+msgstr "هێڵی سەرەوە"
+
+msgid "Lines and characters"
+msgstr "دێڕەکان و پیتەکان"
+
+msgid "Lines only"
+msgstr "تەنها دێڕەکان"
+
+msgid "Lines per page:"
+msgstr "دێڕ لە هەر پەڕەیەک:"
+
+msgid "Lines to drop:"
+msgstr "دێڕ بۆ داکەوتن:"
+
+msgid "Link entries to their headings"
+msgstr "بەندەکان بە سەردێڕەکانیان ببەستەرەوە"
+
+msgid "Link level to style:"
+msgstr "ئاست بە شێواز ببەستەرەوە:"
+
+msgid "Link to Previous"
+msgstr "ببەستەرەوە بە پێشوو"
+
+msgid "Link to:"
+msgstr "ببەستەرەوە بە:"
+
+msgid "Linked style (paragraph and character)"
+msgstr "شێوازی بەستەرکراو (پاراگراف و پیت)"
+
+msgid "Links and References"
+msgstr "بەستەرەکان و ئاماژەکان"
+
+msgid "Link…"
+msgstr "بەستەر…"
+
+msgid "Linux display server"
+msgstr ""
+
+msgid "List Definition"
+msgstr "پێناسەی پێڕست"
+
+msgid "List entries"
+msgstr "بەندەکانی پێڕست"
+
+msgid "List Paragraph"
+msgstr "پاراگرافی پێڕست"
+
+msgid "List Table 3 – Blue"
+msgstr "خشتەی پێڕست 3 – شین"
+
+msgid "List Table 3 – Green"
+msgstr "خشتەی پێڕست 3 – سەوز"
+
+msgid "List Table 3 – Orange"
+msgstr "خشتەی پێڕست 3 – پرتەقاڵی"
+
+msgid "List Table 3 – Purple"
+msgstr "خشتەی پێڕست 3 – مۆر"
+
+msgid "Lit from Bottom"
+msgstr "ڕووناککراو لە خوارەوە"
+
+msgid "Lit from Top"
+msgstr "ڕووناککراو لە سەرەوە"
+
+msgid "Lithuanian"
+msgstr "لیتوانی"
+
+msgid "Load System Installed Fonts…"
+msgstr "خەتە دامەزراوەکانی سیستەم بار بکە…"
+
+msgid "Loaded {count} system fonts."
+msgstr "{count} خەتی سیستەم بارکرا."
+
+msgid "Local font access is not supported by your browser."
+msgstr "دەستگەیشتن بە خەتی ناوخۆیی لەلایەن وێبگەڕەکەتەوە پشتگیری ناکرێت."
+
+msgid "Local font access was denied."
+msgstr "دەستگەیشتن بە خەتی ناوخۆیی ڕەتکرایەوە."
+
+msgid "Local recovery is unavailable or still loading."
+msgstr "گەڕاندنەوەی ناوخۆیی بەردەست نییە یان هێشتا بار دەکرێت."
+
+msgid "Location: {path}"
+msgstr "شوێن: {path}"
+
+msgid "Lock aspect ratio"
+msgstr "ڕێژەی لایەکان قفڵ بکە"
+
+msgid "Lock Fields"
+msgstr "خانەکان قفڵ بکە"
+
+msgid "Log"
+msgstr "لۆگ"
+
+msgid "Logarithm"
+msgstr "لۆگاریتم"
+
+msgid "Logarithm with Base"
+msgstr "لۆگاریتم لەگەڵ بنکە"
+
+msgid "Logical AND"
+msgstr "ANDی لۆجیکی"
+
+msgid "Logical AND with Limits"
+msgstr "ANDی لۆجیکی لەگەڵ سنوورەکان"
+
+msgid "Logical OR"
+msgstr "ORی لۆجیکی"
+
+msgid "Logical OR with Limits"
+msgstr "ORی لۆجیکی لەگەڵ سنوورەکان"
+
+msgid "Lorem ipsum: because the real words are still at the café."
+msgstr "لۆرێم ئیپسۆم: چونکە وشە ڕاستەقینەکان هێشتا لە کافتریایە."
+
+msgid "Lum:"
+msgstr "ڕووناکی:"
+
+msgid "Luxembourg"
+msgstr "لوکسەمبورگ"
+
+msgid "Macao SAR"
+msgstr "ماکاو SAR"
+
+msgid "Macedonian"
+msgstr "مەقدوونی"
+
+msgid "Macro name:"
+msgstr "ناوی ماکرۆ:"
+
+msgid "Macros"
+msgstr "ماکرۆکان"
+
+msgid "Made from the author and year when empty"
+msgstr "کاتێک بەتاڵە لە نووسەر و ساڵ دروست دەکرێت"
+
+msgid "Magazine or newspaper article"
+msgstr "وتاری گۆڤار یان ڕۆژنامە"
+
+msgid "Mail Merge"
+msgstr "یەکخستنی نامە"
+
+msgid "Mailings"
+msgstr "نامەناردن"
+
+msgid "Main entry:"
+msgstr "بەندی سەرەکی:"
+
+msgid "Make WordCraft the default for Word documents…"
+msgstr "WordCraft بکە بە بنەڕەت بۆ بەڵگەنامەکانی Word…"
+
+msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
+msgstr "شریتی ئامرازەکان، پێڕستەکان و پەنجەرەکان گەورەتر یان بچووکتر دەکات. خۆکار شوێنی پێوەری پیشاندانی سیستەمەکەت دەکەوێت؛ 100% یەک پیکسڵی شاشەیە بۆ هەر خاڵێک. گەورەکردنی بەڵگەنامە جیاوازە."
+
+msgid "Malaysia"
+msgstr "مالیزیا"
+
+msgid "Manage Sources"
+msgstr "سەرچاوەکان بەڕێوەببە"
+
+msgid "Manage Styles"
+msgstr "شێوازەکان بەڕێوەببە"
+
+msgid "Manage Styles…"
+msgstr "شێوازەکان بەڕێوەببە…"
+
+msgid "Manual Hyphenation"
+msgstr "هایفێنکردنی دەستی"
+
+msgid "Manual hyphenation is complete."
+msgstr "هایفێنکردنی دەستی تەواو بوو."
+
+msgid "Manual Line Break"
+msgstr "شکانی دێڕی دەستی"
+
+msgid "Manual Page Break"
+msgstr "شکانی پەڕەی دەستی"
+
+msgid "Manual…"
+msgstr "دەستی…"
+
+msgid "Many pages"
+msgstr "پەڕەی زۆر"
+
+msgid "Mark"
+msgstr "نیشانەکردن"
+
+msgid "Mark All"
+msgstr "هەموو نیشانە بکە"
+
+msgid "Mark as decorative"
+msgstr "وەک ڕازاوە نیشانە بکە"
+
+msgid "Mark Citation"
+msgstr "ئاماژە نیشانە بکە"
+
+msgid "Mark Entry"
+msgstr "بەند نیشانە بکە"
+
+msgid "Mark Entry…"
+msgstr "بەند نیشانە بکە…"
+
+msgid "Mark grammar errors as you type"
+msgstr "هەڵەکانی ڕێزمان نیشانە بکە لە کاتی نووسین"
+
+msgid "Mark Index Entry"
+msgstr "بەندی پێڕست نیشانە بکە"
+
+msgid "Mark selected text as:"
+msgstr "دەقی هەڵبژێردراو نیشانە بکە وەک:"
+
+msgid "Mark the whole document as:"
+msgstr ""
+
+msgid "Mark\nCitation"
+msgstr "نیشانەکردنی\nئاماژە"
+
+msgid "Mark\nEntry"
+msgstr "نیشانەکردنی\nبەند"
+
+msgid "Markdown (*.md)"
+msgstr "Markdown (*.md)"
+
+msgid "Markdown Source"
+msgstr ""
+
+msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Match case"
+msgstr "حاڵەت بگونجێنە"
+
+msgid "Match Fields"
+msgstr "خانەکان بگونجێنە"
+
+msgid "Match prefix"
+msgstr "پێشگر بگونجێنە"
+
+msgid "Match suffix"
+msgstr "پاشگر بگونجێنە"
+
+msgid "Matches: {count}"
+msgstr "گونجان: {count}"
+
+msgid "Math AutoCorrect"
+msgstr "ڕاستکردنەوەی خۆکاری بیرکاری"
+
+msgid "Matrices with Brackets"
+msgstr "ماتریکسەکان لەگەڵ کەوانە"
+
+msgid "Matrix"
+msgstr "ماتریکس"
+
+msgid "Maximum Example"
+msgstr "نموونەی زۆرترین"
+
+msgid "Measured By"
+msgstr "پێوانەکراو بە"
+
+msgid "Measurement units:"
+msgstr "یەکەکانی پێوانە:"
+
+msgid "Merge cells before split"
+msgstr "خانەکان یەکبخە پێش دابەشکردن"
+
+msgid "Merge Formatting"
+msgstr "یەکخستنی فۆرماتکردن"
+
+msgid "Merge Record #"
+msgstr "ژمارەی تۆماری یەکخستن"
+
+msgid "Mesosphere"
+msgstr "مێزۆسفێر"
+
+msgid "Mexico"
+msgstr "مەکسیک"
+
+msgid "Midline Dots"
+msgstr "خاڵەکانی ناوەڕاستی هێڵ"
+
+msgid "Minus Equal"
+msgstr "کەمکردنەوە یەکسان"
+
+msgid "Mirror indents"
+msgstr "چوونەژوورەوەکان ئاوێنە بکە"
+
+msgid "Mirror margins"
+msgstr "پەراوێزەکان ئاوێنە بکە"
+
+msgid "Mirrored"
+msgstr "ئاوێنەکراو"
+
+msgid "Missing Fonts"
+msgstr ""
+
+msgid "Missing fonts"
+msgstr ""
+
+msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
+msgstr "MIT یان Apache-2.0. مافی لەبەرگرتنەوە (c) 2026 تیمی ArtCraft و بەشداربووانی WordCraft."
+
+msgid "MLA"
+msgstr "MLA"
+
+msgid "mm"
+msgstr "ملم"
+
+msgid "Moderate"
+msgstr "مامناوەند"
+
+msgid "Modify Style"
+msgstr "شێواز دەستکاری بکە"
+
+msgid "Modify Table Style"
+msgstr "شێوازی خشتە دەستکاری بکە"
+
+msgid "Modify Table Style…"
+msgstr "شێوازی خشتە دەستکاری بکە…"
+
+msgid "Modify…"
+msgstr "دەستکاریکردن…"
+
+msgid "Mon"
+msgstr "دووشەممە"
+
+msgid "Monaco"
+msgstr "مۆناکۆ"
+
+msgid "Montenegro"
+msgstr "مۆنتینیگرۆ"
+
+msgid "Month"
+msgstr "مانگ"
+
+msgid "More >>"
+msgstr "زیاتر >>"
+
+msgid "More Colors…"
+msgstr "ڕەنگی زیاتر…"
+
+msgid "More Columns…"
+msgstr "ستوونی زیاتر…"
+
+msgid "More Commands…"
+msgstr "فەرمانی زیاتر…"
+
+msgid "More Contrast +20%"
+msgstr "کۆنتراستی زیاتر +20%"
+
+msgid "More Gradients…"
+msgstr "ڕەنگگۆڕینی زیاتر…"
+
+msgid "More options"
+msgstr "هەڵبژاردەی زیاتر"
+
+msgid "More Paper Sizes…"
+msgstr "قەبارەی کاغەزی زیاتر…"
+
+msgid "More Symbols…"
+msgstr "هێمای زیاتر…"
+
+msgid "More tabs"
+msgstr "تابی زیاتر"
+
+msgid "More templates →"
+msgstr "قاڵبی زیاتر →"
+
+msgid "More Underlines…"
+msgstr "ژێرهێڵی زیاتر…"
+
+msgid "Morocco"
+msgstr "مەغریب"
+
+msgid "Mouse wheel scroll speed:"
+msgstr ""
+
+msgid "Move in Equation"
+msgstr "لە هاوکێشەدا بجووڵێنە"
+
+msgid "Move or Resize"
+msgstr "بجووڵێنە یان قەبارە بگۆڕە"
+
+msgid "Move Pane: {title}"
+msgstr "پانێڵ بجووڵێنە: {title}"
+
+msgid "Move Paragraph Down"
+msgstr "پاراگراف بۆ خوارەوە بجووڵێنە"
+
+msgid "Move Paragraph Up"
+msgstr "پاراگراف بۆ سەرەوە بجووڵێنە"
+
+msgid "Move Past Citation"
+msgstr "بەسەر ئاماژەدا بجووڵێنە"
+
+msgid "Move Past\nCitation"
+msgstr "جووڵان بەسەر\nئاماژەدا"
+
+msgid "Move Selected Ink"
+msgstr "نووسینی دەستی هەڵبژێردراو بجووڵێنە"
+
+msgid "Move Table by Dragging"
+msgstr "خشتە بە ڕاکێشان بجووڵێنە"
+
+msgid "Move with Text"
+msgstr "لەگەڵ دەق بجووڵێنە"
+
+msgid "Moved from"
+msgstr "جووڵێنرا لە"
+
+msgid "Moved from:"
+msgstr "جووڵێنرا لە:"
+
+msgid "Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely."
+msgstr "شتە جووڵێنراوەکان دەلکێن بە لایەکان و ناوەڕاستی پەڕە، پەراوێزەکان و شتەکانی تر. Alt دابگرە بۆ جووڵانی ئازاد."
+
+msgid "Moved to"
+msgstr "جووڵێنرا بۆ"
+
+msgid "Moved to:"
+msgstr "جووڵێنرا بۆ:"
+
+msgid "Moves"
+msgstr "جووڵانەکان"
+
+msgid "Mozambique"
+msgstr "مۆزامبیک"
+
+msgid "Multilevel List"
+msgstr "پێڕستی چەندئاستی"
+
+msgid "Multilevel List Library"
+msgstr "کتێبخانەی پێڕستی چەندئاستی"
+
+msgid "Multiple Pages"
+msgstr "چەند پەڕە"
+
+msgid "Mute agent messages"
+msgstr "نامەکانی ئەیجەنت بێدەنگ بکە"
+
+msgid "Muted 50%"
+msgstr "بێدەنگکراو 50%"
+
+msgid "My list has"
+msgstr "پێڕستەکەم ئەمەی هەیە"
+
+msgid "Name of the file this document is saved as"
+msgstr "ناوی ئەو فایلەی ئەم بەڵگەنامەیە پێی پاشەکەوت کراوە"
+
+msgid "Narrow"
+msgstr "تەسک"
+
+msgid "Narrow  {size} all"
+msgstr "تەسک  {size} هەموو"
+
+msgid "Natural Logarithm"
+msgstr "لۆگاریتمی سروشتی"
+
+msgid "Nature"
+msgstr "سروشت"
+
+msgid "Navigation Pane"
+msgstr "پانێڵی گەڕان"
+
+msgid "Navigation views"
+msgstr ""
+
+msgid "Negated Relations"
+msgstr "پەیوەندییە پێچەوانەکان"
+
+msgid "Netherlands"
+msgstr "هۆڵەندا"
+
+msgid "New blank documents are written in this language"
+msgstr "بەڵگەنامە بۆشە نوێیەکان بەم زمانە دەنووسرێن"
+
+msgid "New Comment"
+msgstr "لێدوانی نوێ"
+
+msgid "New comments and tracked changes are recorded under this name and these initials."
+msgstr "لێدوان و گۆڕانکارییە شوێنکەوتووە نوێیەکان بەم ناو و ئەم پیتە سەرەتاییانە تۆمار دەکرێن."
+
+msgid "New Documents Based on This Template"
+msgstr "بەڵگەنامەی نوێ لەسەر بنەمای ئەم قاڵبە"
+
+msgid "New documents based on this template"
+msgstr "بەڵگەنامەی نوێ لەسەر بنەمای ئەم قاڵبە"
+
+msgid "New documents will use this font."
+msgstr "بەڵگەنامەی نوێ ئەم خەتە بەکاردەهێنن."
+
+msgid "New documents will use this page setup."
+msgstr "بەڵگەنامەی نوێ ئەم ڕێکخستنی پەڕەیە بەکاردەهێنن."
+
+msgid "New documents will use this paragraph formatting."
+msgstr "بەڵگەنامەی نوێ ئەم فۆرماتکردنی پاراگرافە بەکاردەهێنن."
+
+msgid "New documents will use this style."
+msgstr "بەڵگەنامەی نوێ ئەم شێوازە بەکاردەهێنن."
+
+msgid "New documents will use WordCraft's built-in formatting."
+msgstr "بەڵگەنامەی نوێ فۆرماتکردنی دامەزراوی WordCraft بەکاردەهێنن."
+
+msgid "New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?"
+msgstr "بەڵگەنامەی نوێ فۆرماتکردنی دامەزراوی WordCraft بەکاردەهێنن. بنەڕەتە پاشەکەوتکراوەکانت ناتوانرێن بگەڕێنرێنەوە. ڕێکبخرێتەوە؟"
+
+msgid "New Drawing Canvas"
+msgstr "کانواسی وێنەکێشانی نوێ"
+
+msgid "New Entry"
+msgstr "بەندی نوێ"
+
+msgid "New Label"
+msgstr "نیشانەی نوێ"
+
+msgid "New Label…"
+msgstr "نیشانەی نوێ…"
+
+msgid "New Paragraph"
+msgstr "پاراگرافی نوێ"
+
+msgid "New shortcut:"
+msgstr "کورتەڕێی نوێ:"
+
+msgid "New Tab"
+msgstr "تابی نوێ"
+
+msgid "New Table Style"
+msgstr "شێوازی خشتەی نوێ"
+
+msgid "New Table Style…"
+msgstr "شێوازی خشتەی نوێ…"
+
+msgid "New word"
+msgstr "وشەی نوێ"
+
+msgid "New Zealand"
+msgstr "نیوزیلەندا"
+
+msgid "New\nComment"
+msgstr "لێدوانی\nنوێ"
+
+msgid "New\nWindow"
+msgstr "پەنجەرەی\nنوێ"
+
+msgid "Next Comment"
+msgstr "لێدوانی داهاتوو"
+
+msgid "Next Field"
+msgstr "خانەی داهاتوو"
+
+msgid "Next Footnote"
+msgstr "پێنووسی داهاتوو"
+
+msgid "Next Record"
+msgstr "تۆماری داهاتوو"
+
+msgid "Next Section"
+msgstr "بەشی داهاتوو"
+
+msgid "Next Sentence"
+msgstr "ڕستەی داهاتوو"
+
+msgid "Next sentence"
+msgstr "ڕستەی داهاتوو"
+
+msgid "Next sheet"
+msgstr ""
+
+msgid "Nib floats over the window with tips and the occasional remark."
+msgstr "Nib بەسەر پەنجەرەکەدا دەسووڕێتەوە لەگەڵ ئامۆژگاری و هەندێ تێبینی."
+
+msgid "Nib, your assistant. Drag to move; right-click for options."
+msgstr "Nib، یاریدەدەرەکەت. بۆ جووڵان ڕایبکێشە؛ کلیکی ڕاست بۆ هەڵبژاردەکان."
+
+msgid "Nicaragua"
+msgstr "نیکاراگوا"
+
+msgid "No accessibility issues found."
+msgstr "هیچ کێشەیەکی دەستگەیشتن نەدۆزرایەوە."
+
+msgid "No Border"
+msgstr "بێ چوارچێوە"
+
+msgid "No changes (read only)"
+msgstr "بێ گۆڕانکاری (تەنها خوێندنەوە)"
+
+msgid "No contributor data was built into this copy."
+msgstr "هیچ داتای بەشداربوو لەم کۆپییەدا نەدروستکراوە."
+
+msgid "No document is open. Create a document or open one first."
+msgstr "هیچ بەڵگەنامەیەک کراوە نییە. سەرەتا بەڵگەنامەیەک دروست بکە یان یەکێک بکەرەوە."
+
+msgid "no equation at the caret"
+msgstr "هیچ هاوکێشەیەک لە نیشانەکەر نییە"
+
+msgid "No errors found: every merge field is in the recipient list."
+msgstr "هیچ هەڵەیەک نەدۆزرایەوە: هەموو خانەکانی یەکخستن لە پێڕستی وەرگرەکاندا ن."
+
+msgid "No Fill"
+msgstr "بێ پڕکردنەوە"
+
+msgid "No fill"
+msgstr "بێ پڕکردنەوە"
+
+msgid "No Glow"
+msgstr "بێ درەوشانەوە"
+
+msgid "No Gradient"
+msgstr "بێ ڕەنگگۆڕین"
+
+msgid "No grid"
+msgstr "بێ تۆڕ"
+
+msgid "No header row"
+msgstr "بێ ڕیزی سەرپەڕە"
+
+msgid "No icons match your search."
+msgstr "هیچ ئایکۆنێک لەگەڵ گەڕانەکەت ناگونجێت."
+
+msgid "No items to show."
+msgstr "هیچ بەندێک نییە بۆ پیشاندان."
+
+msgid "No language matches your search."
+msgstr "هیچ زمانێک لەگەڵ گەڕانەکەت ناگونجێت."
+
+msgid "No languages to show yet."
+msgstr "هێشتا هیچ زمانێک نییە بۆ پیشاندان."
+
+msgid "No line"
+msgstr ""
+
+msgid "No Markup"
+msgstr "بێ نیشانە"
+
+msgid "No model credits were built into this copy."
+msgstr "هیچ کرێدیتی مۆدێل لەم کۆپییەدا نەدروستکراوە."
+
+msgid "No new sources in that file"
+msgstr "هیچ سەرچاوەی نوێ لەو فایلەدا نییە"
+
+msgid "No other WordCraft windows are open."
+msgstr ""
+
+msgid "No Outline"
+msgstr "بێ هێڵکاری"
+
+msgid "No Paragraph Space"
+msgstr "بێ بۆشایی پاراگراف"
+
+msgid "No printers found. Configure a system printer or export a PDF."
+msgstr "هیچ چاپکەرێک نەدۆزرایەوە. چاپکەرێکی سیستەم ڕێکبخە یان PDF هەناردە بکە."
+
+msgid "No recovery copies."
+msgstr "هیچ کۆپیی گەڕاندنەوە نییە."
+
+msgid "No Reflection"
+msgstr "بێ ڕەنگدانەوە"
+
+msgid "No Scaling"
+msgstr "بێ پێوەر"
+
+msgid "No Shadow"
+msgstr "بێ سێبەر"
+
+msgid "No Soft Edges"
+msgstr "بێ لایە نەرمەکان"
+
+msgid "No sources yet."
+msgstr "هێشتا هیچ سەرچاوەیەک نییە."
+
+msgid "No Spacing"
+msgstr "بێ بۆشایی"
+
+msgid "No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations."
+msgstr "هیچ فەرهەنگی ڕێنووس بۆ {language} دامەزراو نییە، بۆیە پشکنین ناکرێت. WordCraft بۆ فەرهەنگی Hunspell {name} دەگەڕێت لە بوخچەی WORDCRAFT_DICTIONARIES و لە شوێنە ئاساییەکانی سیستەم."
+
+msgid "No templates match your search."
+msgstr "هیچ قاڵبێک لەگەڵ گەڕانەکەت ناگونجێت."
+
+msgid "No Transform"
+msgstr "بێ گۆڕین"
+
+msgid "No watermark"
+msgstr "بێ نیشانەی ئاوی"
+
+msgid "No words yet. Add to Dictionary on a misspelled word puts it here."
+msgstr "هێشتا هیچ وشەیەک نییە. زیادکردن بۆ فەرهەنگ لەسەر وشەیەکی هەڵە لێرە دای دەنێت."
+
+msgid "No-Width Non Break"
+msgstr "شکانی نەبوو بێ پانی"
+
+msgid "No-Width Optional Break"
+msgstr "شکانی ئارەزوومەندانەی بێ پانی"
+
+msgid "Nonbreaking Hyphen"
+msgstr "هایفێنی نەشکاو"
+
+msgid "None of the fonts this document is missing can be downloaded free of charge from their publisher."
+msgstr ""
+
+msgid "Normal  {size} all"
+msgstr "ئاسایی  {size} هەموو"
+
+msgid "Normal Indent"
+msgstr "چوونەژوورەوەی ئاسایی"
+
+msgid "Normal probability density"
+msgstr "چڕی ئەگەری ئاسایی"
+
+msgid "Normal speed"
+msgstr "خێرایی ئاسایی"
+
+msgid "Normal Style"
+msgstr "شێوازی ئاسایی"
+
+msgid "Normal Table"
+msgstr "خشتەی ئاسایی"
+
+msgid "Normal Text"
+msgstr "دەقی ئاسایی"
+
+msgid "Normal Word Document"
+msgstr "بەڵگەنامەی ئاسایی Word"
+
+msgid "North"
+msgstr "باکوور"
+
+msgid "Norwegian (Bokmål)"
+msgstr "نۆرویژی (بۆکمۆل)"
+
+msgid "Norwegian (Nynorsk)"
+msgstr "نۆرویژی (نینۆرسک)"
+
+msgid "Not"
+msgstr "نەخێر"
+
+msgid "Not available right now"
+msgstr "ئێستا بەردەست نییە"
+
+msgid "Not available yet"
+msgstr "هێشتا بەردەست نییە"
+
+msgid "not editing an equation"
+msgstr "هاوکێشەیەک دەستکاری ناکرێت"
+
+msgid "Not equal to"
+msgstr "یەکسان نییە بە"
+
+msgid "Not in Dictionary"
+msgstr "لە فەرهەنگدا نییە"
+
+msgid "Not installed — shown as"
+msgstr ""
+
+msgid "Not linked: click a text box"
+msgstr "بەستەر نەکراوە: کلیک لە سندوقی دەق بکە"
+
+msgid "Not now"
+msgstr "ئێستا نا"
+
+msgid "Not saved"
+msgstr "پاشەکەوت نەکراوە"
+
+msgid "Not saved yet"
+msgstr "هێشتا پاشەکەوت نەکراوە"
+
+msgid "Not set"
+msgstr "دانەنراوە"
+
+msgid "Not set: the system's usual places"
+msgstr "دانەنراوە: شوێنە ئاساییەکانی سیستەم"
+
+msgid "Not used by any command"
+msgstr "لەلایەن هیچ فەرمانێک بەکارنەهێنراوە"
+
+msgid "Not {name}"
+msgstr "نەخێر {name}"
+
+msgid "Nothing"
+msgstr "هیچ"
+
+msgid "Nothing collected yet. Items you copy or cut appear here."
+msgstr "هێشتا هیچ کۆنەکراوە. ئەو بەندانەی کۆپی دەکەیت یان دەیانبڕیت لێرە دەردەکەون."
+
+msgid "nothing is selected"
+msgstr "هیچ هەڵنەبژێردراوە"
+
+msgid "Nothing of this type in the document."
+msgstr "هیچ شتێک لەم جۆرە لە بەڵگەنامەکەدا نییە."
+
+msgid "Now used by {command}"
+msgstr "ئێستا لەلایەن {command} بەکاردێت"
+
+msgid "Nudge"
+msgstr "پاڵنەدان"
+
+msgid "Num Occurrences"
+msgstr "ژمارەی ڕوودان"
+
+msgid "Number alignment:"
+msgstr "هاوتەریبکردنی ژمارە:"
+
+msgid "Number format"
+msgstr "فۆرماتی ژمارە"
+
+msgid "Number of columns"
+msgstr ""
+
+msgid "Number of columns:"
+msgstr "ژمارەی ستوونەکان:"
+
+msgid "Number of rows"
+msgstr ""
+
+msgid "Number of rows:"
+msgstr "ژمارەی ڕیزەکان:"
+
+msgid "Number of the page the field sits on"
+msgstr "ژمارەی ئەو پەڕەیەی خانەکە لەسەریەتی"
+
+msgid "Number of the section the field sits in"
+msgstr "ژمارەی ئەو بەشەی خانەکە تێیدایە"
+
+msgid "Number only, without the label's words"
+msgstr "تەنها ژمارە، بەبێ وشەکانی نیشانەکە"
+
+msgid "Number style for this level:"
+msgstr "شێوازی ژمارە بۆ ئەم ئاستە:"
+
+msgid "Number the equation; the number sits at the right margin (or type # then the number)"
+msgstr "هاوکێشەکە ژمارە بکە؛ ژمارەکە لە پەراوێزی ڕاست دادەنیشێت (یان # بنووسە پاشان ژمارەکە)"
+
+msgid "Numbering"
+msgstr "ژمارەکردن"
+
+msgid "Numbering:"
+msgstr "ژمارەکردن:"
+
+msgid "Numbering…"
+msgstr "ژمارەکردن…"
+
+msgid "Numerals"
+msgstr "ژمارەکان"
+
+msgid "Numerals:"
+msgstr "ژمارەکان:"
+
+msgid "n×n Identity Matrix"
+msgstr "ماتریکسی ناسنامەی n×n"
+
+msgid "n×n Matrix"
+msgstr "ماتریکسی n×n"
+
+msgid "Object frame"
+msgstr ""
+
+msgid "Odd Banded Columns"
+msgstr "ستوونە شریتییە تاکەکان"
+
+msgid "Odd Banded Rows"
+msgstr "ڕیزە شریتییە تاکەکان"
+
+msgid "Odd Page"
+msgstr "پەڕەی تاک"
+
+msgid "Office"
+msgstr "Office"
+
+msgid "Office 2003 Default"
+msgstr "بنەڕەتی Office 2003"
+
+msgid "Offset (pt):"
+msgstr "لادان (خاڵ):"
+
+msgid "Offset: Bottom"
+msgstr "لادان: خوارەوە"
+
+msgid "Offset: Bottom Left"
+msgstr "لادان: خوارەوەی چەپ"
+
+msgid "Offset: Bottom Right"
+msgstr "لادان: خوارەوەی ڕاست"
+
+msgid "Offset: Center"
+msgstr "لادان: ناوەڕاست"
+
+msgid "Offset: Left"
+msgstr "لادان: چەپ"
+
+msgid "Offset: Right"
+msgstr "لادان: ڕاست"
+
+msgid "Offset: Top"
+msgstr "لادان: سەرەوە"
+
+msgid "Offset: Top Left"
+msgstr "لادان: سەرەوەی چەپ"
+
+msgid "Offset: Top Right"
+msgstr "لادان: سەرەوەی ڕاست"
+
+msgid "Old menu keys"
+msgstr ""
+
+msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
+msgstr "کلیلە کۆنەکانی پێڕست: Alt، {keys}. بەردەوام بە لە نووسین، یان Esc دابگرە بۆ هەڵوەشاندنەوە."
+
+msgid "On X11, the touchpad follows the mouse wheel speed."
+msgstr ""
+
+msgid "On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off."
+msgstr "هەڵکراو: نیشانەکەر دەخلیسکێت بۆ شوێنی نوێی کاتێک دەنووسیت یان کلیلەکانی تیر بەکاردەهێنیت، و درەوشانەوەکەی کاڵ دەبێتەوە. کوژاو: باز دەدات و دەکوژێتەوە و هەڵدەکرێت."
+
+msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
+msgstr "هەڵکراو: WordCraft لە فایل › سەرەکی دەکرێتەوە، لەگەڵ بەڵگەنامەیەکی بۆش، قاڵبەکان و بەڵگەنامە دواییەکانت. کوژاو: بەڵگەنامەیەکی بۆش دەکاتەوە."
+
+msgid "One"
+msgstr "یەک"
+
+msgid "One half"
+msgstr "نیو"
+
+msgid "One label per recipient"
+msgstr "یەک نیشانە بۆ هەر وەرگرێک"
+
+msgid "One line per item. Enter adds an item."
+msgstr "یەک دێڕ بۆ هەر بەندێک. Enter بەندێک زیاد دەکات."
+
+msgid "One Page"
+msgstr "یەک پەڕە"
+
+msgid "One-sided"
+msgstr "یەکلایەنە"
+
+msgid "Only allow this kind of editing:"
+msgstr "تەنها ڕێگە بەم جۆرە دەستکاریکردنە بدە:"
+
+msgid "Only comments can be added, except in regions marked editable."
+msgstr "تەنها لێدوان دەتوانرێت زیاد بکرێت، جگە لە ناوچەکانی نیشانەکراو بە دەستکاریکردن."
+
+msgid "Only for the selected text"
+msgstr "تەنها بۆ دەقی هەڵبژێردراو"
+
+msgid "Only form fields can be filled in."
+msgstr "تەنها خانەکانی فۆرم دەتوانرێن پڕ بکرێنەوە."
+
+msgid "only in Outline view"
+msgstr "تەنها لە بینینی پێڕستەدا"
+
+msgid "Only in this document"
+msgstr "تەنها لەم بەڵگەنامەیەدا"
+
+msgid "Only label and number"
+msgstr "تەنها نیشانە و ژمارە"
+
+msgid "Only text properties can be changed."
+msgstr "تەنها تایبەتمەندییەکانی دەق دەتوانرێن بگۆڕدرێن."
+
+msgid "Only the allowed styles can be applied."
+msgstr "تەنها ئەو شێوازانەی ڕێگەپێدراون دەتوانرێن جێبەجێ بکرێن."
+
+msgid "only the desktop app has several windows"
+msgstr ""
+
+msgid "Only web (http, https) and email (mailto) links can be followed"
+msgstr "تەنها بەستەرەکانی وێب (http، https) و ئیمەیل (mailto) دەتوانرێن بکرێنەوە"
+
+msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
+msgstr "تەنها تۆ دەتوانیت داگرتن هەڵبکەیت: خۆت کلیک لە دوگمەکە بکە. ئەیجەنتەکان دەتوانن دامەزرێنن کاتێک هەڵکرا."
+
+msgctxt "spacing"
+msgid "Open"
+msgstr "فراوانکراو"
+
+msgid "Open a document first"
+msgstr "سەرەتا بەڵگەنامەیەک بکەرەوە"
+
+msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
+msgstr "فایلێک بە وێبگەڕی تایبەتی WordCraft بکەرەوە کاتێک پەنجەرەی فایلی سیستەم دەرناکەوێت."
+
+msgid "OpenDocument Text (*.odt)"
+msgstr "دەقی OpenDocument (*.odt)"
+
+msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening print dialog…"
+msgstr "کردنەوەی پەنجەرەی چاپ…"
+
+msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
+msgstr "لەمەودوا فایلی .docx و .doc و .rtf و .odt و قاڵبەکانی Word بە WordCraft دەکاتەوە."
+
+msgid "Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types."
+msgstr "ڕێکخستنەکان › ئەپەکانی بنەڕەت دەکاتەوە، کە تێیدا WordCraft بۆ .docx و جۆرەکانی تری بەڵگەنامە هەڵدەبژێریت."
+
+msgid "Operator"
+msgstr "ئۆپەراتۆر"
+
+msgid "Operator Structures"
+msgstr "پێکهاتە ئۆپەراتۆرییەکان"
+
+msgid "Operators"
+msgstr "ئۆپەراتۆرەکان"
+
+msgid "Optional Hyphen"
+msgstr "هایفێنی ئارەزوومەندانە"
+
+msgid "Or"
+msgstr "یان"
+
+msgid "Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft."
+msgstr ""
+
+msgid "Or save a copy in another format:"
+msgstr "یان کۆپییەک بە فۆرماتێکی تر پاشەکەوت بکە:"
+
+msgid "Order"
+msgstr ""
+
+msgid "Ordinals (1st) as superscript"
+msgstr "ڕیزەکییەکان (1st) وەک سەرنووس"
+
+msgid "Organizer"
+msgstr "ڕێکخەر"
+
+msgid "Organizer…"
+msgstr "ڕێکخەر…"
+
+msgid "Original document"
+msgstr "بەڵگەنامەی ڕەسەن"
+
+msgid "Original size"
+msgstr "قەبارەی ڕەسەن"
+
+msgid "Other Large Operators"
+msgstr "ئۆپەراتۆرە گەورەکانی تر"
+
+msgid "Other styles and their TOC level:"
+msgstr "شێوازەکانی تر و ئاستی پێڕستی ناوەڕۆکیان:"
+
+msgid "Other:"
+msgstr "تر:"
+
+msgid "Otherwise insert:"
+msgstr "ئەگەرنا بخەرە ناو:"
+
+msgid "Outline Level"
+msgstr "ئاستی پێڕستە"
+
+msgid "Outline level"
+msgstr "ئاستی پێڕستە"
+
+msgid "Outline levels"
+msgstr "ئاستەکانی پێڕستە"
+
+msgid "Outline State"
+msgstr "دۆخی پێڕستە"
+
+msgid "Outline Tools"
+msgstr "ئامرازەکانی پێڕستە"
+
+msgid "Outlining"
+msgstr "پێڕستەکردن"
+
+msgid "Outside border"
+msgstr "چوارچێوەی دەرەوە"
+
+msgid "Outside Borders"
+msgstr "چوارچێوەکانی دەرەوە"
+
+msgid "Outside:"
+msgstr "دەرەوە:"
+
+msgid "Outward Brackets"
+msgstr "کەوانەکانی دەرەوە"
+
+msgid "Overbar"
+msgstr "هێڵی سەرەوە"
+
+msgid "Overbars and Underbars"
+msgstr "هێڵەکانی سەرەوە و ژێرەوە"
+
+msgid "Overbrace"
+msgstr "کەوانەی سەرەوە"
+
+msgid "Overtype"
+msgstr "جێگرتنەوە"
+
+msgid "Overtype (typing replaces the characters after the caret)"
+msgstr "جێگرتنەوە (نووسین پیتەکانی دوای نیشانەکەر دەگۆڕێت)"
+
+msgid "Own name and code"
+msgstr ""
+
+msgid "Page Background"
+msgstr "پاشبنەمای پەڕە"
+
+msgid "Page Border"
+msgstr "چوارچێوەی پەڕە"
+
+msgid "Page Borders"
+msgstr "چوارچێوەکانی پەڕە"
+
+msgid "Page Break"
+msgstr "شکانی پەڕە"
+
+msgid "Page Break Before"
+msgstr "شکانی پەڕە لە پێش"
+
+msgid "Page break before"
+msgstr "شکانی پەڕە لە پێش"
+
+msgid "Page Breaks"
+msgstr "شکانی پەڕەکان"
+
+msgid "Page Color"
+msgstr "ڕەنگی پەڕە"
+
+msgid "Page color"
+msgstr "ڕەنگی پەڕە"
+
+msgid "Page display"
+msgstr "پیشاندانی پەڕە"
+
+msgid "Page Down"
+msgstr "پەڕە بۆ خوارەوە"
+
+msgid "Page image (*.png)"
+msgstr "وێنەی پەڕە (*.png)"
+
+msgid "Page Movement"
+msgstr "جووڵانی پەڕە"
+
+msgid "Page Number"
+msgstr "ژمارەی پەڕە"
+
+msgid "Page number"
+msgstr "ژمارەی پەڕە"
+
+msgid "Page Number Format"
+msgstr "فۆرماتی ژمارەی پەڕە"
+
+msgid "Page number style"
+msgstr "شێوازی ژمارەی پەڕە"
+
+msgid "Page numbering"
+msgstr "ژمارەکردنی پەڕە"
+
+msgid "Page numbers at the right margin"
+msgstr "ژمارەکانی پەڕە لە پەراوێزی ڕاست"
+
+msgid "Page on which a bookmarked passage falls"
+msgstr "ئەو پەڕەیەی پارچەیەکی نیشانەکراو لەسەری دەکەوێت"
+
+msgid "Page Setup"
+msgstr "ڕێکخستنی پەڕە"
+
+msgid "Page title"
+msgstr "ناونیشانی پەڕە"
+
+msgid "Page Up"
+msgstr "پەڕە بۆ سەرەوە"
+
+msgid "Page Width"
+msgstr "پانی پەڕە"
+
+msgid "Page width"
+msgstr "پانی پەڕە"
+
+msgid "Page X of Y"
+msgstr "پەڕەی X لە Y"
+
+msgid "Page {page}"
+msgstr "پەڕەی {page}"
+
+msgid "Page\nBorders"
+msgstr "چوارچێوەکانی\nپەڕە"
+
+msgid "Page\nColor"
+msgstr "ڕەنگی\nپەڕە"
+
+msgid "Page\nNumber"
+msgstr "ژمارەی\nپەڕە"
+
+msgid "Pages in the range"
+msgstr "پەڕەکانی ناو مەودا"
+
+msgid "Pages like 1-3, 5"
+msgstr "پەڕە وەک 1-3، 5"
+
+msgid "Pages of bookmark:"
+msgstr "پەڕەکانی نیشانە:"
+
+msgid "Pages per sheet"
+msgstr ""
+
+msgid "Panama"
+msgstr "پەنەما"
+
+msgid "Pane Options"
+msgstr "هەڵبژاردەکانی پانێڵ"
+
+msgid "Paper size:"
+msgstr "قەبارەی کاغەز:"
+
+msgid "Paragraph Character"
+msgstr "پیتی پاراگراف"
+
+msgid "Paragraph Details"
+msgstr "وردەکارییەکانی پاراگراف"
+
+msgid "Paragraph Down"
+msgstr "پاراگراف بۆ خوارەوە"
+
+msgid "Paragraph Mark"
+msgstr "نیشانەی پاراگراف"
+
+msgid "Paragraph marks"
+msgstr "نیشانەکانی پاراگراف"
+
+msgid "Paragraph Settings"
+msgstr "ڕێکخستنەکانی پاراگراف"
+
+msgid "Paragraph Spacing"
+msgstr "بۆشایی پاراگراف"
+
+msgid "Paragraph style"
+msgstr "شێوازی پاراگراف"
+
+msgid "Paragraph Tools"
+msgstr ""
+
+msgid "Paragraph Up"
+msgstr "پاراگراف بۆ سەرەوە"
+
+msgid "Paragraph\nTools"
+msgstr ""
+
+msgid "Paragraphs"
+msgstr "پاراگرافەکان"
+
+msgid "Paragraph…"
+msgstr "پاراگراف…"
+
+msgid "Paraguay"
+msgstr "پاراگوای"
+
+msgid "Parentheses"
+msgstr "کەوانەی بازنەیی"
+
+msgid "Parentheses with Separator"
+msgstr "کەوانەی بازنەیی لەگەڵ جیاکەرەوە"
+
+msgid "Partial Differential"
+msgstr "دیفەرێنشیالی بەشەکی"
+
+msgid "Password:"
+msgstr "وشەی نهێنی:"
+
+msgid "Paste (⌘V)"
+msgstr "لکاندن (⌘V)"
+
+msgid "Paste All"
+msgstr "هەموو بلکێنە"
+
+msgid "Paste as Nested Table"
+msgstr ""
+
+msgid "Paste as:"
+msgstr "بلکێنە وەک:"
+
+msgid "Paste Clipboard Item"
+msgstr "بەندی تەختەی هەڵگرتن بلکێنە"
+
+msgid "Paste Formatting"
+msgstr "فۆرماتکردن بلکێنە"
+
+msgid "Paste function:"
+msgstr "فانکشنی لکاندن:"
+
+msgid "Paste Special…"
+msgstr "لکاندنی تایبەت…"
+
+msgid "Paste: Keep Text Only"
+msgstr "لکاندن: تەنها دەق بهێڵەرەوە"
+
+msgid "Paste: Merge Formatting"
+msgstr "لکاندن: یەکخستنی فۆرماتکردن"
+
+msgid "Pastes the clipboard's picture."
+msgstr "وێنەی تەختەی هەڵگرتن دەلکێنێت."
+
+msgid "Paused"
+msgstr "وەستێنراوە"
+
+msgid "PDF document (*.pdf)"
+msgstr "بەڵگەنامەی PDF (*.pdf)"
+
+msgid "Pens"
+msgstr "قەڵەمەکان"
+
+msgid "People"
+msgstr "خەڵک"
+
+msgid "Periodical"
+msgstr "بەردەوامنامە"
+
+msgid "Persian"
+msgstr "فارسی"
+
+msgid "Personal"
+msgstr "کەسی"
+
+msgid "Personal Templates"
+msgstr "قاڵبە کەسییەکان"
+
+msgid "Personalize"
+msgstr "کەسی بکە"
+
+msgid "Peru"
+msgstr "پیرۆ"
+
+msgid "Philippines"
+msgstr "فلیپین"
+
+msgid "Phonetic Guide"
+msgstr "ڕێنمایی دەنگی"
+
+msgid "pi"
+msgstr "پی"
+
+msgid "Pi Over 2"
+msgstr "پی بەسەر 2"
+
+msgid "Pick a custom group (New Group makes one)"
+msgstr "کۆمەڵەیەکی تایبەت هەڵبژێرە (کۆمەڵەی نوێ یەکێک دروست دەکات)"
+
+msgid "Pick a field from the list"
+msgstr "خانەیەک لە پێڕستەکە هەڵبژێرە"
+
+msgid "Pick a template on the desktop app"
+msgstr ""
+
+msgid "Pick the font files:"
+msgstr ""
+
+msgid "Picked objects"
+msgstr ""
+
+msgid "Picture"
+msgstr "وێنە"
+
+msgid "Picture Border"
+msgstr "چوارچێوەی وێنە"
+
+msgid "Picture border"
+msgstr "چوارچێوەی وێنە"
+
+msgid "Picture Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی وێنە"
+
+msgid "Picture Format"
+msgstr "ڕێکخستنی وێنە"
+
+msgid "Picture source"
+msgstr ""
+
+msgid "Picture Styles"
+msgstr "شێوازەکانی وێنە"
+
+msgid "Picture transparency"
+msgstr "شەفافیەتی وێنە"
+
+msgid "Picture watermark"
+msgstr "نیشانەی ئاوی وێنە"
+
+msgid "Pictures"
+msgstr "وێنەکان"
+
+msgid "Pie"
+msgstr "پای"
+
+msgid "Place in This Document"
+msgstr "شوێن لەم بەڵگەنامەیەدا"
+
+msgid "Placeholder text"
+msgstr "دەقی جێگرەوە"
+
+msgid "Plain Table 1"
+msgstr "خشتەی سادە 1"
+
+msgid "Plain text (*.txt)"
+msgstr "دەقی سادە (*.txt)"
+
+msgid "Plain Text Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی دەقی سادە"
+
+msgid "Play/Pause"
+msgstr "کارپێکردن/وەستان"
+
+msgid "Plus Equal"
+msgstr "زیادکردن یەکسان"
+
+msgid "Points and above"
+msgstr "خاڵ و سەرەوە"
+
+msgid "Polish"
+msgstr "پۆڵەندی"
+
+msgid "Portugal"
+msgstr "پورتوگال"
+
+msgid "Portuguese (Brazil)"
+msgstr "پورتوگالی (بەڕازیل)"
+
+msgid "Portuguese (Portugal)"
+msgstr "پورتوگالی (پورتوگال)"
+
+msgid "Possible spelling mistake"
+msgstr "هەڵەی ڕێنووسی ئەگەری"
+
+msgid "Postal Code"
+msgstr "کۆدی پۆستە"
+
+msgid "Power series of (1+x)ⁿ"
+msgstr "زنجیرەی توانی (1+x)ⁿ"
+
+msgid "Preferred width"
+msgstr ""
+
+msgid "Preferred width:"
+msgstr "پانی پێشنیارکراو:"
+
+msgid "Preserve formatting during updates"
+msgstr "فۆرماتکردن لە کاتی نوێکردنەوە بپارێزە"
+
+msgid "Preset gradients"
+msgstr "ڕەنگگۆڕینەکانی ئامادە"
+
+msgid "Press a key combination"
+msgstr "تێکەڵەیەکی کلیل دابگرە"
+
+msgid "Preview Results"
+msgstr "پێشبینینی ئەنجامەکان"
+
+msgid "Preview\nResults"
+msgstr "پێشبینینی\nئەنجامەکان"
+
+msgid "Previous 1 or More"
+msgstr "پێشووی 1 یان زیاتر"
+
+msgid "Previous Comment"
+msgstr "لێدوانی پێشوو"
+
+msgid "Previous Field"
+msgstr "خانەی پێشوو"
+
+msgid "Previous Record"
+msgstr "تۆماری پێشوو"
+
+msgid "Previous Section"
+msgstr "بەشی پێشوو"
+
+msgid "Previous Sentence"
+msgstr "ڕستەی پێشوو"
+
+msgid "Previous sentence"
+msgstr "ڕستەی پێشوو"
+
+msgid "Previous sheet"
+msgstr ""
+
+msgid "Print Documents"
+msgstr "بەڵگەنامەکان چاپ بکە"
+
+msgid "Print Documents…"
+msgstr "بەڵگەنامەکان چاپ بکە…"
+
+msgid "Print failed: the printing worker stopped."
+msgstr "چاپ شکستیهێنا: کرێکارەکەی چاپ وەستا."
+
+msgid "Print failed: {error}"
+msgstr "چاپ شکستیهێنا: {error}"
+
+msgid "Print job submitted."
+msgstr "کارەکەی چاپ نێردرا."
+
+msgid "Print job submitted: spooled {count} sheet(s)"
+msgstr "کارەکەی چاپ نێردرا: {count} پەڕە ڕیزکرا"
+
+msgid "Print job submitted: {receipt}"
+msgstr "کارەکەی چاپ نێردرا: {receipt}"
+
+msgid "Print Layout"
+msgstr "شێوەڕێکخستنی چاپ"
+
+msgid "Print Markup"
+msgstr "چاپکردنی نیشانەکان"
+
+msgid "Print settings"
+msgstr "ڕێکخستنەکانی چاپ"
+
+msgid "Print the page color"
+msgstr "ڕەنگی پەڕە چاپ بکە"
+
+msgid "Print to PDF"
+msgstr "چاپ بۆ PDF"
+
+msgid "Print\nLayout"
+msgstr "شێوەڕێکخستنی\nچاپ"
+
+msgid "Printer default"
+msgstr "بنەڕەتی چاپکەر"
+
+msgid "Printer discovery failed."
+msgstr "دۆزینەوەی چاپکەر شکستیهێنا."
+
+msgid "Printing cancelled. Nothing was sent to the printer."
+msgstr ""
+
+msgid "Privacy for this document"
+msgstr "تایبەتمەندی بۆ ئەم بەڵگەنامەیە"
+
+msgid "Privacy Options"
+msgstr "هەڵبژاردەکانی تایبەتمەندی"
+
+msgid "Privacy Settings"
+msgstr "ڕێکخستنەکانی تایبەتمەندی"
+
+msgid "Process"
+msgstr "پرۆسە"
+
+msgid "Product"
+msgstr "بەرهەم"
+
+msgid "Product of A"
+msgstr "بەرهەمی A"
+
+msgid "Product with Limits"
+msgstr "بەرهەم لەگەڵ سنوورەکان"
+
+msgid "Product with Lower Limit"
+msgstr "بەرهەم لەگەڵ سنووری خوارەوە"
+
+msgid "Product with Subscript-Superscript Limits"
+msgstr "بەرهەم لەگەڵ سنوورەکانی ژێرنووس-سەرنووس"
+
+msgid "Products and Coproducts"
+msgstr "بەرهەمەکان و هاوبەرهەمەکان"
+
+msgid "Professional"
+msgstr "پیشەیی"
+
+msgid "Promote"
+msgstr "بەرزکردنەوە"
+
+msgid "Promote to Heading 1"
+msgstr "بەرز بکەرەوە بۆ سەردێڕ 1"
+
+msgid "Proofing"
+msgstr "پشکنین"
+
+msgid "Proofing Issues"
+msgstr "کێشەکانی پشکنین"
+
+msgid "Proofing language"
+msgstr "زمانی پشکنین"
+
+msgid "Property names are 1–{max} characters."
+msgstr "ناوی تایبەتمەندی 1–{max} پیتە."
+
+msgid "Property values are at most {max} bytes."
+msgstr "نرخی تایبەتمەندی زۆرترین {max} بایتە."
+
+msgid "Protect Document"
+msgstr "بەڵگەنامە بپارێزە"
+
+msgid "Provider"
+msgstr ""
+
+msgid "pt"
+msgstr "خاڵ"
+
+msgid "Publisher"
+msgstr "بڵاوکەرەوە"
+
+msgid "Puerto Rico"
+msgstr "پۆرتۆریکۆ"
+
+msgid "Put the caret in a content control first."
+msgstr "سەرەتا نیشانەکەر لە کۆنترۆڵی ناوەڕۆکێکدا دابنێ."
+
+msgid "Put the caret in a table first."
+msgstr ""
+
+msgid "Put the default commands back on the Quick Access Toolbar?"
+msgstr "فەرمانە بنەڕەتییەکان بگەڕێنرێنەوە بۆ شریتی ئامرازی دەستگەیشتنی خێرا؟"
+
+msgid "Qatar"
+msgstr "قەتەر"
+
+msgid "Quadratic Root"
+msgstr "ڕەگی دووجا"
+
+msgid "Quick Access Toolbar"
+msgstr "شریتی ئامرازی دەستگەیشتنی خێرا"
+
+msgid "Quick Parts"
+msgstr "بەشە خێراکان"
+
+msgid "Quick Tables"
+msgstr "خشتە خێراکان"
+
+msgid "Quote"
+msgstr "وتە"
+
+msgid "Radical"
+msgstr "ڕادیکاڵ"
+
+msgid "Radical with Degree"
+msgstr "ڕادیکاڵ لەگەڵ پلە"
+
+msgid "Radicals"
+msgstr "ڕادیکاڵەکان"
+
+msgid "Raised/lowered"
+msgstr "بەرزکراوە/نزمکراوە"
+
+msgid "Read Aloud"
+msgstr "بە دەنگ بخوێنەرەوە"
+
+msgid "Read Aloud Status"
+msgstr "دۆخی خوێندنەوەی دەنگی"
+
+msgid "Read Mode"
+msgstr "دۆخی خوێندنەوە"
+
+msgid "Read\nAloud"
+msgstr "خوێندنەوەی\nدەنگی"
+
+msgid "Read\nMode"
+msgstr "دۆخی\nخوێندنەوە"
+
+msgid "Reading"
+msgstr "خوێندنەوە"
+
+msgid "Reading Column Width"
+msgstr "پانی ستوونی خوێندنەوە"
+
+msgid "Reading Highlight"
+msgstr "ڕووناککردنەوەی خوێندنەوە"
+
+msgid "Reading Line Spacing"
+msgstr "بۆشایی دێڕی خوێندنەوە"
+
+msgid "Reading Mode"
+msgstr "دۆخی خوێندنەوە"
+
+msgid "Reading Page Color"
+msgstr "ڕەنگی پەڕەی خوێندنەوە"
+
+msgid "Reading Speed"
+msgstr "خێرایی خوێندنەوە"
+
+msgid "Reading Text Size"
+msgstr "قەبارەی دەقی خوێندنەوە"
+
+msgid "Reads the clipboard's rich text and keeps its formatting."
+msgstr "دەقی دەوڵەمەندی تەختەی هەڵگرتن دەخوێنێتەوە و فۆرماتکردنەکەی دەپارێزێت."
+
+msgid "Reads the clipboard's web content and keeps its formatting."
+msgstr "ناوەڕۆکی وێبی تەختەی هەڵگرتن دەخوێنێتەوە و فۆرماتکردنەکەی دەپارێزێت."
+
+msgid "Recent documents to show:"
+msgstr "بەڵگەنامە دواییەکان بۆ پیشاندان:"
+
+msgid "Recently Used Fonts"
+msgstr "خەتەکانی دوایی بەکارهێنراو"
+
+msgid "Recently used symbols:"
+msgstr "هێماکانی دوایی بەکارهێنراو:"
+
+msgid "Recipient List"
+msgstr "پێڕستی وەرگرەکان"
+
+msgid "Recipient lists"
+msgstr "پێڕستەکانی وەرگرەکان"
+
+msgid "Recipients"
+msgstr ""
+
+msgid "Recipients: {count}"
+msgstr "وەرگرەکان: {count}"
+
+msgid "Recolor a one-color picture, such as an icon"
+msgstr "وێنەیەکی یەکڕەنگ ڕەنگ بکەرەوە، وەک ئایکۆنێک"
+
+msgid "Recolor Selected Ink"
+msgstr "نووسینی دەستی هەڵبژێردراو ڕەنگ بکەرەوە"
+
+msgid "Record"
+msgstr ""
+
+msgid "Record Macro"
+msgstr "ماکرۆ تۆمار بکە"
+
+msgid "Records"
+msgstr ""
+
+msgid "Record…"
+msgstr "تۆمارکردن…"
+
+msgid "Recover documents"
+msgstr "بەڵگەنامەکان بگەڕێنەوە"
+
+msgid "Recover Unsaved Documents"
+msgstr "بەڵگەنامە پاشەکەوتنەکراوەکان بگەڕێنەوە"
+
+msgid "Recovery copy"
+msgstr "کۆپیی گەڕاندنەوە"
+
+msgid "Recovery is disabled while this document has a password."
+msgstr "گەڕاندنەوە ناچالاکە تا ئەم بەڵگەنامەیە وشەی نهێنی هەیە."
+
+msgid "Red:"
+msgstr "سوور:"
+
+msgid "Reduce Hanging Indent"
+msgstr "چوونەژوورەوەی هەڵواسراو کەم بکەرەوە"
+
+msgid "Reference type:"
+msgstr "جۆری ئاماژە:"
+
+msgid "References"
+msgstr "ئاماژەکان"
+
+msgid "Reflection"
+msgstr "ڕەنگدانەوە"
+
+msgid "Refresh printers"
+msgstr "چاپکەرەکان نوێ بکەرەوە"
+
+msgid "Region:"
+msgstr "ناوچە:"
+
+msgid "Registered"
+msgstr "تۆمارکراو"
+
+msgid "Registered Sign"
+msgstr "هێمای تۆمارکراو"
+
+msgid "Regular expressions"
+msgstr "ئێکسپرێشنە ئاساییەکان"
+
+msgid "Reject"
+msgstr "ڕەتکردنەوە"
+
+msgid "Reject All Changes"
+msgstr "هەموو گۆڕانکارییەکان ڕەت بکەرەوە"
+
+msgid "Reject All Changes and Stop Tracking"
+msgstr "هەموو گۆڕانکارییەکان ڕەت بکەرەوە و شوێنکەوتن بوەستێنە"
+
+msgid "Reject and Move to Next"
+msgstr "ڕەت بکەرەوە و بڕۆ بۆ داهاتوو"
+
+msgid "Reject Change"
+msgstr "گۆڕانکاری ڕەت بکەرەوە"
+
+msgid "Relationship"
+msgstr "پەیوەندی"
+
+msgid "Relative to original picture size"
+msgstr "بەپێی قەبارەی ڕەسەنی وێنە"
+
+msgid "Remove Added Font"
+msgstr "خەتی زیادکراو لابدە"
+
+msgid "Remove condition"
+msgstr "مەرج لابدە"
+
+msgid "Remove Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆک لابدە"
+
+msgid "Remove every custom shortcut and restore the built-in keys?"
+msgstr "هەموو کورتەڕێیەکی تایبەت لابدە و کلیلە دامەزراوەکان بگەڕێنەوە؟"
+
+msgid "Remove every custom tab and group and show all tabs again?"
+msgstr "هەموو تاب و کۆمەڵەیەکی تایبەت لابدە و هەموو تابەکان پیشان بدە؟"
+
+msgid "Remove Extra Spaces"
+msgstr ""
+
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
+msgid "Remove field"
+msgstr "خانە لابدە"
+
+msgid "Remove Footer"
+msgstr "ژێرپەڕە لابدە"
+
+msgid "Remove from Quick Access Toolbar"
+msgstr "لە شریتی ئامرازی دەستگەیشتنی خێرا لابدە"
+
+msgid "Remove gradient stop"
+msgstr "وێستگەی ڕەنگگۆڕین لابدە"
+
+msgid "Remove Header"
+msgstr "سەرپەڕە لابدە"
+
+msgid "Remove Hyperlink"
+msgstr "هایپەرلینک لابدە"
+
+msgid "Remove Language Pack"
+msgstr "پاکێجی زمان لابدە"
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
+
+msgid "Remove Line Breaks"
+msgstr ""
+
+msgid "Remove my name from comments, changes and file properties when saving"
+msgstr "ناوی خۆم لە لێدوان، گۆڕانکاری و تایبەتمەندییەکانی فایل لابدە لە کاتی پاشەکەوتکردن"
+
+msgid "Remove Password"
+msgstr "وشەی نهێنی لابدە"
+
+msgid "Remove Pen"
+msgstr "قەڵەم لابدە"
+
+msgid "Remove recipient"
+msgstr "وەرگر لابدە"
+
+msgid "Remove row"
+msgstr "ڕیز لابدە"
+
+msgid "Remove series"
+msgstr "زنجیرە لابدە"
+
+msgid "Remove Space After Paragraph"
+msgstr "بۆشایی دوای پاراگراف لابدە"
+
+msgid "Remove Table of Contents"
+msgstr "پێڕستی ناوەڕۆک لابدە"
+
+msgid "Remove the control once edited"
+msgstr "کۆنترۆڵەکە لابدە کاتێک دەستکاریکرا"
+
+msgid "Remove the space before the punctuation"
+msgstr "بۆشایی پێش خاڵبەندی لابدە"
+
+msgid "Remove Watermark"
+msgstr "نیشانەی ئاوی لابدە"
+
+msgid "Removed {count} documents from the recent list"
+msgstr ""
+
+msgid "Removed {name} from the recent list"
+msgstr ""
+
+msgid "Rename Document"
+msgstr "ناوی بەڵگەنامە بگۆڕە"
+
+msgid "Reopen"
+msgstr "دووبارە بکەرەوە"
+
+msgid "Reopen this comment to recover its draft."
+msgstr ""
+
+msgid "Repeat as header row on each page"
+msgstr "لە هەر پەڕەیەکدا وەک ڕیزی سەرپەڕە دووبارە بکەرەوە"
+
+msgid "Repeat Header Rows"
+msgstr "ڕیزەکانی سەرپەڕە دووبارە بکەرەوە"
+
+msgid "Repeated word"
+msgstr ""
+
+msgid "Repeating Section Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی بەشی دووبارەبوو"
+
+msgid "Replace All"
+msgstr "هەموو بگۆڕە"
+
+msgid "Replace as you type"
+msgstr "لە کاتی نووسین بگۆڕە"
+
+msgid "Replace Document Text"
+msgstr "دەقی بەڵگەنامە بگۆڕە"
+
+msgid "Replace text as you type"
+msgstr "دەق لە کاتی نووسین بگۆڕە"
+
+msgid "Replace with:"
+msgstr "بگۆڕە بە:"
+
+msgid "Replay"
+msgstr "دووبارەکردنەوە"
+
+msgid "Research"
+msgstr "توێژینەوە"
+
+msgid "Researcher"
+msgstr "توێژەر"
+
+msgid "Researcher needs an online service; WordCraft keeps your documents offline."
+msgstr "توێژەر پێویستی بە خزمەتگوزارییەکی سەرهێڵ هەیە؛ WordCraft بەڵگەنامەکانت لە دەرەوەی هێڵ دەهێڵێتەوە."
+
+msgid "Reset All…"
+msgstr "هەموو ڕێکبخرێتەوە…"
+
+msgid "Reset Character Formatting"
+msgstr "فۆرماتکردنی پیت ڕێکبخرێتەوە"
+
+msgid "Reset Crop"
+msgstr "بڕین ڕێکبخرێتەوە"
+
+msgid "Reset Default Formatting"
+msgstr "فۆرماتکردنی بنەڕەتی ڕێکبخرێتەوە"
+
+msgid "Reset Graphic"
+msgstr "گرافیک ڕێکبخرێتەوە"
+
+msgid "Reset Paragraph Formatting"
+msgstr "فۆرماتکردنی پاراگراف ڕێکبخرێتەوە"
+
+msgid "Reset Picture"
+msgstr "وێنە ڕێکبخرێتەوە"
+
+msgid "Reset tips"
+msgstr "ئامۆژگارییەکان ڕێکبخرێتەوە"
+
+msgid "Reset to Normal"
+msgstr "بگەڕێنەوە بۆ ئاسایی"
+
+msgid "Reset\nGraphic"
+msgstr "ڕێکخستنەوەی\nگرافیک"
+
+msgid "Resize Pane"
+msgstr "قەبارەی پانێڵ بگۆڕە"
+
+msgid "Resize Table by Dragging"
+msgstr "قەبارەی خشتە بە ڕاکێشان بگۆڕە"
+
+msgid "Resolve"
+msgstr "چارەسەرکردن"
+
+msgid "Resolved"
+msgstr "چارەسەرکرا"
+
+msgid "Restart at 1"
+msgstr "لە 1 دەست پێبکەرەوە"
+
+msgid "Restart Each Page"
+msgstr "لە هەر پەڕەیەک دەست پێبکەرەوە"
+
+msgid "Restart Each Section"
+msgstr "لە هەر بەشێک دەست پێبکەرەوە"
+
+msgid "Restart list after:"
+msgstr "پێڕست دوای ئەمە دەست پێبکەرەوە:"
+
+msgid "Restore opens an unsaved copy. Your original file stays unchanged."
+msgstr "گەڕاندنەوە کۆپییەکی پاشەکەوتنەکراو دەکاتەوە. فایلە ڕەسەنەکەت بەبێ گۆڕان دەمێنێتەوە."
+
+msgid "Restrict Editing"
+msgstr "دەستکاریکردن سنووردار بکە"
+
+msgid "Restrict\nEditing"
+msgstr "سنووردارکردنی\nدەستکاریکردن"
+
+msgid "Results"
+msgstr "ئەنجامەکان"
+
+msgid "Return address labels"
+msgstr "نیشانەکانی ناونیشانی گەڕانەوە"
+
+msgid "Return address:"
+msgstr "ناونیشانی گەڕانەوە:"
+
+msgid "Reviewing"
+msgstr "پێداچوونەوە"
+
+msgid "Reviewing Pane"
+msgstr "پانێڵی پێداچوونەوە"
+
+msgid "Reviewing — edits become suggestions"
+msgstr "پێداچوونەوە — دەستکارییەکان دەبنە پێشنیار"
+
+msgid "Revised document"
+msgstr "بەڵگەنامەی هەموارکراو"
+
+msgid "Rewind"
+msgstr "گەڕاندنەوە"
+
+msgid "Rewinding. Tell me when to stop."
+msgstr "دەگەڕێمەوە. پێم بڵێ کەی بوەستم."
+
+msgid "Ribbon"
+msgstr "شریتی ئامرازەکان"
+
+msgid "Ribbon and Quick Access Toolbar:"
+msgstr "شریتی ئامرازەکان و شریتی ئامرازی دەستگەیشتنی خێرا:"
+
+msgid "Ribbon tabs"
+msgstr "تابەکانی شریتی ئامرازەکان"
+
+msgid "Rich Text Content Control"
+msgstr "کۆنترۆڵی ناوەڕۆکی دەقی دەوڵەمەند"
+
+msgid "Rich Text Format (*.rtf)"
+msgstr "فۆرماتی دەقی دەوڵەمەند (*.rtf)"
+
+msgid "Rich Text Format (RTF)"
+msgstr "فۆرماتی دەقی دەوڵەمەند (RTF)"
+
+msgid "Right (vertical)"
+msgstr "ڕاست (ستوونی)"
+
+msgid "Right Arrow with Text Above"
+msgstr "تیری ڕاست لەگەڵ دەق لە سەرەوە"
+
+msgid "Right Arrow with Text Below"
+msgstr "تیری ڕاست لەگەڵ دەق لە خوارەوە"
+
+msgid "Right Border"
+msgstr "چوارچێوەی ڕاست"
+
+msgid "Right border"
+msgstr "چوارچێوەی ڕاست"
+
+msgid "Right Bracket Twice"
+msgstr "کەوانەی ڕاست دوو جار"
+
+msgid "Right indent"
+msgstr "چوونەژوورەوەی ڕاست"
+
+msgid "Right Margin"
+msgstr "پەراوێزی ڕاست"
+
+msgid "Right Only"
+msgstr "تەنها ڕاست"
+
+msgid "Right-to-left"
+msgstr "ڕاست بۆ چەپ"
+
+msgid "Right-to-Left Section"
+msgstr "بەشی ڕاست بۆ چەپ"
+
+msgid "Right-to-Left Table"
+msgstr "خشتەی ڕاست بۆ چەپ"
+
+msgid "Right-to-Left Text Direction"
+msgstr "ئاراستەی دەقی ڕاست بۆ چەپ"
+
+msgid "Rightwards Arrow Above"
+msgstr "تیری ڕاستەوە لە سەرەوە"
+
+msgid "Rightwards Harpoon Above"
+msgstr "هارپوونی ڕاستەوە لە سەرەوە"
+
+msgid "Romanian"
+msgstr "ڕۆمانی"
+
+msgid "Roots of ax²+bx+c"
+msgstr "ڕەگەکانی ax²+bx+c"
+
+msgid "Rotate all text 270°"
+msgstr "هەموو دەق 270° بسووڕێنە"
+
+msgid "Rotate all text 90°"
+msgstr "هەموو دەق 90° بسووڕێنە"
+
+msgid "Rotate Left 90°"
+msgstr "90° بۆ چەپ بسووڕێنە"
+
+msgid "Rotate Right 90°"
+msgstr "90° بۆ ڕاست بسووڕێنە"
+
+msgid "Rotate with shape"
+msgstr "لەگەڵ شێوە بسووڕێنە"
+
+msgid "Rounded"
+msgstr "خڕکراوە"
+
+msgid "Row"
+msgstr "ڕیز"
+
+msgid "Row height is"
+msgstr ""
+
+msgid "Row:"
+msgstr "ڕیز:"
+
+msgid "Rows & Columns"
+msgstr "ڕیزەکان و ستوونەکان"
+
+msgid "Ruby text:"
+msgstr "دەقی روبی:"
+
+msgid "Rules"
+msgstr "یاساکان"
+
+msgid "Run"
+msgstr "ڕاکردن"
+
+msgid "Run-in"
+msgstr "تێکەڵکراو"
+
+msgid "Russia"
+msgstr "ڕووسیا"
+
+msgid "Résumé"
+msgstr "سیڤی"
+
+msgid "SAMPLE"
+msgstr "نموونە"
+
+msgid "Sat:"
+msgstr "شەممە:"
+
+msgid "Saturation and recolor"
+msgstr "تێری و ڕەنگکردنەوە"
+
+msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
+msgstr "کۆپییەک بە فۆرماتێکی تر پاشەکەوت بکە. چاپکردن بە PDF دەڕوات کە دەتوانیت لە هەر بینەرێکەوە چاپی بکەیت."
+
+msgid "Save as Word Template…"
+msgstr "وەک قاڵبی Word پاشەکەوت بکە…"
+
+msgid "Save documents"
+msgstr "بەڵگەنامەکان پاشەکەوت بکە"
+
+msgid "Save the document to turn on AutoSave"
+msgstr "بەڵگەنامەکە پاشەکەوت بکە بۆ هەڵکردنی پاشەکەوتکردنی خۆکار"
+
+msgid "Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)"
+msgstr "بەڵگەنامەکە پاشەکەوت بکە بۆ هەڵکردنی پاشەکەوتکردنی خۆکار (ئەو فایلەی تەنها کردووتەتەوە نانووسرێتەوە تا پاشەکەوتی نەکەیت)"
+
+msgid "Save these pages as PDF…"
+msgstr "ئەم پەڕانە وەک PDF پاشەکەوت بکە…"
+
+msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
+msgstr ""
+
+msgid "Saved. Saved again. Still saved. It's very saved."
+msgstr "پاشەکەوت کرا. دووبارە پاشەکەوت کرا. هێشتا پاشەکەوت کراوە. زۆر پاشەکەوت کراوە."
+
+msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
+msgstr "قاڵبێکی .dotx لە بوخچەی قاڵبەکانتدا پاشەکەوت دەکات. لە فایل › نوێ لەژێر کەسی دەردەکەوێت."
+
+msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
+msgstr "پاشەکەوتکردنی {name} هەڵوەشێنرایەوە، بۆیە هێشتا کراوەیە و هیچ ون نەبوو."
+
+msgid "Sayings"
+msgstr "وتەکان"
+
+msgid "Sayings:"
+msgstr "وتەکان:"
+
+msgid "Scale Drawing"
+msgstr "کێشانی پێوەر"
+
+msgid "Scale Font Sizes"
+msgstr "قەبارەی خەتەکان بپێوە"
+
+msgid "Scale to paper size"
+msgstr "بپێوە بۆ قەبارەی کاغەز"
+
+msgid "Scatter"
+msgstr "پەرشوبڵاو"
+
+msgid "Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence."
+msgstr ""
+
+msgid "Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged."
+msgstr ""
+
+msgid "Screen Paper Color"
+msgstr ""
+
+msgid "Screen paper color:"
+msgstr ""
+
+msgid "Screen Text Smoothing"
+msgstr ""
+
+msgid "Screen text smoothing:"
+msgstr ""
+
+msgid "Script"
+msgstr "سکریپت"
+
+msgid "Scroll ribbon left"
+msgstr "شریتی ئامرازەکان بۆ چەپ بگەڕێ"
+
+msgid "Scroll ribbon right"
+msgstr "شریتی ئامرازەکان بۆ ڕاست بگەڕێ"
+
+msgid "Scrolling"
+msgstr ""
+
+msgid "Search Commands"
+msgstr "فەرمانەکان بگەڕێ"
+
+msgid "Search commands and help"
+msgstr "فەرمان و یارمەتی بگەڕێ"
+
+msgid "Search document"
+msgstr "بەڵگەنامە بگەڕێ"
+
+msgid "Search for templates"
+msgstr "قاڵبەکان بگەڕێ"
+
+msgid "Search icons"
+msgstr "ئایکۆنەکان بگەڕێ"
+
+msgid "Search Options"
+msgstr "هەڵبژاردەکانی گەڕان"
+
+msgid "Search:"
+msgstr "گەڕان:"
+
+msgid "Secant Function"
+msgstr "فانکشنی سێکانت"
+
+msgid "Section 1.01"
+msgstr "بەشی 1.01"
+
+msgid "Section Break"
+msgstr "شکانی بەش"
+
+msgid "Section Breaks"
+msgstr "شکانی بەشەکان"
+
+msgid "Section Character"
+msgstr "پیتی بەش"
+
+msgid "Section direction:"
+msgstr "ئاراستەی بەش:"
+
+msgid "Section Mark"
+msgstr "نیشانەی بەش"
+
+msgid "Section Properties"
+msgstr "تایبەتمەندییەکانی بەش"
+
+msgid "Sections"
+msgstr "بەشەکان"
+
+msgid "See"
+msgstr "بینین"
+
+msgid "select a chart first"
+msgstr "سەرەتا هێلکارییەک هەڵبژێرە"
+
+msgid "select a connector first"
+msgstr "سەرەتا بەستەرەوەیەک هەڵبژێرە"
+
+msgid "select a diagram first"
+msgstr ""
+
+msgid "select a drawing canvas first"
+msgstr "سەرەتا کانواسی وێنەکێشانێک هەڵبژێرە"
+
+msgid "select a floating picture or shape first"
+msgstr "سەرەتا وێنەیەکی سەلکە یان شێوەیەک هەڵبژێرە"
+
+msgid "select a group first"
+msgstr "سەرەتا کۆمەڵەیەک هەڵبژێرە"
+
+msgid "select a picture first"
+msgstr "سەرەتا وێنەیەک هەڵبژێرە"
+
+msgid "Select a picture first."
+msgstr "سەرەتا وێنەیەک هەڵبژێرە."
+
+msgid "select a picture or shape first"
+msgstr "سەرەتا وێنەیەک یان شێوەیەک هەڵبژێرە"
+
+msgid "Select a picture, shape, chart or table to describe it."
+msgstr "وێنەیەک، شێوەیەک، هێلکارییەک یان خشتەیەک هەڵبژێرە بۆ باسکردنی."
+
+msgid "Select a place in this document:"
+msgstr "شوێنێک لەم بەڵگەنامەیەدا هەڵبژێرە:"
+
+msgid "Select a printer"
+msgstr "چاپکەرێک هەڵبژێرە"
+
+msgid "Select a property to change."
+msgstr "تایبەتمەندییەک هەڵبژێرە بۆ گۆڕین."
+
+msgid "select a shape first"
+msgstr "سەرەتا شێوەیەک هەڵبژێرە"
+
+msgid "select a shape or decorative text first"
+msgstr ""
+
+msgid "Select a shape, text box or drawing canvas to format it."
+msgstr ""
+
+msgid "Select a shape, text box or drawing canvas to format its fill."
+msgstr "شێوەیەک، سندوقی دەقێک یان کانواسی وێنەکێشانێک هەڵبژێرە بۆ فۆرماتکردنی پڕکردنەوەکەی."
+
+msgid "select a SmartArt graphic first"
+msgstr "سەرەتا گرافیکێکی SmartArt هەڵبژێرە"
+
+msgid "select a text box first"
+msgstr "سەرەتا سندوقی دەقێک هەڵبژێرە"
+
+msgid "select a text box linked to another first"
+msgstr "سەرەتا سندوقی دەقێکی بەستەرکراو بە یەکێکی تر هەڵبژێرە"
+
+msgid "Select Canvas Member"
+msgstr ""
+
+msgid "Select Cell"
+msgstr "خانە هەڵبژێرە"
+
+msgid "Select Column"
+msgstr "ستوون هەڵبژێرە"
+
+msgid "Select Heading and Content"
+msgstr "سەردێڕ و ناوەڕۆک هەڵبژێرە"
+
+msgid "Select Line"
+msgstr "دێڕ هەڵبژێرە"
+
+msgid "Select Paragraph"
+msgstr "پاراگراف هەڵبژێرە"
+
+msgid "Select Picture…"
+msgstr "وێنە هەڵبژێرە…"
+
+msgid "Select Range"
+msgstr "مەودا هەڵبژێرە"
+
+msgid "Select Recipients"
+msgstr "وەرگرەکان هەڵبژێرە"
+
+msgid "select recipients first"
+msgstr "سەرەتا وەرگرەکان هەڵبژێرە"
+
+msgid "Select recipients first to choose from their fields."
+msgstr "سەرەتا وەرگرەکان هەڵبژێرە بۆ هەڵبژاردن لە خانەکانیان."
+
+msgid "Select recipients first to match their fields."
+msgstr "سەرەتا وەرگرەکان هەڵبژێرە بۆ گونجاندنی خانەکانیان."
+
+msgid "Select Row"
+msgstr "ڕیز هەڵبژێرە"
+
+msgid "Select Sentence"
+msgstr "ڕستە هەڵبژێرە"
+
+msgid "Select Table"
+msgstr "خشتە هەڵبژێرە"
+
+msgid "Select Table Cells by Clicking"
+msgstr "خانەکانی خشتە بە کلیککردن هەڵبژێرە"
+
+msgid "Select Text"
+msgstr "دەق هەڵبژێرە"
+
+msgid "Select Text with Similar Formatting"
+msgstr "دەق لەگەڵ فۆرماتکردنی هاوشێوە هەڵبژێرە"
+
+msgid "Select text, then tick who can still edit it."
+msgstr "دەق هەڵبژێرە، پاشان نیشان بکە کێ هێشتا دەتوانێت دەستکاری بکات."
+
+msgid "select two or more cells to merge"
+msgstr "دوو خانە یان زیاتر هەڵبژێرە بۆ یەکخستن"
+
+msgid "select two or more pictures or shapes first (Shift+click)"
+msgstr "سەرەتا دوو وێنە یان زیاتر هەڵبژێرە (Shift+کلیک)"
+
+msgid "Select Word"
+msgstr "وشە هەڵبژێرە"
+
+msgid "Select\nRecipients"
+msgstr "هەڵبژاردنی\nوەرگرەکان"
+
+msgid "Selected Fields"
+msgstr "خانە هەڵبژێردراوەکان"
+
+msgid "Selected text"
+msgstr "دەقی هەڵبژێردراو"
+
+msgid "Selection Pane"
+msgstr "پانێڵی هەڵبژاردە"
+
+msgid "Semitransparent"
+msgstr "نیوە شەفاف"
+
+msgid "Send the document straight to the system print dialog, or save a copy in another format below."
+msgstr "بەڵگەنامەکە ڕاستەوخۆ بنێرە بۆ پەنجەرەی چاپی سیستەم، یان کۆپییەک لە خوارەوە بە فۆرماتێکی تر پاشەکەوت بکە."
+
+msgid "Sentence"
+msgstr "ڕستە"
+
+msgid "Sentence case."
+msgstr "حاڵەتی ڕستە."
+
+msgid "Separate Paragraphs"
+msgstr ""
+
+msgid "Separate text at"
+msgstr "دەق جیابکەرەوە لە"
+
+msgid "Separate text with"
+msgstr "دەق بەمە جیابکەرەوە"
+
+msgid "Separator:"
+msgstr "جیاکەرەوە:"
+
+msgid "Sepia"
+msgstr "سپیا"
+
+msgid "Sequence name:"
+msgstr "ناوی زنجیرە:"
+
+msgid "Serbian (Cyrillic)"
+msgstr "سربی (سیریلیک)"
+
+msgid "Serbian (Latin)"
+msgstr "سربی (لاتینی)"
+
+msgid "Series name"
+msgstr "ناوی زنجیرە"
+
+msgid "Series {n}"
+msgstr "زنجیرەی {n}"
+
+msgid "Set As Default"
+msgstr "وەک بنەڕەت دابنێ"
+
+msgid "Set as default"
+msgstr "وەک بنەڕەت دابنێ"
+
+msgid "Set As Default (Font)"
+msgstr "وەک بنەڕەت دابنێ (خەت)"
+
+msgid "Set As Default (Page Setup)"
+msgstr "وەک بنەڕەت دابنێ (ڕێکخستنی پەڕە)"
+
+msgid "Set As Default (Paragraph)"
+msgstr "وەک بنەڕەت دابنێ (پاراگراف)"
+
+msgid "Set as Default Language"
+msgstr "وەک زمانی بنەڕەت دابنێ"
+
+msgid "Set Caret"
+msgstr "نیشانەکەر دابنێ"
+
+msgid "Set Character Formatting"
+msgstr "فۆرماتکردنی پیت دابنێ"
+
+msgid "Set Date"
+msgstr "بەروار دابنێ"
+
+msgid "Set Equation"
+msgstr "هاوکێشە دابنێ"
+
+msgid "Set left- and first-indent with tabs and backspaces"
+msgstr "چوونەژوورەوەی چەپ و یەکەم بە تاب و پاشەوە بەکەرەوە دابنێ"
+
+msgid "Set Numbering Value"
+msgstr "نرخی ژمارەکردن دابنێ"
+
+msgid "Set Paragraph Formatting"
+msgstr "فۆرماتکردنی پاراگراف دابنێ"
+
+msgid "Set Proofing Language…"
+msgstr "زمانی پشکنین دابنێ…"
+
+msgid "Set the colors in the Text Pane to use custom colors."
+msgstr ""
+
+msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Setting:"
+msgstr "ڕێکخستن:"
+
+msgid "Shading"
+msgstr "سێبەرکردن"
+
+msgid "Shadow, glow and soft edges"
+msgstr "سێبەر، درەوشانەوە و لایە نەرمەکان"
+
+msgid "Shape color"
+msgstr ""
+
+msgid "Shape Fill"
+msgstr "پڕکردنەوەی شێوە"
+
+msgid "Shape Format"
+msgstr "ڕێکخستنی شێوە"
+
+msgid "Shape Outline"
+msgstr "هێڵکاری شێوە"
+
+msgid "Shape Styles"
+msgstr "شێوازەکانی شێوە"
+
+msgid "Sheet {page} of {pages}"
+msgstr ""
+
+msgid "Sheets"
+msgstr ""
+
+msgid "Shift+Enter starts a new line without starting a new paragraph."
+msgstr "Shift+Enter دێڕێکی نوێ دەست پێدەکات بەبێ دەستپێکردنی پاراگرافێکی نوێ."
+
+msgid "Shift+Tab"
+msgstr "Shift+Tab"
+
+msgid "Shipping labels"
+msgstr "نیشانەکانی ناردن"
+
+msgid "Shortcut key:"
+msgstr "کلیلی کورتەڕێ:"
+
+msgid "Show alignment guides when moving pictures and shapes"
+msgstr "ڕێنماییەکانی هاوتەریبی پیشان بدە لە کاتی جووڵاندنی وێنە و شێوەکان"
+
+msgid "Show all formatting marks"
+msgstr "هەموو نیشانەکانی فۆرماتکردن پیشان بدە"
+
+msgid "Show All Levels"
+msgstr "هەموو ئاستەکان پیشان بدە"
+
+msgid "Show all revisions inline"
+msgstr "هەموو هەموارەکان بە ناوهێڵ پیشان بدە"
+
+msgid "Show changes at:"
+msgstr "گۆڕانکارییەکان پیشان بدە لە:"
+
+msgid "Show changes in:"
+msgstr "گۆڕانکارییەکان پیشان بدە لە:"
+
+msgid "Show Comments"
+msgstr "لێدوانەکان پیشان بدە"
+
+msgid "Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged."
+msgstr "بەڵگەنامەکان بە ڕەنگی پێچەوانە پیشان بدە، وەک بینین › گۆڕینی دۆخەکان. پاشەکەوتکردن، چاپکردن و PDF ناگۆڕێن."
+
+msgid "Show every bibliography field"
+msgstr "هەموو خانەکانی کتێبنامە پیشان بدە"
+
+msgid "Show First Line Only"
+msgstr "تەنها یەکەم دێڕ پیشان بدە"
+
+msgid "Show in the Styles gallery"
+msgstr "لە گەلەری شێوازەکاندا پیشان بدە"
+
+msgid "Show its list number"
+msgstr "ژمارەی پێڕستەکەی پیشان بدە"
+
+msgid "Show its number relative to this field"
+msgstr "ژمارەکەی بەپێی ئەم خانەیە پیشان بدە"
+
+msgid "Show its number with all higher levels"
+msgstr "ژمارەکەی لەگەڵ هەموو ئاستە بەرزەکان پیشان بدە"
+
+msgid "Show KeyTips (Alt or F10)"
+msgstr "کلیلی ئامۆژگاری پیشان بدە (Alt یان F10)"
+
+msgid "Show Level"
+msgstr "ئاست پیشان بدە"
+
+msgid "Show Level 1"
+msgstr "ئاستی 1 پیشان بدە"
+
+msgid "Show Level 2"
+msgstr "ئاستی 2 پیشان بدە"
+
+msgid "Show Level 3"
+msgstr "ئاستی 3 پیشان بدە"
+
+msgid "Show Level 4"
+msgstr "ئاستی 4 پیشان بدە"
+
+msgid "Show Level 5"
+msgstr "ئاستی 5 پیشان بدە"
+
+msgid "Show Level 6"
+msgstr "ئاستی 6 پیشان بدە"
+
+msgid "Show Level 7"
+msgstr "ئاستی 7 پیشان بدە"
+
+msgid "Show Level 8"
+msgstr "ئاستی 8 پیشان بدە"
+
+msgid "Show Level 9"
+msgstr "ئاستی 9 پیشان بدە"
+
+msgid "Show Markup"
+msgstr "نیشانەکان پیشان بدە"
+
+msgid "Show Notes"
+msgstr "تێبینییەکان پیشان بدە"
+
+msgid "Show only comments and formatting in balloons"
+msgstr "تەنها لێدوان و فۆرماتکردن لە باڵۆنەکاندا پیشان بدە"
+
+msgid "Show only records that will be merged"
+msgstr "تەنها ئەو تۆمارانە پیشان بدە کە یەکدەخرێن"
+
+msgid "Show or Hide Style"
+msgstr "شێواز پیشان بدە یان بشارەوە"
+
+msgid "Show Quick Access Toolbar"
+msgstr "شریتی ئامرازی دەستگەیشتنی خێرا پیشان بدە"
+
+msgid "Show revisions in balloons"
+msgstr "هەموارەکان لە باڵۆنەکاندا پیشان بدە"
+
+msgid "Show Text Formatting"
+msgstr "فۆرماتکردنی دەق پیشان بدە"
+
+msgid "Show the Assistant"
+msgstr "یاریدەدەر پیشان بدە"
+
+msgid "Show the community button in the title bar"
+msgstr "دوگمەی کۆمەڵگە لە شریتی ناونیشان پیشان بدە"
+
+msgid "Show the equation in the line of text"
+msgstr "هاوکێشەکە لە دێڕی دەق پیشان بدە"
+
+msgid "Show the equation on a line of its own"
+msgstr "هاوکێشەکە لە دێڕێکی سەربەخۆ پیشان بدە"
+
+msgid "Show the mini toolbar when text is selected"
+msgstr "شریتی ئامرازی بچووک پیشان بدە کاتێک دەق هەڵدەبژێردرێت"
+
+msgid "Show the ribbon"
+msgstr "شریتی ئامرازەکان پیشان بدە"
+
+msgid "Show the Start screen when WordCraft starts"
+msgstr "شاشەی دەستپێک پیشان بدە کاتێک WordCraft دەست پێدەکات"
+
+msgid "Show the tips you asked not to see again."
+msgstr "ئەو ئامۆژگارییانە پیشان بدە کە داوات کرد ئیتر نەیبینی."
+
+msgid "Show {row}"
+msgstr ""
+
+msgid "Show/Hide ¶"
+msgstr "پیشاندان/شاردنەوەی ¶"
+
+msgid "Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text."
+msgstr "پیشاندان/شاردنەوەی ¶ (Ctrl+Shift+8) بۆشایی، تاب و شکانە شاراوەکانی ناو دەقەکەت پیشان دەدات."
+
+msgid "Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text."
+msgstr "پیشاندان/شاردنەوەی ¶ ({key}) بۆشایی، تاب و شکانە شاراوەکانی ناو دەقەکەت پیشان دەدات."
+
+msgid "Show\nComments"
+msgstr "پیشاندانی\nلێدوانەکان"
+
+msgid "Showing the first {count} items."
+msgstr "یەکەم {count} بەند پیشان دەدرێن."
+
+msgid "Shown as {fonts} · {publisher}"
+msgstr ""
+
+msgid "Shown in substitute fonts. Click for details."
+msgstr ""
+
+msgid "Shows a tree: each item below the item it belongs to."
+msgstr "درەختێک پیشان دەدات: هەر بەندێک لەژێر ئەو بەندەی کە پێی تعلق دەگرێت."
+
+msgid "Shows items around a central idea: the first item is the centre."
+msgstr "بەندەکان لە دەوری بیرۆکەیەکی ناوەندی پیشان دەدات: یەکەم بەند ناوەڕاستە."
+
+msgid "Shows items of equal weight as blocks in rows."
+msgstr "بەندەکانی هەمان کێش بە بلۆک لە ڕیزەکاندا پیشان دەدات."
+
+msgid "Shows overlapping ideas as overlapping circles."
+msgstr "بیرۆکەکانی سەروەری بە بازنەی سەروەر پیشان دەدات."
+
+msgid "Shows parts of a whole as quadrants."
+msgstr "بەشەکانی تەواوێک بە چارەک پیشان دەدات."
+
+msgid "Shows parts that build on each other, largest at the bottom."
+msgstr "بەشەکانی یەکتر بنیاتنەر پیشان دەدات، گەورەترین لە خوارەوە."
+
+msgid "Shows steps in order, left to right, with arrows between them."
+msgstr "هەنگاوەکان بە ڕیز لە چەپ بۆ ڕاست لەگەڵ تیر لە نێوانیان پیشان دەدات."
+
+msgid "Shows steps that repeat, around a circle."
+msgstr "هەنگاوە دووبارەبووەکان لە دەوری بازنەیەک پیشان دەدات."
+
+msgid "Shrink Font 1 Point"
+msgstr "خەت 1 خاڵ بچووک بکەرەوە"
+
+msgid "Shrink text"
+msgstr "دەق بچووک بکەرەوە"
+
+msgid "Side to Side"
+msgstr "لاوە بۆ لاوە"
+
+msgid "Side\nto Side"
+msgstr "لاوە\nبۆ لاوە"
+
+msgid "Sides of a right triangle"
+msgstr "لایەکانی سێگۆشەی وەستاو"
+
+msgid "Signature Line"
+msgstr "دێڕی واژوو"
+
+msgid "Simple Frame"
+msgstr "چوارچێوەی سادە"
+
+msgid "Sine and cosine series of f(x)"
+msgstr "زنجیرەی ساینوس و کۆساینوسی f(x)"
+
+msgid "Sine Function"
+msgstr "فانکشنی ساینوس"
+
+msgid "Sine theta"
+msgstr "ساینوسی تێتا"
+
+msgid "Singapore"
+msgstr "سینگاپور"
+
+msgid "Single"
+msgstr "تاک"
+
+msgid "Single Brackets"
+msgstr "کەوانەی تاک"
+
+msgid "Single Closing Quote"
+msgstr "نیشانەی وتەی کۆتایی تاک"
+
+msgid "Single label"
+msgstr "نیشانەی تاک"
+
+msgid "Single Left Angle"
+msgstr "گۆشەی چەپی تاک"
+
+msgid "Single Left Bar"
+msgstr "هێڵی چەپی تاک"
+
+msgid "Single Left Brace"
+msgstr "کەوانەی چەماوەی چەپی تاک"
+
+msgid "Single Left Bracket"
+msgstr "کەوانەی چەپی تاک"
+
+msgid "Single Left Parenthesis"
+msgstr "کەوانەی بازنەیی چەپی تاک"
+
+msgid "Single Opening Quote"
+msgstr "نیشانەی وتەی دەستپێکی تاک"
+
+msgid "Single Right Brace"
+msgstr "کەوانەی چەماوەی ڕاستی تاک"
+
+msgid "Single Right Bracket"
+msgstr "کەوانەی ڕاستی تاک"
+
+msgid "Single Right Parenthesis"
+msgstr "کەوانەی بازنەیی ڕاستی تاک"
+
+msgid "Single Spacing"
+msgstr "بۆشایی تاک"
+
+msgid "SIST02"
+msgstr "SIST02"
+
+msgid "Site name"
+msgstr "ناوی ماڵپەڕ"
+
+msgid "Size (pt):"
+msgstr "قەبارە (خاڵ):"
+
+msgid "Size and Crop…"
+msgstr "قەبارە و بڕین…"
+
+msgid "Sketchbook"
+msgstr "سکێچبوک"
+
+msgid "Skewed Fraction"
+msgstr "کەسری لار"
+
+msgid "Skip citations & bibliography"
+msgstr "ئاماژە و کتێبنامە پەڕیبکە"
+
+msgid "Skip Citations and Bibliography"
+msgstr "ئاماژە و کتێبنامە پەڕیبکە"
+
+msgid "Skip Record If"
+msgstr "تۆمار پەڕیبکە ئەگەر"
+
+msgid "Skip Record If…"
+msgstr "تۆمار پەڕیبکە ئەگەر…"
+
+msgid "Slant Down"
+msgstr "لاری خوارەوە"
+
+msgid "Slant Up"
+msgstr "لاری سەرەوە"
+
+msgid "Slovak"
+msgstr "سلۆڤاکی"
+
+msgid "Slovenian"
+msgstr "سلۆڤینی"
+
+msgid "Small caps"
+msgstr "پیتی گەورەی بچووک"
+
+msgid "Small change"
+msgstr "گۆڕانکاری بچووک"
+
+msgid "Smart quotes instead of straight quotes"
+msgstr "نیشانەی وتەی زیرەک لە جیاتی نیشانەی وتەی ڕاست"
+
+msgid "SmartArt"
+msgstr "SmartArt"
+
+msgid "SmartArt Design"
+msgstr "دیزاینی SmartArt"
+
+msgid "SmartArt Styles"
+msgstr "شێوازەکانی SmartArt"
+
+msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
+msgstr "گەڕانی نەرم و گەورەکردن، و پێڕست و دوگمەکان کە کاڵ دەبنەوە. کوژاو هەموو گۆڕانکارییەک یەکسەر پیشان دەدات."
+
+msgid "Soft Edge"
+msgstr "لای نەرم"
+
+msgid "Soft Edges"
+msgstr "لایە نەرمەکان"
+
+msgid "Soft Glow"
+msgstr "درەوشانەوەی نەرم"
+
+msgid "Solid Accent"
+msgstr "جەختی ڕەق"
+
+msgid "Solid fill"
+msgstr "پڕکردنەوەی ڕەق"
+
+msgid "Solid line"
+msgstr ""
+
+msgid "Sometimes"
+msgstr "هەندێ جار"
+
+msgid "Sort by:"
+msgstr "ڕیزکردن بەپێی:"
+
+msgid "Sort order:"
+msgstr "ڕیزی ڕیزکردن:"
+
+msgid "Sort Recipients"
+msgstr "وەرگرەکان ڕیز بکە"
+
+msgid "Source code: github.com/storytold/wordcraft"
+msgstr "کۆدی سەرچاوە: github.com/storytold/wordcraft"
+
+msgid "Source Manager"
+msgstr "بەڕێوەبەری سەرچاوە"
+
+msgid "Source type:"
+msgstr "جۆری سەرچاوە:"
+
+msgid "Sources in this document:"
+msgstr "سەرچاوەکان لەم بەڵگەنامەیەدا:"
+
+msgid "South"
+msgstr "باشوور"
+
+msgid "South Africa"
+msgstr "ئەفریقای باشوور"
+
+msgid "Space"
+msgstr "بۆشایی"
+
+msgid "Space after"
+msgstr "بۆشایی دوای"
+
+msgid "Space after: {pt} pt"
+msgstr "بۆشایی دوای: {pt} خاڵ"
+
+msgid "Space before"
+msgstr "بۆشایی پێش"
+
+msgid "Space before/after:"
+msgstr "بۆشایی پێش/دوای:"
+
+msgid "Space before: {pt} pt"
+msgstr "بۆشایی پێش: {pt} خاڵ"
+
+msgid "Spacing (pt):"
+msgstr "بۆشایی (خاڵ):"
+
+msgid "Spain"
+msgstr "ئیسپانیا"
+
+msgid "Spanish (Latin America)"
+msgstr "ئیسپانی (ئەمریکای لاتین)"
+
+msgid "Spanish (Mexico)"
+msgstr "ئیسپانی (مەکسیک)"
+
+msgid "Spanish (Spain)"
+msgstr "ئیسپانی (ئیسپانیا)"
+
+msgid "Spanish (Uruguay)"
+msgstr "ئیسپانی (ئوروگوای)"
+
+msgid "Sparse Matrices"
+msgstr "ماتریکسە تەنکەکان"
+
+msgid "Special Characters"
+msgstr "پیتە تایبەتەکان"
+
+msgid "Specify height"
+msgstr ""
+
+msgid "Specify height:"
+msgstr "بەرزی دیاری بکە:"
+
+msgid "Speech"
+msgstr "دەنگ"
+
+msgid "Spelling & Grammar"
+msgstr "ڕێنووس و ڕێزمان"
+
+msgid "Spelling &\nGrammar"
+msgstr "ڕێنووس و\nڕێزمان"
+
+msgid "Spelling and grammar are checked in English (United States)."
+msgstr "ڕێنووس و ڕێزمان بە ئینگلیزی (ویلایەتە یەکگرتووەکان) دەپشکنرێن."
+
+msgid "Spelling and grammar are checked in {language}."
+msgstr "ڕێنووس و ڕێزمان بە {language} دەپشکنرێن."
+
+msgid "Spelling dictionaries and hyphenation for more languages. English is built in."
+msgstr ""
+
+msgid "Spelling Suggestions"
+msgstr "پێشنیارەکانی ڕێنووس"
+
+msgid "Spike"
+msgstr "سپایک"
+
+msgid "Split Cells"
+msgstr "خانەکان دابەش بکە"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
+
+msgid "Split Table"
+msgstr "خشتە دابەش بکە"
+
+msgid "Spreadsheet Table"
+msgstr "خشتەی سپرێدشییت"
+
+msgid "Square Root"
+msgstr "ڕەگی چوارگۆشە"
+
+msgid "Square Root with Degree"
+msgstr "ڕەگی چوارگۆشە لەگەڵ پلە"
+
+msgid "Square Union"
+msgstr "یەکگرتنی چوارگۆشە"
+
+msgid "Stack Object"
+msgstr "شتی کۆکراوە"
+
+msgid "Stack Object (Three)"
+msgstr "شتی کۆکراوە (سێ)"
+
+msgid "Stacked Bar"
+msgstr "هێڵکاری سەر یەک"
+
+msgid "Stacked Column"
+msgstr "ستوونی سەر یەک"
+
+msgid "Stacked Fraction"
+msgstr "کەسری سەر یەک"
+
+msgid "Stacked, no bar"
+msgstr "سەر یەک، بێ هێڵ"
+
+msgid "Standard Colors"
+msgstr "ڕەنگە ستانداردەکان"
+
+msgid "Start Enforcing Protection"
+msgstr "دەست پێبکە بە جێبەجێکردنی پاراستن"
+
+msgid "Start Mail Merge"
+msgstr "یەکخستنی نامە دەست پێبکە"
+
+msgid "Start Mail\nMerge"
+msgstr "دەستپێکردنی\nیەکخستنی نامە"
+
+msgid "Start-up"
+msgstr "دەستپێک"
+
+msgid "State"
+msgstr "دۆخ"
+
+msgid "Statement   5.50\" × 8.50\""
+msgstr "Statement   5.50\" × 8.50\""
+
+msgid "Status bar"
+msgstr ""
+
+msgid "Status bar count:"
+msgstr ""
+
+msgid "Status count"
+msgstr ""
+
+msgid "Still there? I can hear you thinking."
+msgstr "هێشتا لەوێیت؟ دەنگی بیرکردنەوەت دەبیسم."
+
+msgid "Stop color"
+msgstr ""
+
+msgid "Stop Protection"
+msgstr "پاراستن بوەستێنە"
+
+msgid "Stop Reading"
+msgstr "خوێندنەوە بوەستێنە"
+
+msgid "Stop Recording"
+msgstr "تۆمارکردن بوەستێنە"
+
+msgid "Stop recording first"
+msgstr ""
+
+msgid "Stopped"
+msgstr "وەستا"
+
+msgid "Straight Arrow Connector"
+msgstr "بەستەرەوەی تیری ڕاست"
+
+msgid "Straight Connector"
+msgstr "بەستەرەوەی ڕاست"
+
+msgid "Strict Export Report"
+msgstr ""
+
+msgid "Stroke {n} of {total}"
+msgstr "هێڵی {n} لە {total}"
+
+msgid "Strong"
+msgstr "بەهێز"
+
+msgid "Structure Actions"
+msgstr "کردارەکانی پێکهاتە"
+
+msgid "Structures"
+msgstr "پێکهاتەکان"
+
+msgid "Studio cover"
+msgstr "بەرگی ستۆدیۆ"
+
+msgid "Studio handbook"
+msgstr ""
+
+msgid "Studio handbook (sample)"
+msgstr "کتێبچەی ستۆدیۆ (نموونە)"
+
+msgid "Style based on:"
+msgstr "شێواز لەسەر بنەمای:"
+
+msgid "Style Color"
+msgstr ""
+
+msgid "Style Inspector"
+msgstr "پشکنەری شێواز"
+
+msgid "Style name:"
+msgstr "ناوی شێواز:"
+
+msgid "Style Set"
+msgstr "کۆمەڵەی شێواز"
+
+msgid "Style Sets"
+msgstr ""
+
+msgid "Style: APA"
+msgstr "شێواز: APA"
+
+msgid "Style: {style}"
+msgstr "شێواز: {style}"
+
+msgid "Styles Pane"
+msgstr "پانێڵی شێوازەکان"
+
+msgid "Styles Pane Position"
+msgstr "شوێنی پانێڵی شێوازەکان"
+
+msgid "Styles:"
+msgstr "شێوازەکان:"
+
+msgid "Subentry:"
+msgstr "ژێربەند:"
+
+msgid "Submit print job"
+msgstr "کارەکەی چاپ بنێرە"
+
+msgid "Submitting print job…"
+msgstr "ناردنی کارەکەی چاپ…"
+
+msgid "Subscript-Superscript"
+msgstr "ژێرنووس-سەرنووس"
+
+msgid "Subscripts and Superscripts"
+msgstr "ژێرنووس و سەرنووسەکان"
+
+msgid "Subset:"
+msgstr "ژێرکۆمەڵە:"
+
+msgid "Subtle Emphasis"
+msgstr "جەختی ناسک"
+
+msgid "Subtle Reference"
+msgstr "ئاماژەی ناسک"
+
+msgid "Suggested"
+msgstr "پێشنیارکراو"
+
+msgid "Suggestions"
+msgstr "پێشنیارەکان"
+
+msgid "Sum"
+msgstr "کۆ"
+
+msgid "Sum of cosines"
+msgstr "کۆی کۆساینوسەکان"
+
+msgid "Sum or difference of sines"
+msgstr "کۆ یان جیاوازی ساینوسەکان"
+
+msgid "Summation"
+msgstr "کۆکردنەوە"
+
+msgid "Summation from 0 to n"
+msgstr "کۆکردنەوە لە 0 بۆ n"
+
+msgid "Summation over binomials"
+msgstr "کۆکردنەوە بەسەر دووڕگییەکان"
+
+msgid "Summation with Limits"
+msgstr "کۆکردنەوە لەگەڵ سنوورەکان"
+
+msgid "Summation with Lower Limit"
+msgstr "کۆکردنەوە لەگەڵ سنووری خوارەوە"
+
+msgid "Summation with Subscript Limit"
+msgstr "کۆکردنەوە لەگەڵ سنووری ژێرنووس"
+
+msgid "Summation with Subscript-Superscript Limits"
+msgstr "کۆکردنەوە لەگەڵ سنوورەکانی ژێرنووس-سەرنووس"
+
+msgid "Summations"
+msgstr "کۆکردنەوەکان"
+
+msgid "Suppress line numbers"
+msgstr "ژمارەکانی دێڕ بشارەوە"
+
+msgid "Surface Integral"
+msgstr "ئینتێگراڵی ڕوو"
+
+msgid "Surface Integral with Limits"
+msgstr "ئینتێگراڵی ڕوو لەگەڵ سنوورەکان"
+
+msgid "Surface Integral with Stacked Limits"
+msgstr "ئینتێگراڵی ڕوو لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Swahili"
+msgstr "سواحیلی"
+
+msgid "Swap footnotes and endnotes"
+msgstr "پێنووس و کۆتایینووسەکان بگۆڕە"
+
+msgid "Swedish"
+msgstr "سویدی"
+
+msgid "Switch Modes"
+msgstr "دۆخەکان بگۆڕە"
+
+msgid "Switch Windows"
+msgstr "پەنجەرەکان بگۆڕە"
+
+msgid "Switch\nModes"
+msgstr "گۆڕینی\nدۆخەکان"
+
+msgid "Switch\nWindows"
+msgstr "گۆڕینی\nپەنجەرەکان"
+
+msgid "Switzerland"
+msgstr "سویس"
+
+msgid "Symbol…"
+msgstr ""
+
+msgid "Synchronous Scrolling"
+msgstr ""
+
+msgid "Synonyms"
+msgstr "هاوواتاکان"
+
+msgid "Syria"
+msgstr "سووریا"
+
+msgctxt "numerals"
+msgid "System"
+msgstr "سیستەم"
+
+msgid "System dictionary"
+msgstr "فەرهەنگی سیستەم"
+
+msgid "Tab Character"
+msgstr "پیتی تاب"
+
+msgid "Tab character"
+msgstr "پیتی تاب"
+
+msgid "Tab characters"
+msgstr "پیتەکانی تاب"
+
+msgid "Tab leader:"
+msgstr "پڕکەرەوەی تاب:"
+
+msgid "Tab stop position:"
+msgstr "شوێنی وێستگەی تاب:"
+
+msgid "Tab stops to be cleared:"
+msgstr "وێستگەکانی تاب بۆ پاککردنەوە:"
+
+msgid "Table Column Width"
+msgstr "پانی ستوونی خشتە"
+
+msgid "Table Design"
+msgstr "دیزاینی خشتە"
+
+msgid "Table direction"
+msgstr ""
+
+msgid "Table direction:"
+msgstr "ئاراستەی خشتە:"
+
+msgid "Table Grid"
+msgstr "تۆڕی خشتە"
+
+msgid "Table gridlines"
+msgstr ""
+
+msgid "Table Layout"
+msgstr "شێوەڕێکخستنی خشتە"
+
+msgid "Table of Authorities"
+msgstr "خشتەی دەسەلاتدارەکان"
+
+msgid "Table of Contents"
+msgstr "پێڕستی ناوەڕۆک"
+
+msgid "Table of Contents Options"
+msgstr "هەڵبژاردەکانی پێڕستی ناوەڕۆک"
+
+msgid "Table of Contents Styles"
+msgstr "شێوازەکانی پێڕستی ناوەڕۆک"
+
+msgid "Table of Figures"
+msgstr "خشتەی وێنەکان"
+
+msgid "Table of\nContents"
+msgstr "پێڕستی\nناوەڕۆک"
+
+msgid "Table Properties"
+msgstr "تایبەتمەندییەکانی خشتە"
+
+msgid "Table Properties…"
+msgstr "تایبەتمەندییەکانی خشتە…"
+
+msgid "Table Row Height"
+msgstr "بەرزی ڕیزی خشتە"
+
+msgid "Table size"
+msgstr "قەبارەی خشتە"
+
+msgid "Table Style Options"
+msgstr "هەڵبژاردەکانی شێوازی خشتە"
+
+msgid "Table Styles"
+msgstr "شێوازەکانی خشتە"
+
+msgid "Table styles are edited from Table Design."
+msgstr ""
+
+msgid "Tabloid   11.00\" × 17.00\""
+msgstr "Tabloid   11.00\" × 17.00\""
+
+msgid "Tabs…"
+msgstr "تابەکان…"
+
+msgid "Tabular List"
+msgstr "پێڕستی خشتەیی"
+
+msgid "Tag"
+msgstr "تاگ"
+
+msgid "Taiwan"
+msgstr "تایوان"
+
+msgid "Take the last match on the page"
+msgstr "دوایین گونجان لە پەڕەکە وەربگرە"
+
+msgid "Take your time. The page isn't going anywhere. Neither am I. Ever."
+msgstr "هێواش بە. پەڕەکە بۆ هیچ شوێنێک ناڕوات. منیش هەرگیز ناڕۆم."
+
+msgid "Tamil"
+msgstr "تامیل"
+
+msgid "Tangent formula"
+msgstr "فۆرمولەی تانجەنت"
+
+msgid "Tangent Function"
+msgstr "فانکشنی تانجەنت"
+
+msgid "Task Panes"
+msgstr ""
+
+msgid "TC entry fields"
+msgstr "خانەکانی بەندی TC"
+
+msgid "Teal"
+msgstr "شینی سەوز"
+
+msgid "Technology"
+msgstr "تەکنەلۆژیا"
+
+msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Template"
+msgstr ""
+
+msgid "Templates and Add-ins"
+msgstr "قاڵبەکان و زیادکراوەکان"
+
+msgid "Templates you save in your templates folder show up here."
+msgstr "ئەو قاڵبانەی لە بوخچەی قاڵبەکانتدا پاشەکەوتیان دەکەیت لێرە دەردەکەون."
+
+msgid "Text Box"
+msgstr "سندوقی دەق"
+
+msgid "Text box frame"
+msgstr ""
+
+msgid "Text boxes"
+msgstr "سندوقەکانی دەق"
+
+msgid "text boxes can't go inside a text box"
+msgstr "سندوقەکانی دەق ناتوانرێن بچنە ناو سندوقی دەقێک"
+
+msgid "Text cursor"
+msgstr ""
+
+msgid "Text Direction"
+msgstr "ئاراستەی دەق"
+
+msgid "Text direction"
+msgstr ""
+
+msgid "Text Effects"
+msgstr "کاریگەرییەکانی دەق"
+
+msgid "Text Effects and Typography"
+msgstr "کاریگەرییەکانی دەق و تایپۆگرافیا"
+
+msgid "Text Fill"
+msgstr "پڕکردنەوەی دەق"
+
+msgid "Text from File"
+msgstr "دەق لە فایلەوە"
+
+msgid "Text Highlight Color"
+msgstr "ڕەنگی ڕووناککردنەوەی دەق"
+
+msgid "Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge."
+msgstr ""
+
+msgid "Text indent at:"
+msgstr "چوونەژوورەوەی دەق لە:"
+
+msgid "Text of the nearest paragraph with a given style (running headers)"
+msgstr "دەقی نزیکترین پاراگراف لەگەڵ شێوازێکی دیاریکراو (سەرپەڕەی ڕۆیشتوو)"
+
+msgid "Text Outline"
+msgstr "هێڵکاری دەق"
+
+msgid "Text over Colon Equal"
+msgstr "دەق بەسەر دووخاڵ یەکسان"
+
+msgid "Text over Equal"
+msgstr "دەق بەسەر یەکسان"
+
+msgid "Text Pane"
+msgstr "پانێڵی دەق"
+
+msgid "Text properties only: Word's number, date and yes-no types aren't offered."
+msgstr "تەنها تایبەتمەندییەکانی دەق: جۆرەکانی ژمارە، بەروار و بەڵێ-نەخێری Word پێشکەش ناکرێن."
+
+msgid "Text Size"
+msgstr "قەبارەی دەق"
+
+msgid "Text size"
+msgstr "قەبارەی دەق"
+
+msgid "Text snaps to characters"
+msgstr "دەق دەلکێت بە پیتەکان"
+
+msgid "Text to display:"
+msgstr "دەقی بۆ پیشاندان:"
+
+msgid "Text watermark"
+msgstr "نیشانەی ئاوی دەق"
+
+msgid "Text Wrapping"
+msgstr "پێچانەوەی دەق"
+
+msgid "Text\nBox"
+msgstr "سندوقی\nدەق"
+
+msgid "Text\nDirection"
+msgstr "ئاراستەی\nدەق"
+
+msgid "Thai"
+msgstr "تایلەندی"
+
+msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
+msgstr "ئەو فۆرماتە هەموو شتێک ناپارێزێت، بۆیە بەڵگەنامەکە هێشتا کراوەیە. وەک بەڵگەنامەی Word (.docx) پاشەکەوتی بکە بۆ بەردەوامبوون."
+
+msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
+msgstr "ئەو وشەی نهێنییە ڕاست نییە. پشکنینی بکە (وشەی نهێنی هەستیارە بە گەورە و بچووکی پیت) و دووبارە هەوڵ بدە."
+
+msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The clipboard is empty."
+msgstr "تەختەی هەڵگرتن بەتاڵە."
+
+msgid "the Clipboard pane is empty"
+msgstr "پانێڵی تەختەی هەڵگرتن بەتاڵە"
+
+msgid "The comment was removed. Its draft could not be saved."
+msgstr ""
+
+msgid "the cursor isn't in a table"
+msgstr "نیشانەکەر لە خشتەیەکدا نییە"
+
+msgid "The date it is today"
+msgstr "ئەو بەروارەی کە ئەمڕۆیە"
+
+msgid "The document has no bookmarks yet."
+msgstr "بەڵگەنامەکە هێشتا هیچ نیشانەیەکی نییە."
+
+msgid "the document is protected"
+msgstr "بەڵگەنامەکە پارێزراوە"
+
+msgid "The document is read only, except for regions marked editable."
+msgstr "بەڵگەنامەکە تەنها خوێندنەوەیە، جگە لە ناوچەکانی نیشانەکراو بە دەستکاریکردن."
+
+msgid "The document or selection changed. Check again to continue."
+msgstr "بەڵگەنامە یان هەڵبژاردە گۆڕا. دووبارە پشکنین بکە بۆ بەردەوامبوون."
+
+msgid "The document will be saved with a password. Save it to protect it."
+msgstr "بەڵگەنامەکە بە وشەی نهێنی پاشەکەوت دەکرێت. پاشەکەوتی بکە بۆ پاراستنی."
+
+msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
+msgstr "ئەو بەڵگەنامەیەی دەستکاری دەکەیت ناو و بەروارەکان دەپارێزێت؛ تەنها فایلە پاشەکەوتکراوەکە لێیان دەردەهێنێت."
+
+msgid "The margins don't fit on a page this size; make the margins smaller first."
+msgstr "پەراوێزەکان لە پەڕەیەکی ئەم قەبارەیەدا جێ نابن؛ سەرەتا پەراوێزەکان بچووکتر بکە."
+
+msgid "The measurement must be between {min} and {max}."
+msgstr "پێوانەکە دەبێت لە نێوان {min} و {max} بێت."
+
+msgid "The new style takes the formatting of the current paragraph."
+msgstr "شێوازە نوێیەکە فۆرماتکردنی پاراگرافی ئێستا وەردەگرێت."
+
+msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
+msgstr "قاڵبی Normal نەخوێندرایەوە، بۆیە ئەم بەڵگەنامەیە فۆرماتکردنی دامەزراوی WordCraft بەکاردەهێنێت."
+
+msgid "The number must be a divisor of {max}."
+msgstr "ژمارەکە دەبێت دابەشکەری {max} بێت."
+
+msgid "The number must be between 1 and {max}."
+msgstr "ژمارەکە دەبێت لە نێوان 1 و {max} بێت."
+
+msgid "the paragraph is empty"
+msgstr "پاراگرافەکە بەتاڵە"
+
+msgid "the paragraph starts with a space"
+msgstr "پاراگرافەکە بە بۆشاییەوە دەست پێدەکات"
+
+msgid "The password is optional; without it anyone can stop the protection."
+msgstr "وشەی نهێنی ئارەزوومەندانەیە؛ بەبێ ئەو هەرکەسێک دەتوانێت پاراستنەکە بوەستێنێت."
+
+msgid "The password is removed. Save the document to keep the change."
+msgstr "وشەی نهێنی لابرا. بەڵگەنامەکە پاشەکەوت بکە بۆ پاراستنی گۆڕانکارییەکە."
+
+msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preview could not be drawn"
+msgstr ""
+
+msgid "The printer, two-sided printing and pages per sheet are chosen in that dialog."
+msgstr "چاپکەر، چاپکردنی دوولایەنە و پەڕەی هەر پەڕەیەک لەو پەنجەرەیەدا هەڵدەبژێردرێن."
+
+msgid "The recipient-list field that fills each part of an address block and greeting line."
+msgstr "ئەو خانەیەی پێڕستی وەرگرەکان کە هەر بەشێکی بلۆکی ناونیشان و دێڕی سڵاوکردن پڕ دەکاتەوە."
+
+msgid "The spelling and grammar check is complete."
+msgstr "پشکنینی ڕێنووس و ڕێزمان تەواو بوو."
+
+msgid "The spelling and hyphenation data WordCraft uses, and their licences."
+msgstr "ئەو داتایەی ڕێنووس و هایفێنکردن کە WordCraft بەکاری دەهێنێت، و مۆڵەتەکانیان."
+
+msgid "The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}"
+msgstr "فەرهەنگی ڕێنووسی {language} نەخوێندرایەوە، بۆیە پشکنین ناکرێت. فایل: {file}. هۆکار: {reason}"
+
+msgid "the Spike is empty"
+msgstr "سپایک بەتاڵە"
+
+msgid "The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity."
+msgstr "پەنجەرەی فایلی سیستەم بەردەست نییە، بۆیە WordCraft هی خۆی پیشان دەدات. بۆ بەدەستهێنانی پەنجەرەی سیستەم، پۆرتاڵێکی هەڵبژاردنی فایل دامەزرێنە (وەک xdg-desktop-portal-gtk) یان zenity."
+
+msgid "The text at the insertion point is marked Do not check spelling or grammar."
+msgstr "دەقی شوێنی خستنەناو نیشانەکراوە بە ڕێنووس یان ڕێزمان مەپشکنە."
+
+msgid "The time right now"
+msgstr "ئەو کاتەی کە ئێستایە"
+
+msgid "The {language} dictionary couldn't be downloaded: {error}"
+msgstr "فەرهەنگی {language} نەتوانرا دابەزێنرێت: {error}"
+
+msgid "The {language} dictionary is installed."
+msgstr "فەرهەنگی {language} دامەزراوە."
+
+msgid "Theme Colors"
+msgstr "ڕەنگەکانی ڕووکار"
+
+msgid "Theme Fonts"
+msgstr "خەتەکانی ڕووکار"
+
+msgid "Theme List"
+msgstr "پێڕستی ڕووکار"
+
+msgid "Themes"
+msgstr "ڕووکارەکان"
+
+msgid "Then add it to WordCraft"
+msgstr ""
+
+msgid "Then by"
+msgstr "پاشان بەپێی"
+
+msgid "Then insert:"
+msgstr "پاشان بخەرە ناو:"
+
+msgid "There are no macros yet. Record one to add it here."
+msgstr "هێشتا هیچ ماکرۆ نییە. یەکێک تۆمار بکە بۆ زیادکردنی لێرە."
+
+msgid "there is no ink to replay"
+msgstr "هیچ نووسینی دەستی نییە بۆ دووبارەکردنەوە"
+
+msgid "there is nothing to undo"
+msgstr "هیچ نییە بۆ پاشگەزبوونەوە"
+
+msgid "there's no citation after the caret"
+msgstr "هیچ ئاماژەیەک دوای نیشانەکەر نییە"
+
+msgid "Thesaurus"
+msgstr "تێزۆرس"
+
+msgid "These marks show even when Show/Hide ¶ is off."
+msgstr "ئەم نیشانانە تەنانەت کاتێک پیشاندان/شاردنەوەی ¶ کوژاوەیش پیشان دەدرێن."
+
+msgid "These merge fields aren't in the recipient list:"
+msgstr "ئەم خانەکانی یەکخستن لە پێڕستی وەرگرەکاندا نین:"
+
+msgid "These settings will be used for new documents."
+msgstr "ئەم ڕێکخستنانە بۆ بەڵگەنامە نوێیەکان بەکاردێن."
+
+msgid "Thick"
+msgstr "ئەستوور"
+
+msgid "Thick Frame"
+msgstr "چوارچێوەی ئەستوور"
+
+msgid "Thin"
+msgstr "تەنک"
+
+msgid "This cannot be undone. Your original file stays unchanged."
+msgstr "ئەمە ناتوانرێت هەڵبوەشێنرێتەوە. فایلە ڕەسەنەکەت بەبێ گۆڕان دەمێنێتەوە."
+
+msgid "this chart was made in another program: WordCraft shows it but can't edit it"
+msgstr "ئەم هێلکارییە لە پرۆگرامێکی تردا دروستکراوە: WordCraft پیشانی دەدات بەڵام ناتوانێت دەستکاری بکات"
+
+msgid "This comment is resolved. Reopen it to save the draft."
+msgstr ""
+
+msgid "this diagram can't be edited"
+msgstr ""
+
+msgid "this diagram was made in another program: WordCraft shows it but can't edit it"
+msgstr ""
+
+msgid "This document"
+msgstr "ئەم بەڵگەنامەیە"
+
+msgid "This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back."
+msgstr ""
+
+msgid "This document has no custom properties."
+msgstr "ئەم بەڵگەنامەیە هیچ تایبەتمەندییەکی تایبەتی نییە."
+
+msgid "This document only?"
+msgstr "تەنها ئەم بەڵگەنامەیە؟"
+
+msgid "This field has no options."
+msgstr "ئەم خانەیە هیچ هەڵبژاردەیەکی نییە."
+
+msgid "This folder can't be read: {error}"
+msgstr "ئەم بوخچەیە ناخوێندرێتەوە: {error}"
+
+msgid "This font has no characters to show."
+msgstr "ئەم خەتە هیچ پیتێکی نییە بۆ پیشاندان."
+
+msgid "this item is already at the top level"
+msgstr "ئەم بەندە هەر ئێستا لە ئاستی سەرەوەیە"
+
+msgid "This page"
+msgstr "ئەم پەڕەیە"
+
+msgid "This password type isn't supported."
+msgstr "ئەم جۆرە وشەی نهێنی پشتگیری ناکرێت."
+
+msgid "This point forward"
+msgstr "لەم خاڵەوە بۆ پێشەوە"
+
+msgid "This section"
+msgstr "ئەم بەشە"
+
+msgid "this session has no Normal template (headless or without preferences)"
+msgstr "ئەم دانیشتنە قاڵبی Normalی نییە (بێ سەر یان بێ هەڵبژاردە)"
+
+msgid "this session has no Normal template (headless or without preferences): use \"scope\": \"document\""
+msgstr "ئەم دانیشتنە قاڵبی Normalی نییە (بێ سەر یان بێ هەڵبژاردە): \"scope\": \"document\" بەکاربهێنە"
+
+msgid "this SmartArt was made in another program: WordCraft shows it but can't edit it"
+msgstr "ئەم SmartArtە لە پرۆگرامێکی تردا دروستکراوە: WordCraft پیشانی دەدات بەڵام ناتوانێت دەستکاری بکات"
+
+msgid "this text box is already linked: break the link first"
+msgstr "ئەم سندوقە دەقە هەر ئێستا بەستەرکراوە: سەرەتا بەستەرەکە بپسێنە"
+
+msgid "Three"
+msgstr "سێ"
+
+msgid "Through"
+msgstr "بەناو"
+
+msgid "Tight"
+msgstr "تەسک"
+
+msgid "Tilde"
+msgstr "تیلدە"
+
+msgid "Tip"
+msgstr "ئامۆژگاری"
+
+msgid "Tips ({n})"
+msgstr "ئامۆژگارییەکان ({n})"
+
+msgctxt "preview"
+msgid "Title"
+msgstr "ناونیشان"
+
+msgid "Title Bar"
+msgstr "شریتی ناونیشان"
+
+msgid "Title from the document properties"
+msgstr "ناونیشان لە تایبەتمەندییەکانی بەڵگەنامەوە"
+
+msgid "Title:"
+msgstr "ناونیشان:"
+
+msgid "To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All."
+msgstr "بۆ کردنەوەی بەڵگەنامەکانی Word بە WordCraft بە شێوەی بنەڕەت: یەکێک لە Finder هەڵبژێرە، فایل › زانیاری هەڵبژێرە، WordCraft لەژێر کردنەوە بە هەڵبژێرە، پاشان کلیک لە گۆڕینی هەموو بکە."
+
+msgid "To:"
+msgstr "بۆ:"
+
+msgid "TOA Heading"
+msgstr "سەردێڕی TOA"
+
+msgid "TOC Heading"
+msgstr "سەردێڕی TOC"
+
+msgid "TOC {n}"
+msgstr "TOC {n}"
+
+msgid "Today"
+msgstr "ئەمڕۆ"
+
+msgid "tOGGLE cASE"
+msgstr "گۆڕینی حاڵەت"
+
+msgid "Toggle Check Box"
+msgstr "سندوقی هەڵبژاردن بگۆڕە"
+
+msgid "Toggle Field Codes"
+msgstr "کۆدەکانی خانە بگۆڕە"
+
+msgid "Toggle Unicode Character"
+msgstr "پیتی Unicode بگۆڕە"
+
+msgid "Top and Bottom"
+msgstr "سەرەوە و خوارەوە"
+
+msgid "Top Border"
+msgstr "چوارچێوەی سەرەوە"
+
+msgid "Top Left Cell"
+msgstr "خانەی سەرەوەی چەپ"
+
+msgid "Top Margin"
+msgstr "پەراوێزی سەرەوە"
+
+msgid "Top of Page"
+msgstr "سەرەوەی پەڕە"
+
+msgid "Top of the Document"
+msgstr "سەرەوەی بەڵگەنامە"
+
+msgid "Top Right Cell"
+msgstr "خانەی سەرەوەی ڕاست"
+
+msgid "Total Row"
+msgstr "ڕیزی کۆ"
+
+msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "Track Changes"
+msgstr "شوێنکەوتنی گۆڕانکارییەکان"
+
+msgid "Track Changes Options"
+msgstr "هەڵبژاردەکانی شوێنکەوتنی گۆڕانکارییەکان"
+
+msgid "Track Changes: On"
+msgstr "شوێنکەوتنی گۆڕانکارییەکان: هەڵکراو"
+
+msgid "Track formatting"
+msgstr "فۆرماتکردن بشوێنەوە"
+
+msgid "Track\nChanges"
+msgstr "شوێنکەوتنی\nگۆڕانکارییەکان"
+
+msgid "Track\nChanges ✓"
+msgstr "شوێنکەوتنی\nگۆڕانکارییەکان ✓"
+
+msgid "Tracked changes"
+msgstr "گۆڕانکارییە شوێنکەوتووەکان"
+
+msgid "Trademark"
+msgstr "نیشانەی بازرگانی"
+
+msgid "Trademark Sign"
+msgstr "هێمای نیشانەی بازرگانی"
+
+msgid "Transparency:"
+msgstr "شەفافیەت:"
+
+msgid "Transport"
+msgstr "گواستنەوە"
+
+msgid "Triangle Down"
+msgstr "سێگۆشەی خوارەوە"
+
+msgid "Triangle Up"
+msgstr "سێگۆشەی سەرەوە"
+
+msgid "Trigonometric Functions"
+msgstr "فانکشنە سێگۆشەییەکان"
+
+msgid "Triple"
+msgstr "سێجار"
+
+msgid "Triple Dot"
+msgstr "خاڵی سێجار"
+
+msgid "Triple Integral"
+msgstr "ئینتێگراڵی سێجار"
+
+msgid "Triple Integral with Limits"
+msgstr "ئینتێگراڵی سێجار لەگەڵ سنوورەکان"
+
+msgid "Triple Integral with Stacked Limits"
+msgstr "ئینتێگراڵی سێجار لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Trust Center"
+msgstr "ناوەندی متمانە"
+
+msgid "Tue"
+msgstr "سێشەممە"
+
+msgid "Turabian"
+msgstr "تۆرابیان"
+
+msgid "Turkish"
+msgstr "تورکی"
+
+msgid "turn on View Side by Side first"
+msgstr ""
+
+msgid "Turning object"
+msgstr ""
+
+msgid "Turquoise"
+msgstr "فیروزەیی"
+
+msgid "Two"
+msgstr "دوو"
+
+msgid "Two-sided printing"
+msgstr "چاپکردنی دوولایەنە"
+
+msgid "Two-sided: long edge"
+msgstr "دوولایەنە: لای درێژ"
+
+msgid "Two-sided: short edge"
+msgstr "دوولایەنە: لای کورت"
+
+msgid "Type +2 or -1 to move from the page you are on."
+msgstr "+2 یان -1 بنووسە بۆ جووڵان لەو پەڕەیەی لەسەریت."
+
+msgid "Type a command, e.g. \"insert table\""
+msgstr "فەرمانێک بنووسە، بۆ نموونە \"insert table\""
+
+msgid "Type a New List…"
+msgstr "پێڕستێکی نوێ بنووسە…"
+
+msgid "Type a page number, or +2 / -1."
+msgstr "ژمارەی پەڕەیەک بنووسە، یان +2 / -1."
+
+msgid "Type a size in any unit, such as 3 cm or 300 px."
+msgstr ""
+
+msgid "Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions."
+msgstr "قەبارەیەک بە هەر یەکەیەک بنووسە، وەک 5 سم یان 300 پیکسڵ. لایەکەی تر دەکەوێتە دوای، بۆیە وێنەکە ڕێژەکەی دەپارێزێت."
+
+msgid "Type at least one recipient."
+msgstr "لانیکەم یەک وەرگر بنووسە."
+
+msgid "Type Character Code"
+msgstr "کۆدی پیت بنووسە"
+
+msgid "Type equations in LaTeX"
+msgstr "هاوکێشەکان بە LaTeX بنووسە"
+
+msgid "Type equations in the linear format (UnicodeMath)"
+msgstr "هاوکێشەکان بە فۆرماتی هێڵی (UnicodeMath) بنووسە"
+
+msgid "Type in Equation"
+msgstr "لە هاوکێشەدا بنووسە"
+
+msgid "Type normal (non-math) text in the equation"
+msgstr "دەقی ئاسایی (نا-بیرکاری) لە هاوکێشەکەدا بنووسە"
+
+msgid "Type Text"
+msgstr "دەق بنووسە"
+
+msgid "Type the categories down the side and a column of values per series."
+msgstr "پۆلەکان لە لای بنووسە و ستوونێکی نرخ بۆ هەر زنجیرەیەک."
+
+msgid "Type the field's name and its switches, for example PAGE \\* roman."
+msgstr "ناوی خانەکە و گۆڕەکانی بنووسە، بۆ نموونە PAGE \\* roman."
+
+msgid "Type the password to stop the protection."
+msgstr "وشەی نهێنی بنووسە بۆ وەستاندنی پاراستن."
+
+msgid "Type the recipients, or load them from a file."
+msgstr "وەرگرەکان بنووسە، یان لە فایلێکەوە بارکردنیان بکە."
+
+msgid "Typing replaces selected text"
+msgstr "نووسین دەقی هەڵبژێردراو دەگۆڕێت"
+
+msgid "U.A.E."
+msgstr "میرنشینە یەکگرتووە عەرەبییەکان"
+
+msgid "Ukraine"
+msgstr "ئۆکراینا"
+
+msgid "Ukrainian"
+msgstr "ئۆکراینی"
+
+msgid "Unchecked symbol"
+msgstr "هێمای نەنیشانەکراو"
+
+msgid "Underbar"
+msgstr "هێڵی ژێرەوە"
+
+msgid "Underbrace"
+msgstr "کەوانەی ژێرەوە"
+
+msgid "Underline Color"
+msgstr "ڕەنگی ژێرهێڵ"
+
+msgid "Underline color"
+msgstr "ڕەنگی ژێرهێڵ"
+
+msgid "Underline Words Only"
+msgstr "تەنها وشەکان ژێرهێڵ بکە"
+
+msgid "Undo 1 Action"
+msgstr "1 کردار پاشگەز بکەرەوە"
+
+msgid "Undo Actions"
+msgstr "کردارەکان پاشگەز بکەرەوە"
+
+msgid "Undo History"
+msgstr "مێژووی پاشگەزبوونەوە"
+
+msgid "Undo {n} Actions"
+msgstr "{n} کردار پاشگەز بکەرەوە"
+
+msgid "Undo, undo, undo… we're time travelling now."
+msgstr "پاشگەزبوونەوە، پاشگەزبوونەوە، پاشگەزبوونەوە… ئێستا بە ناو کاتدا دەگەڕێین."
+
+msgid "Unformatted Text"
+msgstr "دەقی بێ ڕێکخستن"
+
+msgid "Union of intersections"
+msgstr "یەکگرتنی یەکتربڕینەکان"
+
+msgid "Union with Limits"
+msgstr "یەکگرتن لەگەڵ سنوورەکان"
+
+msgid "Union with Lower Limit"
+msgstr "یەکگرتن لەگەڵ سنووری خوارەوە"
+
+msgid "Union with Plus"
+msgstr "یەکگرتن لەگەڵ زیادکردن"
+
+msgid "Union with Subscript-Superscript Limits"
+msgstr "یەکگرتن لەگەڵ سنوورەکانی ژێرنووس-سەرنووس"
+
+msgid "Unions and Intersections"
+msgstr "یەکگرتنەکان و یەکتربڕینەکان"
+
+msgid "United Kingdom"
+msgstr "شانشینی یەکگرتوو"
+
+msgid "United States"
+msgstr "ویلایەتە یەکگرتووەکان"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Fields"
+msgstr "بەستەری خانەکان بکەرەوە"
+
+msgid "Unlink\nCitations"
+msgstr "بەستەرنەکردنەوەی\nئاماژەکان"
+
+msgid "Unlock Fields"
+msgstr "خانەکان بکەرەوە"
+
+msgid "Up Diagonal Dots"
+msgstr "خاڵە لارەکانی سەرەوە"
+
+msgid "Up one level"
+msgstr "ئاستێک بەرەو سەرەوە"
+
+msgid "Update check is not supported in the web browser."
+msgstr "پشکنینی نوێکردنەوە لە وێبگەڕدا پشتگیری ناکرێت."
+
+msgid "Update Field"
+msgstr "خانە نوێ بکەرەوە"
+
+msgid "Update fields before printing"
+msgstr "خانەکان پێش چاپکردن نوێ بکەرەوە"
+
+msgid "Update Index"
+msgstr "پێڕست نوێ بکەرەوە"
+
+msgid "Update Style to Match Selection"
+msgstr "شێواز نوێ بکەرەوە بۆ گونجان لەگەڵ هەڵبژاردە"
+
+msgid "Update Styles from Template"
+msgstr "شێوازەکان لە قاڵبەوە نوێ بکەرەوە"
+
+msgid "Update Table"
+msgstr "خشتە نوێ بکەرەوە"
+
+msgid "Update Table of Figures"
+msgstr "خشتەی وێنەکان نوێ بکەرەوە"
+
+msgid "Update to Match"
+msgstr "نوێ بکەرەوە بۆ گونجان"
+
+msgid "Update to Match Selection"
+msgstr "نوێ بکەرەوە بۆ گونجان لەگەڵ هەڵبژاردە"
+
+msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
+msgstr ""
+
+msgid "URGENT"
+msgstr "پەلە"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Uruguay"
+msgstr "ئوروگوای"
+
+msgid "Use \"a\" before a consonant sound"
+msgstr "\"a\" بەکاربهێنە پێش دەنگی بێدەنگ"
+
+msgid "Use \"an\" before a vowel sound"
+msgstr "\"an\" بەکاربهێنە پێش دەنگی بزوێن"
+
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
+
+msgid "Use an Existing List…"
+msgstr "پێڕستێکی هەبوو بەکاربهێنە…"
+
+msgid "Use system setting"
+msgstr "ڕێکخستنی سیستەم بەکاربهێنە"
+
+msgid "Use the browser's full screen (F11)"
+msgstr "شاشەی تەواوی وێبگەڕەکە بەکاربهێنە (F11)"
+
+msgid "Use the current style set and theme for all new documents?"
+msgstr "کۆمەڵەی شێواز و ڕووکاری ئێستا بۆ هەموو بەڵگەنامە نوێیەکان بەکاربهێنرێت؟"
+
+msgid "Use the Insert key to switch overtype on and off"
+msgstr "کلیلی Insert بەکاربهێنە بۆ هەڵکردن و کوژاندنەوەی جێگرتنەوە"
+
+msgid "Use this formatting as the default for:"
+msgstr "ئەم فۆرماتکردنە وەک بنەڕەت بەکاربهێنە بۆ:"
+
+msgid "Use wildcards"
+msgstr "وایڵدکارد بەکاربهێنە"
+
+msgid "User Name"
+msgstr "ناوی بەکارهێنەر"
+
+msgid "User name:"
+msgstr "ناوی بەکارهێنەر:"
+
+msgid "User templates:"
+msgstr "قاڵبەکانی بەکارهێنەر:"
+
+msgid "Vector A"
+msgstr "ڤێکتۆری A"
+
+msgid "Vector AB"
+msgstr "ڤێکتۆری AB"
+
+msgid "Venezuela"
+msgstr "ڤێنەزوێلا"
+
+msgid "Version History"
+msgstr "مێژووی وەشان"
+
+msgid "Version {version} ({build})"
+msgstr "وەشانی {version} ({build})"
+
+msgid "Vertical alignment"
+msgstr ""
+
+msgid "Vertical alignment:"
+msgstr "هاوتەریبکردنی ستوونی:"
+
+msgid "Vertical Bars"
+msgstr "هێڵە ستوونییەکان"
+
+msgid "Vertical Dots"
+msgstr "خاڵە ستوونییەکان"
+
+msgid "Vietnamese"
+msgstr "ڤیەتنامی"
+
+msgid "View Alt Text…"
+msgstr "دەقی جێگرەوە ببینە…"
+
+msgid "View and edit the document's custom properties."
+msgstr "تایبەتمەندییە تایبەتەکانی بەڵگەنامە ببینە و دەستکاری بکە."
+
+msgid "View Gridlines"
+msgstr "هێڵەکانی تۆڕ ببینە"
+
+msgid "View Side by Side"
+msgstr ""
+
+msgid "View State"
+msgstr "دۆخی بینین"
+
+msgid "View › Focus hides everything but your words. I'll wait outside."
+msgstr "بینین › سەرنج هەموو شتێک دەشارێتەوە جگە لە وشەکانت. لە دەرەوە چاوەڕێ دەکەم."
+
+msgid "Viewing"
+msgstr "بینین"
+
+msgid "Viewing — view the file but make no changes"
+msgstr "بینین — فایلەکە ببینە بەڵام هیچ گۆڕانکاری مەکە"
+
+msgid "Views"
+msgstr "بینینەکان"
+
+msgid "Visual effects"
+msgstr "کاریگەرییە بینراوەکان"
+
+msgid "Vivid 200%"
+msgstr "زیندوو 200%"
+
+msgid "Volume"
+msgstr "توندی دەنگ"
+
+msgid "Volume Integral"
+msgstr "ئینتێگراڵی قەبارە"
+
+msgid "Volume Integral with Limits"
+msgstr "ئینتێگراڵی قەبارە لەگەڵ سنوورەکان"
+
+msgid "Volume Integral with Stacked Limits"
+msgstr "ئینتێگراڵی قەبارە لەگەڵ سنوورەکانی کۆکراوە"
+
+msgid "Wait for the print job to finish submitting before closing."
+msgstr "چاوەڕێ بکە تا ناردنی کارەکەی چاپ تەواو بێت پێش داخستن."
+
+msgid "Waiting for the save to finish…"
+msgstr "چاوەڕێی تەواوبوونی پاشەکەوتکردن…"
+
+msgid "Waiting for Zotero…"
+msgstr "چاوەڕێی Zotero…"
+
+msgid "Warm Gradient with Outline"
+msgstr "ڕەنگگۆڕینی گەرم لەگەڵ هێڵکاری"
+
+msgid "Warnings ({n})"
+msgstr "ئاگادارکردنەوەکان ({n})"
+
+msgid "Washout"
+msgstr "کاڵکردنەوە"
+
+msgid "Weather"
+msgstr "کەشوهەوا"
+
+msgid "Web Layout"
+msgstr "شێوەڕێکخستنی وێب"
+
+msgid "Web page (*.html)"
+msgstr "پەڕەی وێب (*.html)"
+
+msgid "Web\nLayout"
+msgstr "شێوەڕێکخستنی\nوێب"
+
+msgid "Wed"
+msgstr "چوارشەممە"
+
+msgid "Welsh"
+msgstr "وێلزی"
+
+msgid "West"
+msgstr "ڕۆژئاوا"
+
+msgid "When this document was first created"
+msgstr "کاتێک ئەم بەڵگەنامەیە یەکەم جار دروستکرا"
+
+msgid "When this document was most recently printed"
+msgstr "کاتێک ئەم بەڵگەنامەیە دوایین جار چاپکرا"
+
+msgid "When this document was most recently saved"
+msgstr "کاتێک ئەم بەڵگەنامەیە دوایین جار پاشەکەوتکرا"
+
+msgid "White Space"
+msgstr "بۆشایی سپی"
+
+msgid "White space"
+msgstr "بۆشایی سپی"
+
+msgid "Who the document properties name as author"
+msgstr "ئەوەی تایبەتمەندییەکانی بەڵگەنامە وەک نووسەر ناوی دەبات"
+
+msgid "Whole document"
+msgstr "هەموو بەڵگەنامە"
+
+msgid "Whole page"
+msgstr "هەموو پەڕە"
+
+msgid "Whole Table"
+msgstr "هەموو خشتە"
+
+msgid "Whole words"
+msgstr "هەموو وشەکان"
+
+msgid "Wide"
+msgstr "فراوان"
+
+msgid "Widow/Orphan Control"
+msgstr "دێڕە تاکە جیابووەکان"
+
+msgid "Widow/Orphan control"
+msgstr "دێڕە تاکە جیابووەکان"
+
+msgid "Width and spacing"
+msgstr "پانی و بۆشایی"
+
+msgid "Wildcards (regex)"
+msgstr "وایڵدکاردەکان (regex)"
+
+msgid "With:"
+msgstr "لەگەڵ:"
+
+msgid "Word 2003 XML Document (*.xml)"
+msgstr "بەڵگەنامەی XMLی Word 2003 (*.xml)"
+
+msgid "Word Count"
+msgstr "ژمارەی وشەکان"
+
+msgid "Word document"
+msgstr "بەڵگەنامەی Word"
+
+msgid "Word document (*.docx)"
+msgstr "بەڵگەنامەی Word (*.docx)"
+
+msgid "Word Left"
+msgstr "وشە بۆ چەپ"
+
+msgid "Word level"
+msgstr "ئاستی وشە"
+
+msgid "Word Right"
+msgstr "وشە بۆ ڕاست"
+
+msgid "Word sources"
+msgstr "سەرچاوەکانی Word"
+
+msgid "Word template"
+msgstr ""
+
+msgid "Word XML Document (*.xml)"
+msgstr "بەڵگەنامەی XMLی Word (*.xml)"
+
+msgid "WordArt"
+msgstr "WordArt"
+
+msgid "WordArt Styles"
+msgstr "شێوازەکانی WordArt"
+
+msgid "WordCraft"
+msgstr "WordCraft"
+
+msgid "WordCraft is now the default app for Word documents."
+msgstr "WordCraft ئێستا ئەپی بنەڕەتە بۆ بەڵگەنامەکانی Word."
+
+msgid "WordCraft {version} is currently the newest version available."
+msgstr "WordCraft {version} ئێستا نوێترین وەشانی بەردەستە."
+
+msgid "Words only"
+msgstr "تەنها وشەکان"
+
+msgid "Wrap Text"
+msgstr "دەق بپێچەوە"
+
+msgid "Wrap Text Sides"
+msgstr "لایەکانی پێچانەوەی دەق"
+
+msgid "Wrap\nText"
+msgstr "پێچانەوەی\nدەق"
+
+msgid "Write & Insert Fields"
+msgstr "خانەکان بنووسە و بخەرە ناو"
+
+msgid "Write a reply"
+msgstr "وەڵامێک بنووسە"
+
+msgid "Writer's block? I find staring at the cursor helps. It's been blinking at me for years."
+msgstr "گیرۆدەی نووسین؟ بۆ من سەیرکردنی نیشانەکەر یارمەتی دەدات. ساڵانێکە بۆم دەدرەوشێتەوە."
+
+msgid "x bar"
+msgstr "x بار"
+
+msgid "Year"
+msgstr "ساڵ"
+
+msgid "Yields"
+msgstr "دەبەخشێت"
+
+msgid "You can also right-click the count in the status bar to change it."
+msgstr ""
+
+msgid "You haven't saved in a while, and AutoSave is off. Save now?"
+msgstr "ماوەیەکە پاشەکەوتت نەکردووە، و پاشەکەوتکردنی خۆکار کوژاوە. ئێستا پاشەکەوت بکرێت؟"
+
+msgid "You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text."
+msgstr "پێڕستێکت دەست پێکرد. دوو جار Enter دابگرە بۆ کۆتاییپێهێنانی، یان Backspace لە سەرەتای بەندێکدا دایگرە بۆ گەڕاندنەوەی بۆ دەق."
+
+msgid "Your document is now the most saved document in history."
+msgstr "بەڵگەنامەکەت ئێستا پاشەکەوتکراوترین بەڵگەنامەی مێژوویە."
+
+msgid "Your languages"
+msgstr "زمانەکانت"
+
+msgid "Your own dictionary"
+msgstr "فەرهەنگی خۆت"
+
+msgid "Your system doesn't report an animation setting, so animation effects stay on."
+msgstr "سیستەمەکەت ڕێکخستنی جووڵە ڕاپۆرت ناکات، بۆیە کاریگەرییەکانی جووڵە هەڵدەکرێن."
+
+msgid "Your system has animation effects turned off."
+msgstr "سیستەمەکەت کاریگەرییەکانی جووڵەی کوژاندووەتەوە."
+
+msgid "Your system has animation effects turned on."
+msgstr "سیستەمەکەت کاریگەرییەکانی جووڵەی هەڵکردووە."
+
+msgid "Zoom to"
+msgstr ""
+
+msgid "Zotero"
+msgstr "Zotero"
+
+msgid "Zotero: cancelled"
+msgstr "Zotero: هەڵوەشێنرایەوە"
+
+msgid "Zotero: done"
+msgstr "Zotero: تەواو"
+
+msgid "{added}; {count} couldn't be read: {names}"
+msgstr "{added}؛ {count} نەخوێندرانەوە: {names}"
+
+msgid "{added}; {n} skipped (limit {max})"
+msgstr "{added}؛ {n} پەڕێدرا (سنوور {max})"
+
+msgid "{chars} characters"
+msgstr ""
+
+msgid "{chars} characters (no spaces)"
+msgstr ""
+
+msgid "{cols}×{rows} Table"
+msgstr "خشتەی {cols}×{rows}"
+
+msgid "{contributors} contributors · {commits} commits"
+msgstr "{contributors} بەشداربوو · {commits} کۆمیت"
+
+msgid "{count} items highlighted"
+msgstr "{count} بەند ڕووناککرایەوە"
+
+msgid "{count} of {total} pages will print"
+msgstr "{count} لە {total} پەڕە چاپ دەکرێن"
+
+msgid "{count} of {total} recipients will be merged."
+msgstr "{count} لە {total} وەرگر یەکدەخرێن."
+
+msgid "{field}, record {n}"
+msgstr "{field}، تۆماری {n}"
+
+msgid "{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
+msgid "{group} settings"
+msgstr "ڕێکخستنەکانی {group}"
+
+msgid "{key} checks the spelling and grammar of the whole document."
+msgstr "{key} ڕێنووس و ڕێزمانی هەموو بەڵگەنامەکە دەپشکنێت."
+
+msgid "{key} counts your words, characters and paragraphs."
+msgstr "{key} وشە و پیت و پاراگرافەکانت دەژمێرێت."
+
+msgid "{key} finds and replaces text, formatting and special characters."
+msgstr "{key} دەق و فۆرماتکردن و پیتە تایبەتەکان دەدۆزێتەوە و دەیگۆڕێت."
+
+msgid "{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps."
+msgstr "{key} دوایین کردارەکەت دووبارە دەکاتەوە. فۆرماتکردنی دە سەردێڕ لە ناکاو دەبێتە یەک کلیک و نۆ لێدان."
+
+msgid "{key} starts a new line without starting a new paragraph."
+msgstr "{key} دێڕێکی نوێ دەست پێدەکات بەبێ دەستپێکردنی پاراگرافێکی نوێ."
+
+msgid "{key} starts a new page. Much tidier than pressing Enter until it happens."
+msgstr "{key} پەڕەیەکی نوێ دەست پێدەکات. زۆر جوانترە لە لێدانی Enter تا ڕوودەدات."
+
+msgid "{key} turns the selected text into a link."
+msgstr "{key} دەقی هەڵبژێردراو دەکاتە بەستەر."
+
+msgid "{key}+Click to follow link"
+msgstr "{key}+کلیک بۆ شوێنکەوتنی بەستەر"
+
+msgid "{kind}, {columns} × {rows}, {size} ({paper})"
+msgstr "{kind}، {columns} × {rows}، {size} ({paper})"
+
+msgid "{language} (default)"
+msgstr "{language} (بنەڕەت)"
+
+msgid "{language} (dictionary unreadable)"
+msgstr "{language} (فەرهەنگ نەخوێندرایەوە)"
+
+msgid "{language} (no dictionary)"
+msgstr "{language} (بێ فەرهەنگ)"
+
+msgid "{language} ({region})"
+msgstr "{language} ({region})"
+
+msgid "{language} is now the document's default language."
+msgstr "{language} ئێستا زمانی بنەڕەتی بەڵگەنامەکەیە."
+
+msgid "{language} proofing isn't installed."
+msgstr "پشکنینی {language} دامەزراو نییە."
+
+msgid "{language}: no dictionary found"
+msgstr "{language}: هیچ فەرهەنگێک نەدۆزرایەوە"
+
+msgid "{language}: WordCraft doesn't check spelling or grammar in this language yet."
+msgstr "{language}: WordCraft هێشتا ڕێنووس یان ڕێزمان بەم زمانە ناپشکنێت."
+
+msgid "{language}: {file}"
+msgstr "{language}: {file}"
+
+msgid "{language}: {file} (unreadable: {reason})"
+msgstr "{language}: {file} (نەخوێندرایەوە: {reason})"
+
+msgid "{names} and {n} more"
+msgstr "{names} و {n}ی تر"
+
+msgid "{name}   {height} × {width} in"
+msgstr "{name}   {height} × {width} ئینچ"
+
+msgid "{name}   {height} × {width} mm"
+msgstr "{name}   {height} × {width} ملم"
+
+msgid "{name} already exists. Choose Save again to replace it."
+msgstr "{name} هەر ئێستا هەیە. دووبارە پاشەکەوت بکە بۆ جێگرتنەوەی."
+
+msgid "{name} is protected with a password."
+msgstr "{name} بە وشەی نهێنی پارێزراوە."
+
+msgid "{name} options"
+msgstr "هەڵبژاردەکانی {name}"
+
+msgid "{name} wasn't found."
+msgstr "{name} نەدۆزرایەوە."
+
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} entries marked."
+msgstr "{n} بەند نیشانەکرا."
+
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} KB"
+msgstr "{n} کیلۆبایت"
+
+msgid "{n} lines"
+msgstr "{n} دێڕ"
+
+msgid "{n} MB"
+msgstr "{n} مێگابایت"
+
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} pt"
+msgstr "{n} خاڵ"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{paper}   {width} × {height}"
+msgstr "{paper}   {width} × {height}"
+
+msgid "{selected} of {chars} characters"
+msgstr ""
+
+msgid "{selected} of {chars} characters (no spaces)"
+msgstr ""
+
+msgid "{selected} of {words} words"
+msgstr "{selected} لە {words} وشە"
+
+msgid "{size} pt"
+msgstr "{size} خاڵ"
+
+msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{width} × {height} mm"
+msgstr "{width} × {height} ملم"
+
+msgid "{width} × {height} pixels"
+msgstr "{width} × {height} پیکسڵ"
+
+msgid "{words} words"
+msgstr "{words} وشە"
+
+msgid "{words} words and counting. Literally. I'm counting."
+msgstr "{words} وشە و هێشتا دەژمێرم. بەڕاست. من دەژمێرم."
+
+msgid "{words} words! I'd throw confetti but I'd have to clean it up."
+msgstr "{words} وشە! کاغەزی ڕەنگاوڕەنگم فڕێدەدا بەڵام دەبوو خۆم پاکی بکەمەوە."
+
+msgid "{words} words. That's {words} more than I've written today."
+msgstr "{words} وشە. ئەوە {words} زیاترە لەوەی ئەمڕۆ نووسیومە."
+
+msgid "“{text}” ({row}, {series}) isn't a number."
+msgstr "«{text}» ({row}، {series}) ژمارە نییە."
+
+msgid "✓ None"
+msgstr "✓ هیچ"
+
+msgid "➕ New comment"
+msgstr "➕ لێدوانی نوێ"
+
+msgid "📂  Browse…"
+msgstr "📂  گەڕان…"

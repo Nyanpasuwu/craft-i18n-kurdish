@@ -1,0 +1,3902 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n common\n"
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "% of all commits"
+msgstr "% لە هەموو کۆمیتەکان"
+
+msgid "(Custom)"
+msgstr "(تایبەت)"
+
+msgid "(none)"
+msgstr "(هیچ)"
+
+msgid "1 file"
+msgstr "1 فایل"
+
+msgid "16 bit"
+msgstr "16 بیت"
+
+msgid "24 bit"
+msgstr "24 بیت"
+
+msgid "24 bits/pixel"
+msgstr "24 بیت/پیکسڵ"
+
+msgid "32 bit"
+msgstr "32 بیت"
+
+msgid "32 bits/pixel"
+msgstr "32 بیت/پیکسڵ"
+
+msgid "8 bit"
+msgstr "8 بیت"
+
+msgid "About"
+msgstr "دەربارە"
+
+msgid "Absolute"
+msgstr "ڕەها"
+
+msgid "Absolute Colorimetric"
+msgstr "ڕەنگپێوەری ڕەها"
+
+msgid "Accented Edges"
+msgstr "لایە جەختکراوەکان"
+
+msgid "Accessibility"
+msgstr "دەستگەیشتن"
+
+msgid "Accurate"
+msgstr "ورد"
+
+msgid "Actions"
+msgstr "کردارەکان"
+
+msgid "Activate Panel"
+msgstr "پانێڵ چالاک بکە"
+
+msgid "Active"
+msgstr "چالاک"
+
+msgid "Actual Size"
+msgstr "قەبارەی ڕاستەقینە"
+
+msgid "Adaptive"
+msgstr "خۆگونجێن"
+
+msgid "Add"
+msgstr "زیادکردن"
+
+msgid "Add a comment"
+msgstr "لێدوانێک زیاد بکە"
+
+msgid "Add Guide"
+msgstr "ڕێنمایی زیاد بکە"
+
+msgid "Add to Dictionary"
+msgstr "زیادکردن بۆ فەرهەنگ"
+
+msgid "Add to favorites"
+msgstr "زیادکردن بۆ دڵخوازەکان"
+
+msgid "Add to Swatches"
+msgstr "زیادکردن بۆ نموونە ڕەنگەکان"
+
+msgid "Adjust"
+msgstr "ڕێکخستن"
+
+msgid "Adjustments"
+msgstr "ڕێکخستنەکان"
+
+msgid "Advanced"
+msgstr "پێشکەوتوو"
+
+msgid "Align"
+msgstr "هاوتەریبکردن"
+
+msgid "Align center"
+msgstr "ناوەڕاست هاوتەریب بکە"
+
+msgid "Align Left"
+msgstr "چەپ هاوتەریب بکە"
+
+msgid "Align left"
+msgstr "چەپ هاوتەریب بکە"
+
+msgid "Align Right"
+msgstr "ڕاست هاوتەریب بکە"
+
+msgid "Align right"
+msgstr "ڕاست هاوتەریب بکە"
+
+msgid "Align Text"
+msgstr "دەق هاوتەریب بکە"
+
+msgid "Align to Selection"
+msgstr "لەگەڵ هەڵبژاردە هاوتەریب بکە"
+
+msgid "Alignment"
+msgstr "هاوتەریبکردن"
+
+msgid "Alignment:"
+msgstr "هاوتەریبکردن:"
+
+msgid "All"
+msgstr "هەموو"
+
+msgid "All Caps"
+msgstr "هەموو پیتی گەورە"
+
+msgid "All Categories"
+msgstr "هەموو پۆلەکان"
+
+msgid "All files"
+msgstr "هەموو فایلەکان"
+
+msgid "All Layers"
+msgstr "هەموو چینەکان"
+
+msgid "All pages"
+msgstr "هەموو پەڕەکان"
+
+msgid "All Slices"
+msgstr "هەموو پارچەکان"
+
+msgid "Alpha"
+msgstr "ئەلفا"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Always"
+msgstr "هەمیشە"
+
+msgid "Amount"
+msgstr "بڕ"
+
+msgid "Amount:"
+msgstr "بڕ:"
+
+msgid "Angle"
+msgstr "گۆشە"
+
+msgid "Angle:"
+msgstr "گۆشە:"
+
+msgid "Angular"
+msgstr "گۆشەیی"
+
+msgid "Animation"
+msgstr "جووڵە"
+
+msgid "Animation effects"
+msgstr "کاریگەرییەکانی جووڵە"
+
+msgid "Anti-Alias"
+msgstr "دژە-ئەلیاس"
+
+msgid "Anti-alias"
+msgstr "دژە-ئەلیاس"
+
+msgid "Any"
+msgstr "هەر"
+
+msgid "Appearance"
+msgstr "دیمەن"
+
+msgctxt "theme"
+msgid "Appearance"
+msgstr "دیمەن"
+
+msgid "Appearance Settings…"
+msgstr "ڕێکخستنەکانی دیمەن…"
+
+msgid "Application"
+msgstr "ئەپ"
+
+msgid "Apply"
+msgstr "جێبەجێکردن"
+
+msgid "Apply Character Style"
+msgstr "شێوازی پیت جێبەجێ بکە"
+
+msgid "Apply Data Set"
+msgstr "کۆمەڵەی داتا جێبەجێ بکە"
+
+msgid "Apply to:"
+msgstr "جێبەجێ بکە بۆ:"
+
+msgid "Arc"
+msgstr "کەوانە"
+
+msgid "Area"
+msgstr "ڕووبەر"
+
+msgid "Arrange"
+msgstr "ڕێکخستن"
+
+msgid "Arrow"
+msgstr "تیر"
+
+msgid "Arrows"
+msgstr "تیرەکان"
+
+msgid "Artboard"
+msgstr "بۆردی هونەری"
+
+msgid "Artboards"
+msgstr "بۆردە هونەرییەکان"
+
+msgid "ArtCraft"
+msgstr "ArtCraft"
+
+msgid "ArtCraft Website"
+msgstr "ماڵپەڕی ArtCraft"
+
+msgid "ArtCraft website"
+msgstr "ماڵپەڕی ArtCraft"
+
+msgid "Artistic"
+msgstr "هونەری"
+
+msgid "Ascending"
+msgstr "سەرەوە"
+
+msgid "Aspect Ratio"
+msgstr "ڕێژەی لایەکان"
+
+msgid "Assign"
+msgstr "دیاریکردن"
+
+msgid "Assign Profile…"
+msgstr "پرۆفایل دیاری بکە…"
+
+msgid "Audio"
+msgstr "دەنگ"
+
+msgid "Author"
+msgstr "نووسەر"
+
+msgid "Author:"
+msgstr "نووسەر:"
+
+msgid "Auto"
+msgstr "خۆکار"
+
+msgid "Auto ({percent}%)"
+msgstr "خۆکار ({percent}%)"
+
+msgid "Auto Color"
+msgstr "ڕەنگی خۆکار"
+
+msgid "Automate"
+msgstr "خۆکارکردن"
+
+msgid "Automatic"
+msgstr "خۆکار"
+
+msgid "Automatically"
+msgstr "بە خۆکاری"
+
+msgid "AutoSave"
+msgstr "پاشەکەوتکردنی خۆکار"
+
+msgid "Available"
+msgstr "بەردەست"
+
+msgid "Average"
+msgstr "ناوەند"
+
+msgid "Background"
+msgstr "پاشبنەما"
+
+msgid "Background Color"
+msgstr "ڕەنگی پاشبنەما"
+
+msgid "Background Contents"
+msgstr "ناوەڕۆکی پاشبنەما"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Balance"
+msgstr "هاوسەنگی"
+
+msgid "Bar"
+msgstr "هێڵ"
+
+msgid "Baseline"
+msgstr "هێڵی بنەڕەت"
+
+msgid "Baseline Shift"
+msgstr "لادانی هێڵی بنەڕەت"
+
+msgid "Basic"
+msgstr "بنەڕەتی"
+
+msgid "Basic Latin"
+msgstr "لاتینیی بنەڕەتی"
+
+msgid "Batch"
+msgstr "دەستە"
+
+msgid "Batch…"
+msgstr "دەستە…"
+
+msgid "Bend:"
+msgstr "چەمانەوە:"
+
+msgid "Bicubic"
+msgstr "دوو-سێجا"
+
+msgid "Binary assets added"
+msgstr "سامانی باینەری زیادکرا"
+
+msgid "Binary assets removed"
+msgstr "سامانی باینەری لابرا"
+
+msgid "Bitmap"
+msgstr "بیتماپ"
+
+msgid "Black"
+msgstr "ڕەش"
+
+msgid "Black & White"
+msgstr "ڕەش و سپی"
+
+msgid "Black and white"
+msgstr "ڕەش و سپی"
+
+msgid "Black Intensity"
+msgstr "توندی ڕەش"
+
+msgid "Blacks"
+msgstr "ڕەشەکان"
+
+msgid "Blend Mode"
+msgstr "دۆخی تێکەڵکردن"
+
+msgid "Blending Mode"
+msgstr "دۆخی تێکەڵکردن"
+
+msgid "Block"
+msgstr "بلۆک"
+
+msgid "Blocks"
+msgstr "بلۆکەکان"
+
+msgid "Blue"
+msgstr "شین"
+
+msgid "Blur"
+msgstr "لێڵکردن"
+
+msgid "Blur Angle"
+msgstr "گۆشەی لێڵکردن"
+
+msgid "Bold"
+msgstr "قەڵەو"
+
+msgid "Border"
+msgstr "چوارچێوە"
+
+msgid "Border Thickness"
+msgstr "ئەستووری چوارچێوە"
+
+msgid "Borders"
+msgstr "چوارچێوەکان"
+
+msgid "Both"
+msgstr "هەردوو"
+
+msgid "Both sides"
+msgstr "هەردوو لاو"
+
+msgid "Bottom"
+msgstr "خوارەوە"
+
+msgid "Bottom Left"
+msgstr "خوارەوەی چەپ"
+
+msgid "Bottom Right"
+msgstr "خوارەوەی ڕاست"
+
+msgid "Bottom:"
+msgstr "خوارەوە:"
+
+msgid "Break Link"
+msgstr "بەستەر بپسێنە"
+
+msgid "Brick"
+msgstr "خشتی"
+
+msgid "Brightness"
+msgstr "ڕووناکی"
+
+msgid "Bring Forward"
+msgstr "بەرەو پێش بهێنە"
+
+msgid "Bring to Front"
+msgstr "بهێنە پێشەوە"
+
+msgid "Brown"
+msgstr "قاوەیی"
+
+msgid "Browse"
+msgstr "گەڕان"
+
+msgid "Browse…"
+msgstr "گەڕان…"
+
+msgid "Brush Size"
+msgstr "قەبارەی فڵچە"
+
+msgid "Brush Strokes"
+msgstr "هێڵەکانی فڵچە"
+
+msgid "Brushes"
+msgstr "فڵچەکان"
+
+msgid "Bulge"
+msgstr "نوقڵاندن"
+
+msgid "Bullet"
+msgstr "خاڵ"
+
+msgid "Burlap"
+msgstr "کەتان"
+
+msgid "Calculate"
+msgstr "هەژمارکردن"
+
+msgid "Cancel"
+msgstr "هەڵوەشاندنەوە"
+
+msgid "Canvas"
+msgstr "کانواس"
+
+msgid "Caption"
+msgstr "ژێرنووس"
+
+msgid "Cascade"
+msgstr "تاڤگەیی"
+
+msgid "Case Sensitive"
+msgstr "هەستیار بە گەورە و بچووک"
+
+msgid "Category"
+msgstr "پۆل"
+
+msgid "Category:"
+msgstr "پۆل:"
+
+msgid "Cell Size"
+msgstr "قەبارەی خانە"
+
+msgid "Center"
+msgstr "ناوەڕاست"
+
+msgid "Center X"
+msgstr "ناوەڕاست X"
+
+msgid "Center Y"
+msgstr "ناوەڕاست Y"
+
+msgid "Centered"
+msgstr "ناوەڕاستکراو"
+
+msgid "Centimeters"
+msgstr "سانتیمەتر"
+
+msgid "Chamfer"
+msgstr "لێواری چەمفەر"
+
+msgid "Change"
+msgstr "گۆڕین"
+
+msgid "Change All"
+msgstr "هەموو بگۆڕە"
+
+msgid "Change Case"
+msgstr "حاڵەت بگۆڕە"
+
+msgid "Change Panel Layout"
+msgstr "شێوەڕێکخستنی پانێڵ بگۆڕە"
+
+msgid "Channel"
+msgstr "کەناڵ"
+
+msgid "Channel Mixer"
+msgstr "تێکەڵکەری کەناڵ"
+
+msgid "Channels"
+msgstr "کەناڵەکان"
+
+msgid "Character"
+msgstr "پیت"
+
+msgid "Character Styles"
+msgstr "شێوازەکانی پیت"
+
+msgid "Characters"
+msgstr "پیتەکان"
+
+msgid "Check for Updates"
+msgstr "پشکنین بۆ نوێکردنەوەکان"
+
+msgid "Check for updates"
+msgstr "پشکنین بۆ نوێکردنەوەکان"
+
+msgid "Check Spelling…"
+msgstr "ڕێنووس بپشکنە…"
+
+msgid "Checkerboard"
+msgstr "بۆردی شەترەنجی"
+
+msgid "Choose…"
+msgstr "هەڵبژاردن…"
+
+msgid "Circle"
+msgstr "بازنە"
+
+msgid "City"
+msgstr "شار"
+
+msgid "Clarity"
+msgstr "ڕوونی"
+
+msgid "Classic"
+msgstr "کلاسیک"
+
+msgid "Clear"
+msgstr "پاککردنەوە"
+
+msgid "Clear All"
+msgstr "هەموو پاک بکەرەوە"
+
+msgid "Clear Guides"
+msgstr "ڕێنماییەکان پاک بکەرەوە"
+
+msgid "Clear History"
+msgstr "مێژوو پاک بکەرەوە"
+
+msgid "Clear Recent Files"
+msgstr "فایلە دواییەکان پاک بکەرەوە"
+
+msgid "Clipboard"
+msgstr "تەختەی هەڵگرتن"
+
+msgid "Clipping Mask"
+msgstr "ماسکی بڕین"
+
+msgid "Clone"
+msgstr "کڵۆنکردن"
+
+msgid "Close"
+msgstr "داخستن"
+
+msgid "Close (Esc)"
+msgstr "داخستن (Esc)"
+
+msgid "Close All"
+msgstr "هەموو دابخە"
+
+msgid "Close Panel"
+msgstr "پانێڵ دابخە"
+
+msgid "Cmd"
+msgstr "Cmd"
+
+msgid "CMYK Color"
+msgstr "ڕەنگی CMYK"
+
+msgid "CMYK:"
+msgstr "CMYK:"
+
+msgid "Coarse Dots"
+msgstr "خاڵە درشەکان"
+
+msgid "Collapse"
+msgstr "کۆکردنەوە"
+
+msgid "Collate"
+msgstr "ڕێکخستن"
+
+msgid "Color"
+msgstr "ڕەنگ"
+
+msgid "Color Balance"
+msgstr "هاوسەنگی ڕەنگ"
+
+msgid "Color Burn"
+msgstr "سوتانی ڕەنگ"
+
+msgid "Color Dodge"
+msgstr "ڕووناککردنی ڕەنگ"
+
+msgid "Color Management"
+msgstr "بەڕێوەبردنی ڕەنگ"
+
+msgid "Color Mode"
+msgstr "دۆخی ڕەنگ"
+
+msgid "Color Picker"
+msgstr "هەڵبژێری ڕەنگ"
+
+msgid "Color Settings"
+msgstr "ڕێکخستنەکانی ڕەنگ"
+
+msgid "Color Settings…"
+msgstr "ڕێکخستنەکانی ڕەنگ…"
+
+msgid "Color Space"
+msgstr "بۆشایی ڕەنگ"
+
+msgid "Color Swatches"
+msgstr "نموونە ڕەنگەکان"
+
+msgid "Color Table"
+msgstr "خشتەی ڕەنگ"
+
+msgid "Color:"
+msgstr "ڕەنگ:"
+
+msgid "Colorize"
+msgstr "ڕەنگکردن"
+
+msgid "Colors"
+msgstr "ڕەنگەکان"
+
+msgid "Colors:"
+msgstr "ڕەنگەکان:"
+
+msgid "Color…"
+msgstr "ڕەنگ…"
+
+msgid "Colour"
+msgstr "ڕەنگ"
+
+msgid "Column width"
+msgstr "پانی ستوون"
+
+msgid "Columns"
+msgstr "ستوونەکان"
+
+msgid "Columns:"
+msgstr "ستوونەکان:"
+
+msgid "Combine"
+msgstr "یەکخستن"
+
+msgid "Command"
+msgstr "فەرمان"
+
+msgid "Commands:"
+msgstr "فەرمانەکان:"
+
+msgid "Comment"
+msgstr "لێدوان"
+
+msgid "Comments"
+msgstr "لێدوانەکان"
+
+msgid "Commits"
+msgstr "کۆمیتەکان"
+
+msgid "Community"
+msgstr "کۆمەڵگە"
+
+msgid "Company"
+msgstr "کۆمپانیا"
+
+msgid "Compare"
+msgstr "بەراورد"
+
+msgid "Comparison"
+msgstr "بەراورد"
+
+msgid "Compatibility"
+msgstr "گونجان"
+
+msgid "Composite"
+msgstr "ئاوێتە"
+
+msgid "Compression"
+msgstr "پەستاندن"
+
+msgid "Cone"
+msgstr "مەخروط"
+
+msgid "Contains"
+msgstr "لەخۆدەگرێت"
+
+msgid "Continue"
+msgstr "بەردەوامبوون"
+
+msgid "Contrast"
+msgstr "کۆنتراست"
+
+msgid "Contributors"
+msgstr "بەشداربووان"
+
+msgid "Convert"
+msgstr "گۆڕین"
+
+msgid "Convert to Shape"
+msgstr "بگۆڕە بۆ شێوە"
+
+msgid "Convert to sRGB"
+msgstr "بگۆڕە بۆ sRGB"
+
+msgid "Copies"
+msgstr "کۆپییەکان"
+
+msgid "Copies:"
+msgstr "کۆپییەکان:"
+
+msgid "Copy"
+msgstr "کۆپیکردن"
+
+msgid "Copyright"
+msgstr "مافی لەبەرگرتنەوە"
+
+msgid "Copyrighted"
+msgstr "بە ماف پارێزراو"
+
+msgid "Corner"
+msgstr "گۆشە"
+
+msgid "Corners"
+msgstr "گۆشەکان"
+
+msgid "Correction"
+msgstr "ڕاستکردنەوە"
+
+msgid "Couldn't open {name}: {e}"
+msgstr "نەتوانرا {name} بکرێتەوە: {e}"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "Couldn't open {name}: {e}"
+msgstr "نەتوانرا {name} بکرێتەوە: {e}"
+
+msgid "Country"
+msgstr "وڵات"
+
+msgid "Crack Brightness"
+msgstr "ڕووناکی درز"
+
+msgid "Crack Depth"
+msgstr "قووڵی درز"
+
+msgid "Crack Spacing"
+msgstr "بۆشایی درز"
+
+msgid "Create"
+msgstr "دروستکردن"
+
+msgid "Create Clipping Mask"
+msgstr "ماسکی بڕین دروست بکە"
+
+msgid "Crop"
+msgstr "بڕین"
+
+msgid "Cross"
+msgstr "خاچ"
+
+msgid "Crosshatch"
+msgstr "خاچکاری"
+
+msgid "Crystallize"
+msgstr "کریستاڵکردن"
+
+msgid "Crystallize…"
+msgstr "کریستاڵکردن…"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Current"
+msgstr "ئێستا"
+
+msgid "Current page"
+msgstr "پەڕەی ئێستا"
+
+msgid "Current Time"
+msgstr "کاتی ئێستا"
+
+msgid "Curvature"
+msgstr "چەماوەیی"
+
+msgid "Curve"
+msgstr "چەماوە"
+
+msgid "Curves"
+msgstr "چەماوەکان"
+
+msgid "Curves…"
+msgstr "چەماوەکان…"
+
+msgid "Custom"
+msgstr "تایبەت"
+
+msgid "Customize…"
+msgstr "تایبەتکردن…"
+
+msgid "Cut"
+msgstr "بڕین"
+
+msgid "Cyan"
+msgstr "سیان"
+
+msgid "Dark"
+msgstr "تاریک"
+
+msgid "Dark Gray"
+msgstr "خۆڵەمێشی تاریک"
+
+msgid "Dark gray"
+msgstr "خۆڵەمێشی تاریک"
+
+msgid "Dark Strokes"
+msgstr "هێڵە تاریکەکان"
+
+msgid "Dark Theme"
+msgstr "ڕووکاری تاریک"
+
+msgid "Darken"
+msgstr "تاریککردن"
+
+msgid "Darkness"
+msgstr "تاریکی"
+
+msgid "Dashed"
+msgstr "هێڵبڕاو"
+
+msgid "Data"
+msgstr "داتا"
+
+msgid "Data Sets"
+msgstr "کۆمەڵە داتاکان"
+
+msgid "Date"
+msgstr "بەروار"
+
+msgid "Date and Time"
+msgstr "بەروار و کات"
+
+msgid "Date Created"
+msgstr "بەرواری دروستکردن"
+
+msgid "Date format"
+msgstr "فۆرماتی بەروار"
+
+msgid "Dates"
+msgstr "بەروارەکان"
+
+msgid "De-Interlace"
+msgstr "دژە-ئینتەرلەیس"
+
+msgid "Decrease Font Size"
+msgstr "قەبارەی خەت کەم بکەرەوە"
+
+msgid "Default"
+msgstr "بنەڕەت"
+
+msgid "Delete"
+msgstr "سڕینەوە"
+
+msgid "Delete Brush"
+msgstr "فڵچە بسڕەوە"
+
+msgid "Delete Group"
+msgstr "کۆمەڵە بسڕەوە"
+
+msgid "Delete Layer"
+msgstr "چین بسڕەوە"
+
+msgid "Delete Mask"
+msgstr "ماسک بسڕەوە"
+
+msgid "Delete Style"
+msgstr "شێواز بسڕەوە"
+
+msgid "Delete Workspace"
+msgstr "شوێنی کار بسڕەوە"
+
+msgid "Deleted"
+msgstr "سڕایەوە"
+
+msgid "Delete…"
+msgstr "سڕینەوە…"
+
+msgid "Depth"
+msgstr "قووڵی"
+
+msgid "Desaturate"
+msgstr "بێتێریکردن"
+
+msgid "Descending"
+msgstr "خوارەوە"
+
+msgid "Description"
+msgstr "وەسف"
+
+msgid "Description:"
+msgstr "وەسف:"
+
+msgid "Deselect"
+msgstr "هەڵنەبژاردن"
+
+msgid "Deselect All"
+msgstr "هەموو هەڵنەبژێرە"
+
+msgid "Destination"
+msgstr "مەبەست"
+
+msgid "Destination:"
+msgstr "مەبەست:"
+
+msgid "Details"
+msgstr "وردەکارییەکان"
+
+msgid "Diagonal"
+msgstr "لار"
+
+msgid "Diameter"
+msgstr "تیرە"
+
+msgid "Diameter:"
+msgstr "تیرە:"
+
+msgid "Diamond"
+msgstr "ئەڵماس"
+
+msgid "Difference"
+msgstr "جیاوازی"
+
+msgid "Diffuse Glow"
+msgstr "درەوشانەوەی بڵاو"
+
+msgid "Diffusion"
+msgstr "بڵاوبوونەوە"
+
+msgid "Digits"
+msgstr "ژمارەکان"
+
+msgid "Dimensions"
+msgstr "ڕەهەندەکان"
+
+msgid "Direct Selection Tool"
+msgstr "ئامرازی هەڵبژاردنی ڕاستەوخۆ"
+
+msgid "Direction"
+msgstr "ئاراستە"
+
+msgid "Direction Balance"
+msgstr "هاوسەنگی ئاراستە"
+
+msgid "Direction:"
+msgstr "ئاراستە:"
+
+msgid "Discard"
+msgstr "فڕێدان"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Discretionary Ligatures"
+msgstr "لیکاتورە ئارەزوومەندانەکان"
+
+msgid "Dismiss"
+msgstr "داخستن"
+
+msgid "Display"
+msgstr "پیشاندان"
+
+msgid "Display name"
+msgstr "ناوی پیشاندان"
+
+msgid "Distance"
+msgstr "دووری"
+
+msgid "Distort"
+msgstr "شێواکردن"
+
+msgid "Distortion"
+msgstr "شێواویی"
+
+msgid "Distribute"
+msgstr "بڵاوکردنەوە"
+
+msgid "Divide"
+msgstr "دابەشکردن"
+
+msgid "Dock Panel"
+msgstr "پانێڵ جێگیر بکە"
+
+msgid "Document"
+msgstr "بەڵگەنامە"
+
+msgid "Document Title"
+msgstr "ناونیشانی بەڵگەنامە"
+
+msgid "Documents"
+msgstr "بەڵگەنامەکان"
+
+msgid "Don't Save"
+msgstr "پاشەکەوت مەکە"
+
+msgid "Done"
+msgstr "تەواو"
+
+msgid "Dot"
+msgstr "خاڵ"
+
+msgid "Dots"
+msgstr "خاڵەکان"
+
+msgid "Dotted"
+msgstr "خاڵخاڵی"
+
+msgid "Double-click"
+msgstr "دوو کلیک"
+
+msgid "Down"
+msgstr "خوارەوە"
+
+msgid "Download"
+msgstr "داگرتن"
+
+msgid "Draft"
+msgstr "ڕەشنووس"
+
+msgid "Draw"
+msgstr "کێشان"
+
+msgid "Drop Shadow"
+msgstr "سێبەری داکەوتوو"
+
+msgid "Drop Shadow…"
+msgstr "سێبەری داکەوتوو…"
+
+msgid "Duplicate"
+msgstr "لێکچووکردن"
+
+msgid "Duplicate Layer"
+msgstr "چین لێکچوو بکە"
+
+msgid "Duplicate…"
+msgstr "لێکچووکردن…"
+
+msgid "Duplication"
+msgstr "لێکچووکردن"
+
+msgid "Duration"
+msgstr "ماوە"
+
+msgid "Dutch"
+msgstr "هۆڵەندی"
+
+msgid "Dynamic"
+msgstr "جووڵاو"
+
+msgid "Dynamics"
+msgstr "جووڵاوەکان"
+
+msgid "Edge"
+msgstr "لێوار"
+
+msgid "Edge Brightness"
+msgstr "ڕووناکی لێوار"
+
+msgid "Edge Intensity"
+msgstr "توندی لێوار"
+
+msgid "Edge Only"
+msgstr "تەنها لێوار"
+
+msgid "Edge Simplicity"
+msgstr "سادەیی لێوار"
+
+msgid "Edge Thickness"
+msgstr "ئەستووری لێوار"
+
+msgid "Edge Width"
+msgstr "پانی لێوار"
+
+msgid "Edit"
+msgstr "دەستکاریکردن"
+
+msgid "Edit Contents"
+msgstr "ناوەڕۆک دەستکاری بکە"
+
+msgid "Edit Original"
+msgstr "ڕەسەن دەستکاری بکە"
+
+msgid "Edit Toolbar"
+msgstr "شریتی ئامرازەکان دەستکاری بکە"
+
+msgid "Editing"
+msgstr "دەستکاریکردن"
+
+msgid "Edit…"
+msgstr "دەستکاریکردن…"
+
+msgid "Effect"
+msgstr "کاریگەری"
+
+msgid "Effects"
+msgstr "کاریگەرییەکان"
+
+msgid "Elevation"
+msgstr "بەرزی"
+
+msgid "Eliminate"
+msgstr "لابردن"
+
+msgid "Ellipse"
+msgstr "بیضی"
+
+msgid "Ellipse Tool"
+msgstr "ئامرازی بیضی"
+
+msgid "Ellipsis"
+msgstr "سێخاڵ"
+
+msgid "Em Dash"
+msgstr "هێڵی درێژی ئێم"
+
+msgid "Em Space"
+msgstr "بۆشایی ئێم"
+
+msgid "Embed"
+msgstr "هاوپێچکردن"
+
+msgid "Emboss"
+msgstr "نەقشکردن"
+
+msgid "En Dash"
+msgstr "هێڵی درێژی ئێن"
+
+msgid "En Space"
+msgstr "بۆشایی ئێن"
+
+msgid "Enable"
+msgstr "چالاککردن"
+
+msgid "Endpoint"
+msgstr "خاڵی کۆتایی"
+
+msgid "Enlarged"
+msgstr "گەورەکراو"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Entire Font"
+msgstr "هەموو خەتەکە"
+
+msgid "Envelope DL"
+msgstr "زەرفی DL"
+
+msgid "Erase"
+msgstr "سڕینەوە"
+
+msgid "Eraser"
+msgstr "سڕەرەوە"
+
+msgid "Eraser Tool"
+msgstr "ئامرازی سڕەرەوە"
+
+msgid "Error"
+msgstr "هەڵە"
+
+msgid "Even Fields"
+msgstr "خانە جووتەکان"
+
+msgid "Even pages only"
+msgstr "تەنها پەڕە جووتەکان"
+
+msgid "Exact"
+msgstr "ورد"
+
+msgid "Example: {sample}"
+msgstr "نموونە: {sample}"
+
+msgid "Exclusion"
+msgstr "دەرکردن"
+
+msgid "Exit"
+msgstr "دەرچوون"
+
+msgid "Expand"
+msgstr "فراوانکردن"
+
+msgid "Export"
+msgstr "هەناردەکردن"
+
+msgid "Export As"
+msgstr "هەناردە بکە وەک"
+
+msgid "Export As…"
+msgstr "هەناردە بکە وەک…"
+
+msgid "Export Options"
+msgstr "هەڵبژاردەکانی هەناردەکردن"
+
+msgid "Export PDF"
+msgstr "PDF هەناردە بکە"
+
+msgid "Export to"
+msgstr "هەناردە بکە بۆ"
+
+msgid "Exported to {path}"
+msgstr "هەناردەکرا بۆ {path}"
+
+msgid "Exported {path}"
+msgstr "هەناردەکرا {path}"
+
+msgid "Export…"
+msgstr "هەناردەکردن…"
+
+msgid "Exposure"
+msgstr "دەرکەوتن"
+
+msgid "Expression"
+msgstr "ئێکسپرێشن"
+
+msgid "Extract"
+msgstr "دەرهێنان"
+
+msgid "Eyedropper"
+msgstr "دڵۆپەی چاو"
+
+msgid "Eyedropper Tool"
+msgstr "ئامرازی دڵۆپەی چاو"
+
+msgid "Faded Film"
+msgstr "فیلمی کاڵ"
+
+msgid "Fast"
+msgstr "خێرا"
+
+msgid "Favorites"
+msgstr "دڵخوازەکان"
+
+msgid "Feather"
+msgstr "نەرمکردنی لێوار"
+
+msgid "Field"
+msgstr "خانە"
+
+msgid "Field properties"
+msgstr "تایبەتمەندییەکانی خانە"
+
+msgid "Fields"
+msgstr "خانەکان"
+
+msgid "Fields:"
+msgstr "خانەکان:"
+
+msgid "File"
+msgstr "فایل"
+
+msgid "File Format"
+msgstr "فۆرماتی فایل"
+
+msgid "File Handling"
+msgstr "مامەڵەکردن بە فایل"
+
+msgid "File Info…"
+msgstr "زانیاری فایل…"
+
+msgid "File Name"
+msgstr "ناوی فایل"
+
+msgid "File Size"
+msgstr "قەبارەی فایل"
+
+msgid "Files"
+msgstr "فایلەکان"
+
+msgid "Fill"
+msgstr "پڕکردنەوە"
+
+msgid "Fill:"
+msgstr "پڕکردنەوە:"
+
+msgid "Filter"
+msgstr "فلتەر"
+
+msgid "Find"
+msgstr "دۆزینەوە"
+
+msgid "Find and Replace"
+msgstr "دۆزینەوە و جێگرتنەوە"
+
+msgid "Find Next"
+msgstr "داهاتوو بدۆزەرەوە"
+
+msgid "Find:"
+msgstr "بگەڕێ بۆ:"
+
+msgid "Find…"
+msgstr "دۆزینەوە…"
+
+msgid "Fine Dots"
+msgstr "خاڵە وردەکان"
+
+msgid "Finish"
+msgstr "تەواوکردن"
+
+msgid "First"
+msgstr "یەکەم"
+
+msgid "First commit"
+msgstr "یەکەم کۆمیت"
+
+msgid "Fit"
+msgstr "گونجان"
+
+msgid "Fit in View"
+msgstr "لە بینیندا بگونجێنە"
+
+msgid "Fixed"
+msgstr "جێگیر"
+
+msgid "Flash"
+msgstr "فلاش"
+
+msgid "Flatten"
+msgstr "تەختکردن"
+
+msgid "Flip"
+msgstr "سەروژێرکردن"
+
+msgid "Flip Horizontal"
+msgstr "ئاسۆیی سەروژێر بکە"
+
+msgid "Flip Vertical"
+msgstr "ستوونی سەروژێر بکە"
+
+msgid "Focus"
+msgstr "سەرنج"
+
+msgid "Folder"
+msgstr "بوخچە"
+
+msgid "Font"
+msgstr "خەت"
+
+msgid "Font Size"
+msgstr "قەبارەی خەت"
+
+msgid "Font size"
+msgstr "قەبارەی خەت"
+
+msgid "Font Size:"
+msgstr "قەبارەی خەت:"
+
+msgid "Font:"
+msgstr "خەت:"
+
+msgid "Fonts"
+msgstr "خەتەکان"
+
+msgid "Format"
+msgstr "ڕێکخستن"
+
+msgid "Format:"
+msgstr "ڕێکخستن:"
+
+msgid "Fractions"
+msgstr "کەسرەکان"
+
+msgid "Frame"
+msgstr "چوارچێوە"
+
+msgid "Free"
+msgstr "ئازاد"
+
+msgid "Free Transform"
+msgstr "گۆڕینی ئازاد"
+
+msgid "French"
+msgstr "فەرەنسی"
+
+msgid "Frequency"
+msgstr "فرێکوێنسی"
+
+msgid "From"
+msgstr "لە"
+
+msgid "Frosted"
+msgstr "سەهۆڵین"
+
+msgid "Full"
+msgstr "تەواو"
+
+msgid "Full Screen"
+msgstr "شاشەی تەواو"
+
+msgid "Full Screen Mode"
+msgstr "دۆخی شاشەی تەواو"
+
+msgid "Functions"
+msgstr "فانکشنەکان"
+
+msgid "Gamma"
+msgstr "گاما"
+
+msgid "Gamma Correction"
+msgstr "ڕاستکردنەوەی گاما"
+
+msgid "Gamut Warning"
+msgstr "ئاگادارکردنەوەی گاموت"
+
+msgid "Gaussian Blur"
+msgstr "لێڵکردنی گاوسی"
+
+msgid "Gaussian Blur…"
+msgstr "لێڵکردنی گاوسی…"
+
+msgid "General"
+msgstr "گشتی"
+
+msgid "General…"
+msgstr "گشتی…"
+
+msgid "Generate"
+msgstr "دروستکردن"
+
+msgid "Geometry"
+msgstr "ئەندازە"
+
+msgid "German"
+msgstr "ئەڵمانی"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Glass"
+msgstr "شووشە"
+
+msgid "Global"
+msgstr "گشتی"
+
+msgid "Glow"
+msgstr "درەوشانەوە"
+
+msgid "Glow Brightness"
+msgstr "ڕووناکی درەوشانەوە"
+
+msgid "Glow Size"
+msgstr "قەبارەی درەوشانەوە"
+
+msgid "Glyphs"
+msgstr "گلیفەکان"
+
+msgid "Good"
+msgstr "باش"
+
+msgid "Gradient"
+msgstr "ڕەنگگۆڕین"
+
+msgid "Gradient Tool"
+msgstr "ئامرازی ڕەنگگۆڕین"
+
+msgid "Gradients"
+msgstr "ڕەنگگۆڕینەکان"
+
+msgid "Grain"
+msgstr "دانە"
+
+msgid "Grain Type"
+msgstr "جۆری دانە"
+
+msgid "Graininess"
+msgstr "دانەداری"
+
+msgid "Grainy Dots"
+msgstr "خاڵە دانەدارەکان"
+
+msgid "Graphic"
+msgstr "گرافیک"
+
+msgid "Graphics"
+msgstr "گرافیکەکان"
+
+msgid "Gray"
+msgstr "خۆڵەمێشی"
+
+msgid "Gray Gamma 2.2"
+msgstr "گامای خۆڵەمێشی 2.2"
+
+msgid "Grayscale"
+msgstr "خۆڵەمێشی"
+
+msgid "Green"
+msgstr "سەوز"
+
+msgid "Grid"
+msgstr "تۆڕ"
+
+msgid "Grid Size:"
+msgstr "قەبارەی تۆڕ:"
+
+msgid "Grid view"
+msgstr "بینینی تۆڕ"
+
+msgid "Gridline every"
+msgstr "هێڵی تۆڕ هەر"
+
+msgid "Group"
+msgstr "کۆمەڵە"
+
+msgid "Group with"
+msgstr "کۆمەڵە لەگەڵ"
+
+msgid "Groups"
+msgstr "کۆمەڵەەکان"
+
+msgid "Grout Width"
+msgstr "پانی بۆشایی نێوان"
+
+msgid "Guides"
+msgstr "ڕێنماییەکان"
+
+msgid "Halftone Pattern"
+msgstr "شێوازی نیوەتۆن"
+
+msgid "Hand"
+msgstr "دەست"
+
+msgid "Hand Tool"
+msgstr "ئامرازی دەست"
+
+msgid "Hard"
+msgstr "ڕەق"
+
+msgid "Hard Light"
+msgstr "ڕووناکی ڕەق"
+
+msgid "Hard Mix"
+msgstr "تێکەڵی ڕەق"
+
+msgid "Headings"
+msgstr "سەردێڕەکان"
+
+msgid "Heart"
+msgstr "دڵ"
+
+msgid "Height"
+msgstr "بەرزی"
+
+msgid "Height:"
+msgstr "بەرزی:"
+
+msgid "Help"
+msgstr "یارمەتی"
+
+msgid "Hexagon"
+msgstr "شەشگۆشە"
+
+msgid "Hidden"
+msgstr "شاراوە"
+
+msgid "Hidden text"
+msgstr "دەقی شاراوە"
+
+msgid "Hide"
+msgstr "شاردنەوە"
+
+msgid "Hide All"
+msgstr "هەموو بشارەوە"
+
+msgid "Hide Grid"
+msgstr "تۆڕ بشارەوە"
+
+msgid "Hide Others"
+msgstr "ئەوانی تر بشارەوە"
+
+msgid "High"
+msgstr "بەرز"
+
+msgid "High Pass"
+msgstr "پاسی بەرز"
+
+msgid "High Resolution"
+msgstr "ڕوونی بەرز"
+
+msgid "High resolution"
+msgstr "ڕوونی بەرز"
+
+msgid "Highlight Area"
+msgstr "ناوچەی ڕووناککردنەوە"
+
+msgid "Highlights"
+msgstr "ڕووناکەکان"
+
+msgid "Hindi"
+msgstr "هیندی"
+
+msgid "Histogram"
+msgstr "هیستۆگرام"
+
+msgid "History"
+msgstr "مێژوو"
+
+msgid "Hollow"
+msgstr "بۆش"
+
+msgid "Home"
+msgstr "سەرەکی"
+
+msgid "Horizontal"
+msgstr "ئاسۆیی"
+
+msgid "Horizontal scale"
+msgstr "پێوەری ئاسۆیی"
+
+msgid "Horizontally"
+msgstr "بە ئاسۆیی"
+
+msgid "Hue"
+msgstr "ڕەنگی بنەڕەت"
+
+msgid "Hue Shift"
+msgstr "لادانی ڕەنگی بنەڕەت"
+
+msgid "Hue/Saturation…"
+msgstr "ڕەنگی بنەڕەت/تێری…"
+
+msgid "Hyphenation"
+msgstr "هایفێنکردن"
+
+msgid "Icon"
+msgstr "ئایکۆن"
+
+msgid "Ignore"
+msgstr "پشتگوێخستن"
+
+msgid "Ignore All"
+msgstr "هەموو پشتگوێ بخە"
+
+msgid "Image"
+msgstr "وێنە"
+
+msgid "Image Size"
+msgstr "قەبارەی وێنە"
+
+msgid "Images"
+msgstr "وێنەکان"
+
+msgid "Import"
+msgstr "هاوردەکردن"
+
+msgid "Import…"
+msgstr "هاوردەکردن…"
+
+msgid "Inches"
+msgstr "ئینچ"
+
+msgid "Increase Font Size"
+msgstr "قەبارەی خەت زیاد بکە"
+
+msgid "Index"
+msgstr "پێڕست"
+
+msgid "Inflate"
+msgstr "هەڵئاوسان"
+
+msgid "Info"
+msgstr "زانیاری"
+
+msgid "Inner Glow…"
+msgstr "درەوشانەوەی ناوەوە…"
+
+msgid "Input:"
+msgstr "داخڵکردن:"
+
+msgid "Insert"
+msgstr "خستنەناو"
+
+msgid "Inside"
+msgstr "ناوەوە"
+
+msgid "Inspect Document"
+msgstr "بەڵگەنامە بپشکنە"
+
+msgid "Install Plug-in"
+msgstr "پێوەکراو دامەزرێنە"
+
+msgid "Install Plug-in…"
+msgstr "پێوەکراو دامەزرێنە…"
+
+msgid "Intensity"
+msgstr "توندی"
+
+msgid "Interface"
+msgstr "ڕووکار"
+
+msgid "Interface Language"
+msgstr "زمانی ڕووکار"
+
+msgid "Interface language"
+msgstr "زمانی ڕووکار"
+
+msgid "Interface Theme"
+msgstr "شێوازی ڕووکار"
+
+msgid "Interlaced"
+msgstr "ئینتەرلەیس"
+
+msgid "Interpolation"
+msgstr "ئینتەرپۆلەیشن"
+
+msgid "Intersect"
+msgstr "یەکتربڕین"
+
+msgid "Intersection"
+msgstr "یەکتربڕین"
+
+msgid "Invert"
+msgstr "پێچەوانەکردن"
+
+msgid "Invert Mask"
+msgstr "ماسک پێچەوانە بکە"
+
+msgid "Isolate"
+msgstr "جیاکردنەوە"
+
+msgid "Italian"
+msgstr "ئیتالی"
+
+msgid "Italic"
+msgstr "لار"
+
+msgid "Japanese"
+msgstr "ژاپۆنی"
+
+msgid "Join"
+msgstr "بەستنەوە"
+
+msgid "Join our Discord"
+msgstr "بەشداری Discordـەکەمان بکە"
+
+msgid "Join the ArtCraft Discord"
+msgstr "بەشداری Discordی ArtCraft بکە"
+
+msgid "Join the ArtCraft Discord…"
+msgstr "بەشداری Discordی ArtCraft بکە…"
+
+msgid "Join us on Discord"
+msgstr "پێکەوە بین لە Discord"
+
+msgid "just now"
+msgstr "هەر ئێستا"
+
+msgid "Justification"
+msgstr "هاوتەریبکردن"
+
+msgid "Justify"
+msgstr "هاوتەریبکردن"
+
+msgid "Keep:"
+msgstr "بهێڵەرەوە:"
+
+msgid "Kerning"
+msgstr "کێرنینگ"
+
+msgid "Keyboard Shortcuts"
+msgstr "کورتەڕێکانی تەختەکلیل"
+
+msgid "Keyboard Shortcuts…"
+msgstr "کورتەڕێکانی تەختەکلیل…"
+
+msgid "Keywords"
+msgstr "وشە سەرەکییەکان"
+
+msgid "Kind"
+msgstr "جۆر"
+
+msgid "Korean"
+msgstr "کۆری"
+
+msgid "Lab"
+msgstr "لاب"
+
+msgid "Label"
+msgstr "نیشانە"
+
+msgid "Labels"
+msgstr "نیشانەکان"
+
+msgid "Landscape"
+msgstr "ئاسۆیی"
+
+msgid "Language"
+msgstr "زمان"
+
+msgid "Language Options"
+msgstr "هەڵبژاردەکانی زمان"
+
+msgid "Language:"
+msgstr "زمان:"
+
+msgid "Large"
+msgstr "گەورە"
+
+msgid "Lasso"
+msgstr "لاسۆ"
+
+msgid "Lasso Tool"
+msgstr "ئامرازی لاسۆ"
+
+msgid "Last"
+msgstr "کۆتایی"
+
+msgid "Last commit"
+msgstr "دوایین کۆمیت"
+
+msgid "Later"
+msgstr "دواتر"
+
+msgid "Layer"
+msgstr "چین"
+
+msgid "Layers"
+msgstr "چینەکان"
+
+msgid "Layout"
+msgstr "شێوەڕێکخستن"
+
+msgid "Layout:"
+msgstr "شێوەڕێکخستن:"
+
+msgid "Leading"
+msgstr "پێشەڕەوی"
+
+msgid "Left"
+msgstr "چەپ"
+
+msgid "Left Diagonal"
+msgstr "لاری چەپ"
+
+msgid "Left to Right"
+msgstr "چەپ بۆ ڕاست"
+
+msgid "Left:"
+msgstr "چەپ:"
+
+msgid "Legal"
+msgstr "Legal"
+
+msgid "Length"
+msgstr "درێژی"
+
+msgid "Length:"
+msgstr "درێژی:"
+
+msgid "Lens Flare"
+msgstr "تیشکی لێنس"
+
+msgid "Less"
+msgstr "کەمتر"
+
+msgid "Letter"
+msgstr "Letter"
+
+msgid "Level"
+msgstr "ئاست"
+
+msgid "Level 1"
+msgstr "ئاستی 1"
+
+msgid "Level 2"
+msgstr "ئاستی 2"
+
+msgid "Level 3"
+msgstr "ئاستی 3"
+
+msgid "Level 4"
+msgstr "ئاستی 4"
+
+msgid "Levels"
+msgstr "ئاستەکان"
+
+msgid "Levels…"
+msgstr "ئاستەکان…"
+
+msgid "Libraries"
+msgstr "کتێبخانەکان"
+
+msgid "Library"
+msgstr "کتێبخانە"
+
+msgid "Light"
+msgstr "ڕووناک"
+
+msgid "Light Blue"
+msgstr "شینی ڕووناک"
+
+msgid "Light Direction"
+msgstr "ئاراستەی ڕووناکی"
+
+msgid "Light Gray"
+msgstr "خۆڵەمێشی ڕووناک"
+
+msgid "Light gray"
+msgstr "خۆڵەمێشی ڕووناک"
+
+msgid "Light Intensity"
+msgstr "توندی ڕووناکی"
+
+msgid "Light Theme"
+msgstr "ڕووکاری ڕووناک"
+
+msgid "Light Type"
+msgstr "جۆری ڕووناکی"
+
+msgid "Lighten"
+msgstr "ڕووناککردن"
+
+msgid "Lighter Color"
+msgstr "ڕەنگی ڕووناکتر"
+
+msgid "Lighting"
+msgstr "ڕووناکی"
+
+msgid "Lighting Effects"
+msgstr "کاریگەرییەکانی ڕووناکی"
+
+msgid "Lightness"
+msgstr "ڕووناکی"
+
+msgid "Line"
+msgstr "هێڵ"
+
+msgid "Line delta"
+msgstr "دێلتای هێڵ"
+
+msgid "Line spacing"
+msgstr "بۆشایی دێڕ"
+
+msgid "Linear"
+msgstr "هێڵی"
+
+msgid "Linear Burn"
+msgstr "سوتانی هێڵی"
+
+msgid "Linear Gradient"
+msgstr "ڕەنگگۆڕینی هێڵی"
+
+msgid "Linear Light"
+msgstr "ڕووناکی هێڵی"
+
+msgid "Lines"
+msgstr "هێڵەکان"
+
+msgid "Lines +/−"
+msgstr "هێڵەکان +/−"
+
+msgid "Lines added"
+msgstr "دێڕ زیادکرا"
+
+msgid "Lines deleted"
+msgstr "دێڕ سڕایەوە"
+
+msgid "Link"
+msgstr "بەستەر"
+
+msgid "Links"
+msgstr "بەستەرەکان"
+
+msgid "List"
+msgstr "پێڕست"
+
+msgid "List View"
+msgstr "بینینی پێڕست"
+
+msgid "List view"
+msgstr "بینینی پێڕست"
+
+msgid "Location"
+msgstr "شوێن"
+
+msgid "Location:"
+msgstr "شوێن:"
+
+msgid "Lock"
+msgstr "قفڵ"
+
+msgid "Lock Guides"
+msgstr "ڕێنماییەکان قفڵ بکە"
+
+msgid "Lock Slices"
+msgstr "پارچەکان قفڵ بکە"
+
+msgid "Locked"
+msgstr "قفڵکراو"
+
+msgid "Long Lines"
+msgstr "هێڵە درێژەکان"
+
+msgid "Long Strokes"
+msgstr "هێڵە درێژەکان"
+
+msgid "Low"
+msgstr "نزم"
+
+msgid "lowercase"
+msgstr "پیتی بچووک"
+
+msgid "Luminance"
+msgstr "ڕووناکی"
+
+msgid "Luminosity"
+msgstr "درەوشانەوە"
+
+msgid "Magenta"
+msgstr "مەجنتا"
+
+msgid "Magic Wand Tool"
+msgstr "ئامرازی گۆچکەی جادوو"
+
+msgid "Magnification"
+msgstr "گەورەکردن"
+
+msgid "Margins"
+msgstr "پەراوێزەکان"
+
+msgid "Mask"
+msgstr "ماسک"
+
+msgid "Masks"
+msgstr "ماسکەکان"
+
+msgid "Matte"
+msgstr "مات"
+
+msgid "Maximize"
+msgstr "گەورەکردنەوە"
+
+msgid "Maximum"
+msgstr "زۆرترین"
+
+msgid "Measure"
+msgstr "پێوانە"
+
+msgid "Median"
+msgstr "ناوەند"
+
+msgid "Medium"
+msgstr "مامناوەند"
+
+msgid "Medium Dots"
+msgstr "خاڵە مامناوەندەکان"
+
+msgid "Medium Gray"
+msgstr "خۆڵەمێشی مامناوەند"
+
+msgid "Medium Lines"
+msgstr "هێڵە مامناوەندەکان"
+
+msgid "Merge"
+msgstr "یەکخستن"
+
+msgid "Merge Cells"
+msgstr "خانەکان یەکبخە"
+
+msgid "Merge Layers"
+msgstr "چینەکان یەکبخە"
+
+msgid "Merged PRs"
+msgstr "PRە یەکخراوەکان"
+
+msgid "Mesh"
+msgstr "تۆڕ"
+
+msgid "Message:"
+msgstr "نامە:"
+
+msgid "Metadata"
+msgstr "مێتاداتا"
+
+msgid "Method"
+msgstr "ڕێگە"
+
+msgid "Method:"
+msgstr "ڕێگە:"
+
+msgid "Mezzotint"
+msgstr "مێزۆتینت"
+
+msgid "Mezzotint…"
+msgstr "مێزۆتینت…"
+
+msgid "Middle"
+msgstr "ناوەڕاست"
+
+msgid "Midpoint"
+msgstr "خاڵی ناوەڕاست"
+
+msgid "Midtones"
+msgstr "تۆنە ناوەڕاستەکان"
+
+msgid "Millimeters"
+msgstr "میلیمەتر"
+
+msgid "Minimize"
+msgstr "بچووککردنەوە"
+
+msgid "Minimum"
+msgstr "کەمترین"
+
+msgid "Mirror"
+msgstr "ئاوێنە"
+
+msgid "Missing"
+msgstr "ونبوو"
+
+msgid "Mobile"
+msgstr "مۆبایل"
+
+msgid "Mode"
+msgstr "دۆخ"
+
+msgid "Mode:"
+msgstr "دۆخ:"
+
+msgid "Model"
+msgstr "مۆدێل"
+
+msgid "Models"
+msgstr "مۆدێلەکان"
+
+msgid "Modern"
+msgstr "مۆدێرن"
+
+msgid "Modified"
+msgstr "دەستکاریکراو"
+
+msgid "Modify"
+msgstr "دەستکاریکردن"
+
+msgid "Monitor RGB"
+msgstr "RGBی شاشە"
+
+msgid "Mono"
+msgstr "تاکڕەنگ"
+
+msgid "Monochrome"
+msgstr "یەکڕەنگ"
+
+msgid "More"
+msgstr "زیاتر"
+
+msgid "Mosaic"
+msgstr "مۆزایک"
+
+msgid "Mosaic Tiles"
+msgstr "کاشییەکانی مۆزایک"
+
+msgid "Motion"
+msgstr "جووڵە"
+
+msgid "Move"
+msgstr "جووڵاندن"
+
+msgid "Move Down"
+msgstr "بۆ خوارەوە بجووڵێنە"
+
+msgid "Move Panel"
+msgstr "پانێڵ بجووڵێنە"
+
+msgid "Move Up"
+msgstr "بۆ سەرەوە بجووڵێنە"
+
+msgid "Multiply"
+msgstr "لێکدان"
+
+msgid "Name"
+msgstr "ناو"
+
+msgid "Name (A–Z)"
+msgstr "ناو (A–Z)"
+
+msgid "Name:"
+msgstr "ناو:"
+
+msgid "Navigation"
+msgstr "گەڕان"
+
+msgid "Navigator"
+msgstr "گەڕێنەر"
+
+msgid "Neon Glow"
+msgstr "درەوشانەوەی نیۆن"
+
+msgid "Never"
+msgstr "هەرگیز"
+
+msgid "New"
+msgstr "نوێ"
+
+msgid "New Document"
+msgstr "بەڵگەنامەی نوێ"
+
+msgid "New document"
+msgstr "بەڵگەنامەی نوێ"
+
+msgid "New from Template"
+msgstr "نوێ لە قاڵبەوە"
+
+msgid "New Group"
+msgstr "کۆمەڵەی نوێ"
+
+msgid "New Guide"
+msgstr "ڕێنمایی نوێ"
+
+msgid "New Layer"
+msgstr "چینی نوێ"
+
+msgid "New Layer…"
+msgstr "چینی نوێ…"
+
+msgid "New Style…"
+msgstr "شێوازی نوێ…"
+
+msgid "New Swatch…"
+msgstr "نموونە ڕەنگی نوێ…"
+
+msgid "New Window"
+msgstr "پەنجەرەی نوێ"
+
+msgid "New Workspace"
+msgstr "شوێنی کاری نوێ"
+
+msgid "New Workspace…"
+msgstr "شوێنی کاری نوێ…"
+
+msgid "New…"
+msgstr "نوێ…"
+
+msgid "Next"
+msgstr "داهاتوو"
+
+msgid "Next Appearance Mode"
+msgstr "دۆخی دیمەنی داهاتوو"
+
+msgid "Next Change"
+msgstr "گۆڕانکاری داهاتوو"
+
+msgid "Next Page"
+msgstr "پەڕەی داهاتوو"
+
+msgid "Next page"
+msgstr "پەڕەی داهاتوو"
+
+msgid "No"
+msgstr "نەخێر"
+
+msgid "No Color"
+msgstr "بێ ڕەنگ"
+
+msgid "No Dither"
+msgstr "بێ دیزەر"
+
+msgid "No Document"
+msgstr "بێ بەڵگەنامە"
+
+msgid "No document"
+msgstr "بێ بەڵگەنامە"
+
+msgid "No document open"
+msgstr "هیچ بەڵگەنامەیەک کراوە نییە"
+
+msgid "No limit"
+msgstr "بێ سنوور"
+
+msgid "No matches."
+msgstr "هیچ گونجانێک نییە."
+
+msgid "No matching commands"
+msgstr "هیچ فەرمانێکی گونجاو نییە"
+
+msgid "No recent files"
+msgstr "هیچ فایلی دوایی نییە"
+
+msgid "No results"
+msgstr "هیچ ئەنجامێک نییە"
+
+msgid "No Selection"
+msgstr "بێ هەڵبژاردە"
+
+msgid "No selection"
+msgstr "بێ هەڵبژاردە"
+
+msgid "Noise"
+msgstr "نۆیز"
+
+msgid "Nonbreaking Space"
+msgstr "بۆشایی نەشکاو"
+
+msgid "None"
+msgstr "هیچ"
+
+msgid "Normal"
+msgstr "ئاسایی"
+
+msgid "Not available"
+msgstr "بەردەست نییە"
+
+msgid "NTSC Colors"
+msgstr "ڕەنگەکانی NTSC"
+
+msgid "Number"
+msgstr "ژمارە"
+
+msgid "Object"
+msgstr "شت"
+
+msgid "Octagon"
+msgstr "هەشتگۆشە"
+
+msgid "Odd Fields"
+msgstr "خانە تاکەکان"
+
+msgid "Odd pages only"
+msgstr "تەنها پەڕە تاکەکان"
+
+msgid "Off"
+msgstr "کوژاو"
+
+msgid "Offline"
+msgstr "دەرەوەی هێڵ"
+
+msgid "Offset"
+msgstr "لادان"
+
+msgid "Offset:"
+msgstr "لادان:"
+
+msgid "OK"
+msgstr "باشە"
+
+msgid "Omit"
+msgstr "پەڕاندن"
+
+msgid "On"
+msgstr "هەڵکراو"
+
+msgid "Only Web Colors"
+msgstr "تەنها ڕەنگەکانی وێب"
+
+msgid "Opacity"
+msgstr "ناڕوونی"
+
+msgid "Opacity:"
+msgstr "ناڕوونی:"
+
+msgid "Open"
+msgstr "کردنەوە"
+
+msgid "Open link"
+msgstr "بەستەر بکەرەوە"
+
+msgid "Open Recent"
+msgstr "دواییەکان بکەرەوە"
+
+msgid "OpenType"
+msgstr "OpenType"
+
+msgid "Open…"
+msgstr "کردنەوە…"
+
+msgid "Optimized"
+msgstr "باشترکراو"
+
+msgid "Options"
+msgstr "هەڵبژاردەکان"
+
+msgid "Options…"
+msgstr "هەڵبژاردەکان…"
+
+msgid "Orange"
+msgstr "پرتەقاڵی"
+
+msgid "Ordinals"
+msgstr "ڕیزەکییەکان"
+
+msgid "Orientation"
+msgstr "ئاراستە"
+
+msgid "Orientation:"
+msgstr "ئاراستە:"
+
+msgid "Original"
+msgstr "ڕەسەن"
+
+msgid "Other"
+msgstr "تر"
+
+msgid "Outer Glow…"
+msgstr "درەوشانەوەی دەرەوە…"
+
+msgid "Outline"
+msgstr "هێڵکاری"
+
+msgid "Output"
+msgstr "دەرئەنجام"
+
+msgid "Output:"
+msgstr "دەرئەنجام:"
+
+msgid "Outside"
+msgstr "دەرەوە"
+
+msgid "Oval"
+msgstr "خڕۆکە"
+
+msgid "Overlap:"
+msgstr "سەروەری:"
+
+msgid "Overlay"
+msgstr "سەروەر"
+
+msgid "Package…"
+msgstr "پاکێج…"
+
+msgid "Page"
+msgstr "پەڕە"
+
+msgid "Page {page} of {pages}"
+msgstr "پەڕەی {page} لە {pages}"
+
+msgid "Pages"
+msgstr "پەڕەکان"
+
+msgid "Painting"
+msgstr "وێنەکێشان"
+
+msgid "Panel"
+msgstr "پانێڵ"
+
+msgid "Panel menu"
+msgstr "پێڕستی پانێڵ"
+
+msgid "Panel Options…"
+msgstr "هەڵبژاردەکانی پانێڵ…"
+
+msgid "Panels"
+msgstr "پانێڵەکان"
+
+msgid "Paper"
+msgstr "کاغەز"
+
+msgid "Paragraph"
+msgstr "پاراگراف"
+
+msgid "Paragraph Styles"
+msgstr "شێوازەکانی پاراگراف"
+
+msgid "Password"
+msgstr "وشەی نهێنی"
+
+msgid "Paste"
+msgstr "لکاندن"
+
+msgid "Paste Special"
+msgstr "لکاندنی تایبەت"
+
+msgid "Patchwork"
+msgstr "پارچەکاری"
+
+msgid "Path"
+msgstr "ڕێڕەو"
+
+msgid "Path:"
+msgstr "ڕێڕەو:"
+
+msgid "Paths"
+msgstr "ڕێڕەوەکان"
+
+msgid "Pattern"
+msgstr "شێواز"
+
+msgid "Pattern Type"
+msgstr "جۆری شێواز"
+
+msgid "Pause"
+msgstr "وەستان"
+
+msgid "Pen"
+msgstr "قەڵەم"
+
+msgid "Pen Tool"
+msgstr "ئامرازی قەڵەم"
+
+msgid "Pencil"
+msgstr "پێنسڵ"
+
+msgid "Pencil Tool"
+msgstr "ئامرازی پێنسڵ"
+
+msgid "Pentagon"
+msgstr "پێنجگۆشە"
+
+msgid "Percent"
+msgstr "لەسەدا"
+
+msgid "Percentage"
+msgstr "ڕێژەی لەسەدا"
+
+msgid "Performance"
+msgstr "کارایی"
+
+msgid "Perimeter"
+msgstr "دەورە"
+
+msgid "Perspective"
+msgstr "دیدگا"
+
+msgid "Photo"
+msgstr "وێنە"
+
+msgid "Photocopy"
+msgstr "فۆتۆکۆپی"
+
+msgid "Picas"
+msgstr "پیکا"
+
+msgid "Pin Light"
+msgstr "ڕووناکی سنجاق"
+
+msgid "Pink"
+msgstr "پەمەیی"
+
+msgid "Pixel"
+msgstr "پیکسڵ"
+
+msgid "Pixelate"
+msgstr "پیکسڵکردن"
+
+msgid "Pixels"
+msgstr "پیکسڵەکان"
+
+msgid "Play"
+msgstr "کارپێکردن"
+
+msgid "Plug-ins"
+msgstr "پێوەکراوەکان"
+
+msgid "Point"
+msgstr "خاڵ"
+
+msgid "Pointillize"
+msgstr "خاڵخاڵکردن"
+
+msgid "Pointillize…"
+msgstr "خاڵخاڵکردن…"
+
+msgid "Points"
+msgstr "خاڵەکان"
+
+msgid "Polygon"
+msgstr "فرەگۆشە"
+
+msgid "Polygon Tool"
+msgstr "ئامرازی فرەگۆشە"
+
+msgid "Polyline"
+msgstr "هێڵی فرەخاڵ"
+
+msgid "Portrait"
+msgstr "ستوونی"
+
+msgid "Portuguese"
+msgstr "پورتوگالی"
+
+msgid "Position"
+msgstr "شوێن"
+
+msgid "Position:"
+msgstr "شوێن:"
+
+msgid "Postcard"
+msgstr "پۆستکارد"
+
+msgid "Poster"
+msgstr "پۆستەر"
+
+msgid "Poster Edges"
+msgstr "لێوارەکانی پۆستەر"
+
+msgid "Posterization"
+msgstr "پۆستەرکردن"
+
+msgid "Posterize"
+msgstr "پۆستەرکردن"
+
+msgid "Preferences"
+msgstr "هەڵبژاردەکان"
+
+msgid "Preferences…"
+msgstr "هەڵبژاردەکان…"
+
+msgid "Prefix"
+msgstr "پێشگر"
+
+msgid "Preserve"
+msgstr "پاراستن"
+
+msgid "Preserve Luminosity"
+msgstr "ڕووناکی بپارێزە"
+
+msgid "Preset"
+msgstr "ڕێکخستنی ئامادە"
+
+msgid "Preset Manager"
+msgstr "بەڕێوەبەری ڕێکخستنە ئامادەکان"
+
+msgid "Preset:"
+msgstr "ڕێکخستنی ئامادە:"
+
+msgid "Presets"
+msgstr "ڕێکخستنە ئامادەکان"
+
+msgid "Presets:"
+msgstr "ڕێکخستنە ئامادەکان:"
+
+msgid "Press keys…"
+msgstr "کلیلەکان دابگرە…"
+
+msgid "Pressure"
+msgstr "پەستان"
+
+msgid "Preview"
+msgstr "پێشبینین"
+
+msgid "Previous"
+msgstr "پێشوو"
+
+msgid "Previous Change"
+msgstr "گۆڕانکاری پێشوو"
+
+msgid "Previous Page"
+msgstr "پەڕەی پێشوو"
+
+msgid "Previous page"
+msgstr "پەڕەی پێشوو"
+
+msgid "Print"
+msgstr "چاپکردن"
+
+msgid "Printer"
+msgstr "چاپکەر"
+
+msgid "Printer:"
+msgstr "چاپکەر:"
+
+msgid "Printing"
+msgstr "چاپکردن"
+
+msgid "Print…"
+msgstr "چاپکردن…"
+
+msgid "Profile"
+msgstr "پرۆفایل"
+
+msgid "Progressive"
+msgstr "بەرەکەوتوو"
+
+msgid "Proof Setup"
+msgstr "ڕێکخستنی پشکنین"
+
+msgid "Properties"
+msgstr "تایبەتمەندییەکان"
+
+msgid "Protect"
+msgstr "پاراستن"
+
+msgid "PRs"
+msgstr "PRەکان"
+
+msgid "Public Domain"
+msgstr "گشتی"
+
+msgid "Punctuation"
+msgstr "خاڵبەندی"
+
+msgid "Purple"
+msgstr "مۆر"
+
+msgid "Pyramid"
+msgstr "هەرەم"
+
+msgid "Quality"
+msgstr "کوالیتی"
+
+msgid "Quick Actions"
+msgstr "کردارە خێراکان"
+
+msgid "Radial"
+msgstr "تیشکی"
+
+msgid "Radial Blur"
+msgstr "لێڵکردنی تیشکی"
+
+msgid "Radial Blur…"
+msgstr "لێڵکردنی تیشکی…"
+
+msgid "Radial Gradient"
+msgstr "ڕەنگگۆڕینی تیشکی"
+
+msgid "Radius"
+msgstr "نیوەتیرە"
+
+msgid "Radius:"
+msgstr "نیوەتیرە:"
+
+msgid "Random"
+msgstr "هەڕەمەکی"
+
+msgid "Range"
+msgstr "مەودا"
+
+msgid "Range:"
+msgstr "مەودا:"
+
+msgid "Rasterize"
+msgstr "ڕاستەرکردن"
+
+msgid "Ratio"
+msgstr "ڕێژە"
+
+msgid "Rays"
+msgstr "تیشکەکان"
+
+msgid "Ready"
+msgstr "ئامادە"
+
+msgid "Real name"
+msgstr "ناوی ڕاستەقینە"
+
+msgid "Recent"
+msgstr "دواییەکان"
+
+msgid "Recent Colors"
+msgstr "ڕەنگە دواییەکان"
+
+msgid "Recent Files"
+msgstr "فایلە دواییەکان"
+
+msgid "Recover"
+msgstr "گەڕاندنەوە"
+
+msgid "Rectangle"
+msgstr "لاکێشە"
+
+msgid "Rectangle Tool"
+msgstr "ئامرازی لاکێشە"
+
+msgid "Rectangular"
+msgstr "لاکێشەیی"
+
+msgid "Red"
+msgstr "سوور"
+
+msgid "Redo"
+msgstr "دووبارەکردنەوە"
+
+msgid "Reduce Noise"
+msgstr "نۆیز کەم بکەرەوە"
+
+msgid "Refine"
+msgstr "وردکردنەوە"
+
+msgid "Reflected"
+msgstr "ڕەنگدانەوە"
+
+msgid "Refresh"
+msgstr "نوێکردنەوە"
+
+msgid "Regular"
+msgstr "ئاسایی"
+
+msgid "Relative"
+msgstr "نسبی"
+
+msgid "Relative Colorimetric"
+msgstr "ڕەنگپێوەری نسبی"
+
+msgid "Relaxed"
+msgstr "ئارام"
+
+msgid "Relief"
+msgstr "نەخش"
+
+msgid "Reload"
+msgstr "دووبارە بارکردن"
+
+msgid "Remove"
+msgstr "لابردن"
+
+msgid "Remove Background"
+msgstr "پاشبنەما لابدە"
+
+msgid "Remove from favorites"
+msgstr "لە دڵخوازەکان لابدە"
+
+msgid "Rename"
+msgstr "ناوگۆڕین"
+
+msgid "Rename Group…"
+msgstr "ناوی کۆمەڵە بگۆڕە…"
+
+msgid "Rename Style"
+msgstr "ناوی شێواز بگۆڕە"
+
+msgid "Rename…"
+msgstr "ناوگۆڕین…"
+
+msgid "Repeat"
+msgstr "دووبارەکردنەوە"
+
+msgid "Replace"
+msgstr "جێگرتنەوە"
+
+msgid "Replace:"
+msgstr "جێگرتنەوە:"
+
+msgid "Reply"
+msgstr "وەڵام"
+
+msgid "Report"
+msgstr "ڕاپۆرت"
+
+msgid "Report an Issue…"
+msgstr "کێشەیەک ڕاپۆرت بکە…"
+
+msgid "Reselect"
+msgstr "دووبارە هەڵبژاردن"
+
+msgid "Reset"
+msgstr "ڕێکخستنەوە"
+
+msgid "Reset Preferences"
+msgstr "هەڵبژاردەکان ڕێکبخرێتەوە"
+
+msgid "Reset…"
+msgstr "ڕێکخستنەوە…"
+
+msgid "Resize panel window"
+msgstr "قەبارەی پەنجەرەی پانێڵ بگۆڕە"
+
+msgid "Resize panels"
+msgstr "قەبارەی پانێڵەکان بگۆڕە"
+
+msgid "Resolution"
+msgstr "ڕوونی"
+
+msgid "Resolution:"
+msgstr "ڕوونی:"
+
+msgid "Restore"
+msgstr "گەڕاندنەوە"
+
+msgid "Result"
+msgstr "ئەنجام"
+
+msgid "Resume"
+msgstr "بەردەوامبوون"
+
+msgid "Reveal in Finder"
+msgstr "لە Finder پیشانی بدە"
+
+msgid "Reverse"
+msgstr "پێچەوانەکردن"
+
+msgid "Reverse the order"
+msgstr "ڕیزبەندی پێچەوانە بکە"
+
+msgid "Revert"
+msgstr "گەڕاندنەوە"
+
+msgid "Review"
+msgstr "پێداچوونەوە"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "RGB Color"
+msgstr "ڕەنگی RGB"
+
+msgid "RGB:"
+msgstr "RGB:"
+
+msgid "Right"
+msgstr "ڕاست"
+
+msgid "Right Diagonal"
+msgstr "لاری ڕاست"
+
+msgid "Right:"
+msgstr "ڕاست:"
+
+msgid "Rotate"
+msgstr "سووڕاندنەوە"
+
+msgid "Rotate:"
+msgstr "سووڕاندنەوە:"
+
+msgid "Rotation"
+msgstr "سووڕانەوە"
+
+msgid "Rotation:"
+msgstr "سووڕانەوە:"
+
+msgid "Rounded Rectangle"
+msgstr "لاکێشەی خڕکراوە"
+
+msgid "Roundness"
+msgstr "خڕی"
+
+msgid "Roundness:"
+msgstr "خڕی:"
+
+msgid "Rows"
+msgstr "ڕیزەکان"
+
+msgid "Ruler"
+msgstr "ڕاڵەر"
+
+msgid "Rulers"
+msgstr "ڕاڵەرەکان"
+
+msgid "Rulers & Grids"
+msgstr "ڕاڵەرەکان و تۆڕەکان"
+
+msgid "Russian"
+msgstr "ڕووسی"
+
+msgid "Sample Size"
+msgstr "قەبارەی نموونە"
+
+msgid "Sandstone"
+msgstr "بەردی لمی"
+
+msgid "Saturation"
+msgstr "تێری"
+
+msgid "Save"
+msgstr "پاشەکەوتکردن"
+
+msgid "Save a Copy"
+msgstr "کۆپییەک پاشەکەوت بکە"
+
+msgid "Save a Copy…"
+msgstr "کۆپییەک پاشەکەوت بکە…"
+
+msgid "Save As"
+msgstr "پاشەکەوت بکە وەک"
+
+msgid "Save as PDF"
+msgstr "وەک PDF پاشەکەوت بکە"
+
+msgid "Save as Template"
+msgstr "وەک قاڵب پاشەکەوت بکە"
+
+msgid "Save as Template…"
+msgstr "وەک قاڵب پاشەکەوت بکە…"
+
+msgid "Save As…"
+msgstr "پاشەکەوت بکە وەک…"
+
+msgid "Save Preset…"
+msgstr "ڕێکخستنی ئامادە پاشەکەوت بکە…"
+
+msgid "Save Selection"
+msgstr "هەڵبژاردە پاشەکەوت بکە"
+
+msgid "Save Selection…"
+msgstr "هەڵبژاردە پاشەکەوت بکە…"
+
+msgid "Saved"
+msgstr "پاشەکەوتکرا"
+
+msgid "Save…"
+msgstr "پاشەکەوتکردن…"
+
+msgid "Scale"
+msgstr "پێوەر"
+
+msgid "Scale:"
+msgstr "پێوەر:"
+
+msgid "Scaling"
+msgstr "پێوەرکردن"
+
+msgid "Scratch Disks"
+msgstr "دیسکەکانی کاتی"
+
+msgid "Scratch Disks…"
+msgstr "دیسکەکانی کاتی…"
+
+msgid "Screen"
+msgstr "شاشە"
+
+msgid "Screen Mode"
+msgstr "دۆخی شاشە"
+
+msgid "Scripts"
+msgstr "سکریپتەکان"
+
+msgid "Search"
+msgstr "گەڕان"
+
+msgid "Security"
+msgstr "ئاسایش"
+
+msgid "Segments"
+msgstr "پارچەکان"
+
+msgid "Select"
+msgstr "هەڵبژاردن"
+
+msgid "Select All"
+msgstr "هەموو هەڵبژێرە"
+
+msgid "Select Objects"
+msgstr "شتەکان هەڵبژێرە"
+
+msgid "Select:"
+msgstr "هەڵبژاردن:"
+
+msgid "Selected pages"
+msgstr "پەڕە هەڵبژێردراوەکان"
+
+msgid "Selection"
+msgstr "هەڵبژاردە"
+
+msgid "Selection Tool"
+msgstr "ئامرازی هەڵبژاردن"
+
+msgid "Selective"
+msgstr "هەڵبژێردراو"
+
+msgid "Send Backward"
+msgstr "بۆ دواوە بنێرە"
+
+msgid "Send to Back"
+msgstr "بینێرە دواوە"
+
+msgid "Sensitivity"
+msgstr "هەستیاری"
+
+msgid "Sent to {printer}"
+msgstr "نێردرا بۆ {printer}"
+
+msgid "Services"
+msgstr "خزمەتگوزارییەکان"
+
+msgid "Set"
+msgstr "دانان"
+
+msgid "Set as Default"
+msgstr "وەک بنەڕەت دابنێ"
+
+msgid "Set:"
+msgstr "دانان:"
+
+msgid "Settings"
+msgstr "ڕێکخستنەکان"
+
+msgid "Settings:"
+msgstr "ڕێکخستنەکان:"
+
+msgid "Settings…"
+msgstr "ڕێکخستنەکان…"
+
+msgid "Shadow"
+msgstr "سێبەر"
+
+msgid "Shadows"
+msgstr "سێبەرەکان"
+
+msgid "Shape"
+msgstr "شێوە"
+
+msgid "Shape Effects"
+msgstr "کاریگەرییەکانی شێوە"
+
+msgid "Shape:"
+msgstr "شێوە:"
+
+msgid "Shapes"
+msgstr "شێوەکان"
+
+msgid "Share"
+msgstr "هاوبەشکردن"
+
+msgid "Sharpen"
+msgstr "تیژکردن"
+
+msgid "Sharpness"
+msgstr "تیژی"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Short Lines"
+msgstr "هێڵە کورتەکان"
+
+msgid "Short Strokes"
+msgstr "هێڵە کورتەکان"
+
+msgid "Shortcut"
+msgstr "کورتەڕێ"
+
+msgid "Shortcuts"
+msgstr "کورتەڕێکان"
+
+msgid "Show"
+msgstr "پیشاندان"
+
+msgid "Show All"
+msgstr "هەموو پیشان بدە"
+
+msgid "Show Grid"
+msgstr "تۆڕ پیشان بدە"
+
+msgid "Show Guides"
+msgstr "ڕێنماییەکان پیشان بدە"
+
+msgid "Show in Folder"
+msgstr "لە بوخچەدا پیشانی بدە"
+
+msgid "Show Mask"
+msgstr "ماسک پیشان بدە"
+
+msgid "Show Mesh"
+msgstr "تۆڕ پیشان بدە"
+
+msgid "Show Rulers"
+msgstr "ڕاڵەرەکان پیشان بدە"
+
+msgid "Show rulers"
+msgstr "ڕاڵەرەکان پیشان بدە"
+
+msgid "Show Tool Tips"
+msgstr "ئامۆژگارییەکانی ئامراز پیشان بدە"
+
+msgid "Show:"
+msgstr "پیشاندان:"
+
+msgid "Sides:"
+msgstr "لایەکان:"
+
+msgid "Simplify"
+msgstr "سادەکردن"
+
+msgid "Size"
+msgstr "قەبارە"
+
+msgid "Size:"
+msgstr "قەبارە:"
+
+msgid "Sketch"
+msgstr "سکێچ"
+
+msgid "Skew"
+msgstr "لارکردن"
+
+msgid "Slice"
+msgstr "پارچە"
+
+msgid "Slice Options"
+msgstr "هەڵبژاردەکانی پارچە"
+
+msgid "Slice Options…"
+msgstr "هەڵبژاردەکانی پارچە…"
+
+msgid "Slice Tool"
+msgstr "ئامرازی پارچە"
+
+msgid "Slices"
+msgstr "پارچەکان"
+
+msgid "Small"
+msgstr "بچووک"
+
+msgid "Small Caps"
+msgstr "پیتی گەورەی بچووک"
+
+msgid "Smart Blur"
+msgstr "لێڵکردنی زیرەک"
+
+msgid "Smart Blur…"
+msgstr "لێڵکردنی زیرەک…"
+
+msgid "Smart Guides"
+msgstr "ڕێنماییە زیرەکەکان"
+
+msgid "Smart quotes"
+msgstr "نیشانەی وتەی زیرەک"
+
+msgid "Smoothness"
+msgstr "نەرمی"
+
+msgid "Snap to Grid"
+msgstr "لکاندن بە تۆڕ"
+
+msgid "Soft"
+msgstr "نەرم"
+
+msgid "Soft Light"
+msgstr "ڕووناکی نەرم"
+
+msgid "Soften"
+msgstr "نەرمکردن"
+
+msgid "Softness"
+msgstr "نەرمی"
+
+msgid "Solarize"
+msgstr "خۆرکردن"
+
+msgid "Sort"
+msgstr "ڕیزکردن"
+
+msgid "Sort by"
+msgstr "ڕیزکردن بەپێی"
+
+msgid "Source"
+msgstr "سەرچاوە"
+
+msgid "Source code on GitHub"
+msgstr "کۆدی سەرچاوە لە GitHub"
+
+msgid "Spaces"
+msgstr "بۆشاییەکان"
+
+msgid "Spacing"
+msgstr "بۆشایی"
+
+msgid "Spacing:"
+msgstr "بۆشایی:"
+
+msgid "Spanish"
+msgstr "ئیسپانی"
+
+msgid "Spatter"
+msgstr "پژاندن"
+
+msgid "Special"
+msgstr "تایبەت"
+
+msgid "Speckle"
+msgstr "خاڵخاڵ"
+
+msgid "Speed"
+msgstr "خێرایی"
+
+msgid "Spelling"
+msgstr "ڕێنووس"
+
+msgid "Spherize"
+msgstr "گۆلکردن"
+
+msgid "Split"
+msgstr "دابەشکردن"
+
+msgid "Spot Color"
+msgstr "ڕەنگی تایبەت"
+
+msgid "Spray Radius"
+msgstr "نیوەتیرەی پژاندن"
+
+msgid "Square"
+msgstr "چوارگۆشە"
+
+msgid "Square Size"
+msgstr "قەبارەی چوارگۆشە"
+
+msgid "sRGB IEC61966-2.1"
+msgstr "sRGB IEC61966-2.1"
+
+msgid "Stacked"
+msgstr "سەر یەک"
+
+msgid "Stained Glass"
+msgstr "شووشەی ڕەنگاوڕەنگ"
+
+msgid "Stamp"
+msgstr "مۆر"
+
+msgid "Standard"
+msgstr "ستاندارد"
+
+msgid "Standard Ligatures"
+msgstr "لیکاتورە ستانداردەکان"
+
+msgid "Star"
+msgstr "ئەستێرە"
+
+msgid "Start at:"
+msgstr "دەست پێبکە لە:"
+
+msgid "Statistics"
+msgstr "ئامارەکان"
+
+msgid "Status"
+msgstr "دۆخ"
+
+msgid "Status Bar"
+msgstr "شریتی دۆخ"
+
+msgid "Stippled"
+msgstr "خاڵخاڵی"
+
+msgid "Stop"
+msgstr "وەستان"
+
+msgid "Strength"
+msgstr "هێز"
+
+msgid "Stretch"
+msgstr "کشاندن"
+
+msgid "Strikethrough"
+msgstr "خەتکێشان"
+
+msgid "Stroke"
+msgstr "هێڵ"
+
+msgid "Stroke Color"
+msgstr "ڕەنگی هێڵ"
+
+msgid "Stroke Length"
+msgstr "درێژی هێڵ"
+
+msgid "Stroke Options"
+msgstr "هەڵبژاردەکانی هێڵ"
+
+msgid "Stroke:"
+msgstr "هێڵ:"
+
+msgid "Studio"
+msgstr "ستۆدیۆ"
+
+msgid "Style"
+msgstr "شێواز"
+
+msgid "Style:"
+msgstr "شێواز:"
+
+msgid "Styles"
+msgstr "شێوازەکان"
+
+msgid "Stylize"
+msgstr "شێوازکردن"
+
+msgid "Subdivisions"
+msgstr "ژێربەشەکان"
+
+msgid "Subject"
+msgstr "بابەت"
+
+msgid "Subscript"
+msgstr "ژێرنووس"
+
+msgid "Subset"
+msgstr "ژێرکۆمەڵە"
+
+msgid "Subtitle"
+msgstr "ژێرناونیشان"
+
+msgid "Subtract"
+msgstr "کەمکردنەوە"
+
+msgid "Sumi-e"
+msgstr "سومێ-ئێ"
+
+msgid "Summary"
+msgstr "کورتە"
+
+msgid "Superscript"
+msgstr "سەرنووس"
+
+msgid "Swatches"
+msgstr "نموونە ڕەنگەکان"
+
+msgid "Symbol"
+msgstr "هێما"
+
+msgid "Symbols"
+msgstr "هێماکان"
+
+msgid "Sync with system"
+msgstr "هاوکاتکردن لەگەڵ سیستەم"
+
+msgid "System"
+msgstr "سیستەم"
+
+msgid "Tab"
+msgstr "تاب"
+
+msgid "Table"
+msgstr "خشتە"
+
+msgid "Table style"
+msgstr "شێوازی خشتە"
+
+msgid "Tables"
+msgstr "خشتەکان"
+
+msgid "Tabloid"
+msgstr "Tabloid"
+
+msgid "Tabs"
+msgstr "تابەکان"
+
+msgid "Taper"
+msgstr "تەنککردنەوە"
+
+msgid "Target"
+msgstr "ئامانج"
+
+msgid "Target:"
+msgstr "ئامانج:"
+
+msgid "Temperature"
+msgstr "پلەی گەرمی"
+
+msgid "Templates"
+msgstr "قاڵبەکان"
+
+msgid "Text"
+msgstr "دەق"
+
+msgid "Text color"
+msgstr "ڕەنگی دەق"
+
+msgid "Text:"
+msgstr "دەق:"
+
+msgid "Texture"
+msgstr "بافت"
+
+msgid "The passwords don't match."
+msgstr "وشە نهێنییەکان یەک ناگرنەوە."
+
+msgid "Theme"
+msgstr "ڕووکار"
+
+msgid "Thickness"
+msgstr "ئەستووری"
+
+msgid "This document has no bookmarks."
+msgstr "ئەم بەڵگەنامەیە هیچ نیشانەیەکی نییە."
+
+msgid "Threshold"
+msgstr "سنوور"
+
+msgid "Thumbnails"
+msgstr "وێنۆچکەکان"
+
+msgid "Tile"
+msgstr "کاشی"
+
+msgid "Tile Size"
+msgstr "قەبارەی کاشی"
+
+msgid "Tilt"
+msgstr "لارکردن"
+
+msgid "Time"
+msgstr "کات"
+
+msgid "Timecode"
+msgstr "کۆدی کات"
+
+msgid "Timeline"
+msgstr "هێڵی کات"
+
+msgid "Tint"
+msgstr "کاڵی ڕەنگ"
+
+msgid "Tint Color"
+msgstr "ڕەنگی کاڵ"
+
+msgid "Title"
+msgstr "ناونیشان"
+
+msgid "To"
+msgstr "بۆ"
+
+msgid "Tolerance"
+msgstr "تۆلێرانس"
+
+msgid "Tolerance:"
+msgstr "تۆلێرانس:"
+
+msgid "Tool"
+msgstr "ئامراز"
+
+msgid "Toolbars"
+msgstr "شریتەکانی ئامراز"
+
+msgid "Tools"
+msgstr "ئامرازەکان"
+
+msgid "Top"
+msgstr "سەرەوە"
+
+msgid "Top Left"
+msgstr "سەرەوەی چەپ"
+
+msgid "Top Right"
+msgstr "سەرەوەی ڕاست"
+
+msgid "Top:"
+msgstr "سەرەوە:"
+
+msgid "Total"
+msgstr "کۆ"
+
+msgid "Total:"
+msgstr "کۆ:"
+
+msgid "Tracking"
+msgstr "بۆشایی پیت"
+
+msgid "Transform"
+msgstr "گۆڕین"
+
+msgid "Translate"
+msgstr "وەرگێڕان"
+
+msgid "Transparency"
+msgstr "شەفافیەت"
+
+msgid "Transparent"
+msgstr "شەفاف"
+
+msgid "Trap…"
+msgstr "تڕاپ…"
+
+msgid "Triangle"
+msgstr "سێگۆشە"
+
+msgid "Turbulent"
+msgstr "شێواو"
+
+msgid "Twirl"
+msgstr "سووڕان"
+
+msgid "Twist"
+msgstr "پێچان"
+
+msgid "Type"
+msgstr "جۆر"
+
+msgid "Type Tool"
+msgstr "ئامرازی دەق"
+
+msgid "Type:"
+msgstr "جۆر:"
+
+msgid "Typewriter"
+msgstr "ئامرازی نووسین"
+
+msgid "Type…"
+msgstr "جۆر…"
+
+msgid "Typing"
+msgstr "نووسین"
+
+msgid "Underline"
+msgstr "ژێرهێڵ"
+
+msgid "Undo"
+msgstr "پاشگەزبوونەوە"
+
+msgid "Undo {action}"
+msgstr "پاشگەزبوونەوە {action}"
+
+msgid "Ungroup"
+msgstr "هەڵوەشاندنەوەی کۆمەڵە"
+
+msgid "Uniform"
+msgstr "یەکسان"
+
+msgid "Union"
+msgstr "یەکگرتن"
+
+msgid "Units"
+msgstr "یەکەکان"
+
+msgid "Unknown"
+msgstr "نەزانراو"
+
+msgid "Unlock"
+msgstr "کردنەوەی قفڵ"
+
+msgid "Unsaved changes"
+msgstr "گۆڕانکارییە پاشەکەوتنەکراوەکان"
+
+msgid "Unsharp Mask"
+msgstr "ماسکی ناتیژ"
+
+msgid "Untitled"
+msgstr "بێ ناونیشان"
+
+msgid "Up"
+msgstr "سەرەوە"
+
+msgid "Update"
+msgstr "نوێکردنەوە"
+
+msgid "Updates"
+msgstr "نوێکردنەوەکان"
+
+msgid "UPPERCASE"
+msgstr "پیتی گەورە"
+
+msgid "Use Default"
+msgstr "بنەڕەت بەکاربهێنە"
+
+msgid "User"
+msgstr "بەکارهێنەر"
+
+msgid "Username"
+msgstr "ناوی بەکارهێنەر"
+
+msgid "Value"
+msgstr "نرخ"
+
+msgid "Value:"
+msgstr "نرخ:"
+
+msgid "Variables"
+msgstr "گۆڕاوەکان"
+
+msgid "Version"
+msgstr "وەشان"
+
+msgid "Version {version}"
+msgstr "وەشانی {version}"
+
+msgid "Vertical"
+msgstr "ستوونی"
+
+msgid "Vertical Alignment"
+msgstr "هاوتەریبکردنی ستوونی"
+
+msgid "Vertical Type Tool"
+msgstr "ئامرازی دەقی ستوونی"
+
+msgid "Vertically"
+msgstr "بە ستوونی"
+
+msgid "Very High"
+msgstr "زۆر بەرز"
+
+msgid "Vibrance"
+msgstr "زیندەیی"
+
+msgid "Video"
+msgstr "ڤیدیۆ"
+
+msgid "View"
+msgstr "بینین"
+
+msgid "Violet"
+msgstr "مۆرڤ"
+
+msgid "Visibility"
+msgstr "بینراوی"
+
+msgid "Vivid Light"
+msgstr "ڕووناکی زیندوو"
+
+msgid "Voice"
+msgstr "دەنگ"
+
+msgid "W:"
+msgstr "پ:"
+
+msgid "Warning"
+msgstr "ئاگادارکردنەوە"
+
+msgid "Warnings"
+msgstr "ئاگادارکردنەوەکان"
+
+msgid "Warp"
+msgstr "خوارکردن"
+
+msgid "Watermark"
+msgstr "نیشانەی ئاوی"
+
+msgid "Wave"
+msgstr "شەپۆل"
+
+msgid "Wave…"
+msgstr "شەپۆل…"
+
+msgid "Web"
+msgstr "وێب"
+
+msgid "Website"
+msgstr "ماڵپەڕ"
+
+msgid "Weight"
+msgstr "کێش"
+
+msgid "Wet"
+msgstr "تەڕ"
+
+msgid "White"
+msgstr "سپی"
+
+msgid "White Intensity"
+msgstr "توندی سپی"
+
+msgid "White Is High"
+msgstr "سپی بەرزە"
+
+msgid "Whites"
+msgstr "سپییەکان"
+
+msgid "Width"
+msgstr "پانی"
+
+msgid "Width and Height"
+msgstr "پانی و بەرزی"
+
+msgid "Width:"
+msgstr "پانی:"
+
+msgid "Window"
+msgstr "پەنجەرە"
+
+msgid "Windows"
+msgstr "پەنجەرەکان"
+
+msgid "Words"
+msgstr "وشەکان"
+
+msgid "Working CMYK"
+msgstr "CMYKی کار"
+
+msgid "Workspace"
+msgstr "شوێنی کار"
+
+msgid "Workspaces"
+msgstr "شوێنەکانی کار"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Yellow"
+msgstr "زەرد"
+
+msgid "Yes"
+msgstr "بەڵێ"
+
+msgid "yesterday"
+msgstr "دوێنێ"
+
+msgid "Your changes will be lost if you don't save them."
+msgstr "گۆڕانکارییەکانت ون دەبن ئەگەر پاشەکەوتیان نەکەیت."
+
+msgid "Zoom"
+msgstr "گەورەکردن"
+
+msgid "Zoom In"
+msgstr "گەورەکردن"
+
+msgid "Zoom in"
+msgstr "گەورەکردن"
+
+msgid "Zoom Out"
+msgstr "بچووککردن"
+
+msgid "Zoom out"
+msgstr "بچووککردن"
+
+msgid "Zoom Tool"
+msgstr "ئامرازی گەورەکردن"
+
+msgctxt "unit"
+msgid "{n} B"
+msgstr "{n} بایت"
+
+msgctxt "@plural"
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} بایت"
+msgstr[1] "{n} بایت"
+
+msgctxt "@plural"
+msgid "{n} commit"
+msgid_plural "{n} commits"
+msgstr[0] "{n} کۆمیت"
+msgstr[1] "{n} کۆمیت"
+
+msgid "{n} files"
+msgstr "{n} فایل"
+
+msgctxt "unit"
+msgid "{n} GB"
+msgstr "{n} گیگابایت"
+
+msgctxt "unit"
+msgid "{n} GiB"
+msgstr "{n} گیبیبایت"
+
+msgid "{n} h ago"
+msgstr "{n} کاتژمێر لەمەوپێش"
+
+msgctxt "@plural"
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} بەند"
+msgstr[1] "{n} بەند"
+
+msgctxt "unit"
+msgid "{n} KB"
+msgstr "{n} کیلۆبایت"
+
+msgctxt "unit"
+msgid "{n} KiB"
+msgstr "{n} کیبیبایت"
+
+msgctxt "@plural"
+msgid "{n} Layer"
+msgid_plural "{n} Layers"
+msgstr[0] "{n} چین"
+msgstr[1] "{n} چین"
+
+msgctxt "unit"
+msgid "{n} MB"
+msgstr "{n} مێگابایت"
+
+msgctxt "unit"
+msgid "{n} MiB"
+msgstr "{n} میبیبایت"
+
+msgid "{n} min ago"
+msgstr "{n} خولەک لەمەوپێش"
+
+msgctxt "@plural"
+msgid "{n} step"
+msgid_plural "{n} steps"
+msgstr[0] "{n} هەنگاو"
+msgstr[1] "{n} هەنگاو"
+
+msgctxt "unit"
+msgid "{n} TB"
+msgstr "{n} تێرابایت"
+
+msgctxt "unit"
+msgid "{n} TiB"
+msgstr "{n} تیبیبایت"
+
+msgid "−Bin"
+msgstr "−بین"
+
+msgid "● Recording"
+msgstr "● تۆمارکردن"
