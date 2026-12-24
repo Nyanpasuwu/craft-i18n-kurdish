@@ -37,10 +37,16 @@ msgstr "1. ფორმატირების შეზღუდვები"
 msgid "1.5 Line Spacing"
 msgstr "სტრიქონთა დაშორება 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "მეოთხედი შორისი"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "აფრიკაანსი"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "შემდეგ:"
 
@@ -634,6 +643,9 @@ msgstr "ასისტენტი"
 msgid "Assistant Suggestions"
 msgstr "ასისტენტის შეთავაზებები"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "მინიმუმ"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "ბაიესის წესი"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "ბურთულების ნაკრები"
 msgid "Bullets"
 msgstr "ბურთულები"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "ავტორის მიხედვით"
 
@@ -1137,6 +1155,9 @@ msgstr "ცენტრალური ნათება"
 
 msgid "Centered as Group"
 msgstr "ცენტრში ჯგუფურად"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "დიაგრამის ტიპის შეცვლა"
@@ -2843,6 +2864,9 @@ msgstr "ფილტრი და სორტირება"
 msgid "Filter Recipients"
 msgstr "მიმღებთა ფილტრაცია"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "სიაში ძებნა:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "სიმ.:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "გამოწეული სტრიქონი"
@@ -3927,6 +3954,9 @@ msgstr "ცალკე სტრიქონზე მდგომი გან
 msgid "Justified"
 msgstr "ორმხრივი სწორება"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "ყაზახეთი"
 
@@ -4487,6 +4517,9 @@ msgstr "ციტატის\nმარკირება"
 msgid "Mark\nEntry"
 msgstr "ჩანაწერის\nმარკირება"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "მრავალდონიანი სია"
 
 msgid "Multilevel List Library"
 msgstr "მრავალდონიანი სიების ნაკრები"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "რამდენიმე გვერდი"
@@ -5448,6 +5484,9 @@ msgstr "გვერდი X / Y"
 msgid "Page {page}"
 msgstr "გვერდი {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "გვერდის\nჩარჩოები"
 
@@ -5567,6 +5606,9 @@ msgstr "სვამს ბუფერში არსებულ სურა
 
 msgid "Paused"
 msgstr "შეჩერებულია"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF დოკუმენტი (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "რეზიუმე"
 msgid "SAMPLE"
 msgstr "ნიმუში"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "გაჯერ.:"
 
@@ -7178,6 +7223,12 @@ msgstr "ინტერვალი წინ: {pt} პტ"
 
 msgid "Spacing (pt):"
 msgstr "ინტერვალი (პტ):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "ესპანეთი"
@@ -8653,6 +8704,9 @@ msgstr "დაიბეჭდება გვერდი: {count} / {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "შეირწყმება მიმღები: {count} / {total}."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr "{field}, ჩანაწერი {n}"
 
@@ -8821,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} პტ"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

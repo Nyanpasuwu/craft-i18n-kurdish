@@ -37,11 +37,17 @@ msgstr "1. قيود التنسيق"
 msgid "1.5 Line Spacing"
 msgstr "تباعد أسطر 1.5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "مسافة ربع Em"
 
 msgid "100%"
 msgstr "100%"
+
+msgid "1×"
+msgstr ""
 
 msgid "1×2 Empty Matrix"
 msgstr "مصفوفة فارغة 1×2"
@@ -376,6 +382,9 @@ msgstr "الأفريكانية"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "بعد:"
 
@@ -636,6 +645,9 @@ msgstr "المساعد"
 msgid "Assistant Suggestions"
 msgstr "اقتراحات المساعد"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "على الأقل"
 
@@ -809,6 +821,9 @@ msgid "Bayes' rule"
 msgstr "قاعدة بايز"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1028,6 +1043,9 @@ msgstr "مكتبة التعداد النقطي"
 msgid "Bullets"
 msgstr "تعداد نقطي"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "حسب المؤلف"
 
@@ -1141,6 +1159,9 @@ msgstr "توهج في الوسط"
 
 msgid "Centered as Group"
 msgstr "توسيط كمجموعة"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "تغيير نوع المخطط"
@@ -2858,6 +2879,9 @@ msgstr "التصفية والفرز"
 msgid "Filter Recipients"
 msgstr "تصفية المستلمين"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "البحث في القائمة:"
 
@@ -3263,6 +3287,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "ع:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "مسافة بادئة معلّقة"
@@ -3953,6 +3980,9 @@ msgstr "محاذاة معادلة العرض"
 msgid "Justified"
 msgstr "مضبوط"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "كازاخستان"
 
@@ -4519,6 +4549,9 @@ msgstr "وضع علامة على\nالاستشهاد"
 msgid "Mark\nEntry"
 msgstr "وضع علامة على\nإدخال الفهرس"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4732,6 +4765,9 @@ msgstr "قائمة متعددة المستويات"
 
 msgid "Multilevel List Library"
 msgstr "مكتبة القوائم متعددة المستويات"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "صفحات متعددة"
@@ -5483,6 +5519,9 @@ msgstr "الصفحة X من Y"
 msgid "Page {page}"
 msgstr "الصفحة {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "حدود\nالصفحة"
 
@@ -5602,6 +5641,9 @@ msgstr "يلصق صورة الحافظة."
 
 msgid "Paused"
 msgstr "متوقف مؤقتًا"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "مستند PDF (*.pdf)"
@@ -6431,6 +6473,9 @@ msgstr "سيرة ذاتية"
 msgid "SAMPLE"
 msgstr "SAMPLE"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "التشبع:"
 
@@ -7213,6 +7258,12 @@ msgstr "المسافة قبل: {pt} نقطة"
 
 msgid "Spacing (pt):"
 msgstr "التباعد (نقطة):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "إسبانيا"
@@ -8695,6 +8746,9 @@ msgstr "الصفحات التي ستُطبع: {count} من {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "المستلمون الذين سيُدمجون: {count} من {total}."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr "{field}، السجل {n}"
 
@@ -8900,6 +8954,9 @@ msgid "{size} pt"
 msgstr "{size} نقطة"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

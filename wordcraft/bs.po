@@ -37,10 +37,16 @@ msgstr "1. Ograničenja oblikovanja"
 msgid "1.5 Line Spacing"
 msgstr "Prored 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 širokog razmaka"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Poslije:"
 
@@ -634,6 +643,9 @@ msgstr "Asistent"
 msgid "Assistant Suggestions"
 msgstr "Prijedlozi asistenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Najmanje"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "Bayesovo pravilo"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "Biblioteka oznaka nabrajanja"
 msgid "Bullets"
 msgstr "Oznake nabrajanja"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Po autoru"
 
@@ -1137,6 +1155,9 @@ msgstr "Sjaj u središtu"
 
 msgid "Centered as Group"
 msgstr "Centrirano kao grupa"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Promijeni vrstu grafikona"
@@ -2843,6 +2864,9 @@ msgstr "Filtriraj i sortiraj"
 msgid "Filter Recipients"
 msgstr "Filtriraj primaoce"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Pronađi na listi:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "V:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Viseća uvlaka"
@@ -3927,6 +3954,9 @@ msgstr "Poravnanje izdvojene jednačine"
 msgid "Justified"
 msgstr "Obostrano poravnato"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Kazahstan"
 
@@ -4487,6 +4517,9 @@ msgstr "Označi\ncitat"
 msgid "Mark\nEntry"
 msgstr "Označi\nunos"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "Lista s više nivoa"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteka lista s više nivoa"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Više stranica"
@@ -5448,6 +5484,9 @@ msgstr "Stranica X od Y"
 msgid "Page {page}"
 msgstr "Stranica {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Okviri\nstranice"
 
@@ -5567,6 +5606,9 @@ msgstr "Lijepi sliku iz međuspremnika."
 
 msgid "Paused"
 msgstr "Pauzirano"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF dokument (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "Biografija"
 msgid "SAMPLE"
 msgstr "UZORAK"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Zas.:"
 
@@ -7178,6 +7223,12 @@ msgstr "Razmak prije: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Razmak (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španija"
@@ -8653,6 +8704,9 @@ msgstr "Štampat će se {count} od {total} stranica"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Bit će spojeno {count} od {total} primalaca."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8829,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

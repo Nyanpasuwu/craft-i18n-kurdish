@@ -37,10 +37,16 @@ msgstr "۱. محدودیت‌های قالب‌بندی"
 msgid "1.5 Line Spacing"
 msgstr "فاصلهٔ خط ۱٫۵"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "فاصلهٔ یک‌چهارم Em"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "آفریکانس"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "پس از:"
 
@@ -634,6 +643,9 @@ msgstr ""
 msgid "Assistant Suggestions"
 msgstr ""
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "حداقل"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "قاعدهٔ بیز"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "کتابخانهٔ گلوله"
 msgid "Bullets"
 msgstr "گلوله‌ها"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "بر پایهٔ نویسنده"
 
@@ -1137,6 +1155,9 @@ msgstr "درخشش مرکزی"
 
 msgid "Centered as Group"
 msgstr "وسط‌چین به‌عنوان گروه"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "تغییر نوع نمودار"
@@ -2843,6 +2864,9 @@ msgstr "پالایش و مرتب‌سازی"
 msgid "Filter Recipients"
 msgstr "پالایش گیرندگان"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "یافتن در فهرست:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "H:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "تورفتگی آویزان"
@@ -3927,6 +3954,9 @@ msgstr "ترازبندی معادلهٔ نمایشی"
 msgid "Justified"
 msgstr "هم‌تراز"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "قزاقستان"
 
@@ -4487,6 +4517,9 @@ msgstr "علامت‌گذاری\nارجاع"
 msgid "Mark\nEntry"
 msgstr "علامت‌گذاری\nمدخل"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "فهرست چندسطحی"
 
 msgid "Multilevel List Library"
 msgstr "کتابخانهٔ فهرست چندسطحی"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "صفحه‌های متعدد"
@@ -5448,6 +5484,9 @@ msgstr "صفحهٔ X از Y"
 msgid "Page {page}"
 msgstr "صفحهٔ {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "حاشیه‌های\nصفحه"
 
@@ -5567,6 +5606,9 @@ msgstr "تصویر کلیپ‌بورد را می‌چسباند."
 
 msgid "Paused"
 msgstr "مکث‌شده"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "سند PDF (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "رزومه"
 msgid "SAMPLE"
 msgstr "نمونه"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "شنبه:"
 
@@ -7178,6 +7223,12 @@ msgstr "فاصله پیش از: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "فاصله‌گذاری (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "اسپانیا"
@@ -8653,6 +8704,9 @@ msgstr "{count} از {total} صفحه چاپ می‌شود"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} از {total} گیرنده ادغام می‌شود."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8821,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

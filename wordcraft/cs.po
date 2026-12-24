@@ -37,10 +37,16 @@ msgstr "1. Omezení formátování"
 msgid "1.5 Line Spacing"
 msgstr "Řádkování 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Čtvrtčtverčíková mezera"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "afrikánština"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Za:"
 
@@ -634,6 +643,9 @@ msgstr "Asistent"
 msgid "Assistant Suggestions"
 msgstr "Návrhy asistenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Nejméně"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "Bayesova věta"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "Knihovna odrážek"
 msgid "Bullets"
 msgstr "Odrážky"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Podle autora"
 
@@ -1137,6 +1155,9 @@ msgstr "Záře ze středu"
 
 msgid "Centered as Group"
 msgstr "Na střed jako skupina"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Změnit typ grafu"
@@ -2843,6 +2864,9 @@ msgstr "Filtrovat a seřadit"
 msgid "Filter Recipients"
 msgstr "Filtrovat příjemce"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Najít v seznamu:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "V:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Předsazení"
@@ -3927,6 +3954,9 @@ msgstr "Zarovnání rovnice na samostatném řádku"
 msgid "Justified"
 msgstr "Do bloku"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Kazachstán"
 
@@ -4487,6 +4517,9 @@ msgstr "Označit\ncitaci"
 msgid "Mark\nEntry"
 msgstr "Označit\npoložku"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "Víceúrovňový seznam"
 
 msgid "Multilevel List Library"
 msgstr "Knihovna víceúrovňových seznamů"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Více stránek"
@@ -5448,6 +5484,9 @@ msgstr "Stránka X z Y"
 msgid "Page {page}"
 msgstr "Stránka {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Ohraničení\nstránky"
 
@@ -5567,6 +5606,9 @@ msgstr "Vloží obrázek ze schránky."
 
 msgid "Paused"
 msgstr "Pozastaveno"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "Životopis"
 msgid "SAMPLE"
 msgstr "VZOR"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sytost:"
 
@@ -7178,6 +7223,12 @@ msgstr "Mezera před: {pt} b."
 
 msgid "Spacing (pt):"
 msgstr "Mezery (b.):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španělsko"
@@ -8653,6 +8704,9 @@ msgstr "Stránky k tisku: {count} z {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Příjemci ke sloučení: {count} z {total}."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8829,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} b."
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

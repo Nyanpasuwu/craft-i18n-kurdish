@@ -37,10 +37,16 @@ msgstr "1. سنووردارکردنەکانی فۆرماتکردن"
 msgid "1.5 Line Spacing"
 msgstr "1.5 بۆشایی دێڕ"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 بۆشایی ئێم"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "ئەفریکانس"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "دوای:"
 
@@ -634,6 +643,9 @@ msgstr "یاریدەدەر"
 msgid "Assistant Suggestions"
 msgstr "پێشنیارەکانی یاریدەدەر"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "لانیکەم"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "یاسای بایس"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "کتێبخانەی خاڵەکان"
 msgid "Bullets"
 msgstr "خاڵەکان"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "بەپێی نووسەر"
 
@@ -1137,6 +1155,9 @@ msgstr "درەوشانەوەی ناوەڕاست"
 
 msgid "Centered as Group"
 msgstr "بە کۆمەڵە ناوەڕاستکراو"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "جۆری هێلکاری بگۆڕە"
@@ -2843,6 +2864,9 @@ msgstr "فلتەر و ڕیزکردن"
 msgid "Filter Recipients"
 msgstr "وەرگرەکان فلتەر بکە"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "لە پێڕستدا بگەڕێ:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "ب:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "چوونەژوورەوەی هەڵواسراو"
@@ -3927,6 +3954,9 @@ msgstr "هاوتەریبکردنی هاوکێشەی نیشاندەر"
 msgid "Justified"
 msgstr "هاوتەریبکراو"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "کازاخستان"
 
@@ -4486,6 +4516,9 @@ msgstr "نیشانەکردنی\nئاماژە"
 msgid "Mark\nEntry"
 msgstr "نیشانەکردنی\nبەند"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4698,6 +4731,9 @@ msgstr "پێڕستی چەندئاستی"
 
 msgid "Multilevel List Library"
 msgstr "کتێبخانەی پێڕستی چەندئاستی"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "چەند پەڕە"
@@ -5447,6 +5483,9 @@ msgstr "پەڕەی X لە Y"
 msgid "Page {page}"
 msgstr "پەڕەی {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "چوارچێوەکانی\nپەڕە"
 
@@ -5566,6 +5605,9 @@ msgstr "وێنەی تەختەی هەڵگرتن دەلکێنێت."
 
 msgid "Paused"
 msgstr "وەستێنراوە"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "بەڵگەنامەی PDF (*.pdf)"
@@ -6395,6 +6437,9 @@ msgstr "سیڤی"
 msgid "SAMPLE"
 msgstr "نموونە"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "شەممە:"
 
@@ -7177,6 +7222,12 @@ msgstr "بۆشایی پێش: {pt} خاڵ"
 
 msgid "Spacing (pt):"
 msgstr "بۆشایی (خاڵ):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "ئیسپانیا"
@@ -8652,6 +8703,9 @@ msgstr "{count} لە {total} پەڕە چاپ دەکرێن"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} لە {total} وەرگر یەکدەخرێن."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr "{field}، تۆماری {n}"
 
@@ -8818,6 +8872,9 @@ msgid "{size} pt"
 msgstr "{size} خاڵ"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

@@ -38,12 +38,18 @@ msgstr "1. Obmedzenia formátovania"
 msgid "1.5 Line Spacing"
 msgstr "Riadkovanie 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Štvrtinová medzera em"
 
 #, fuzzy
 msgid "100%"
 msgstr "100 %"
+
+msgid "1×"
+msgstr ""
 
 msgid "1×2 Empty Matrix"
 msgstr "Prázdna matica 1 × 2"
@@ -391,6 +397,9 @@ msgstr "afrikánčina"
 msgid "After"
 msgstr "Za"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Za:"
 
@@ -664,6 +673,9 @@ msgstr "Asistent"
 msgid "Assistant Suggestions"
 msgstr "Návrhy asistenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Najmenej"
 
@@ -840,6 +852,9 @@ msgstr "Bayesovo pravidlo"
 #, fuzzy
 msgid "Before"
 msgstr "Pred"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "Pred:"
@@ -1063,6 +1078,9 @@ msgstr "Knižnica odrážok"
 msgid "Bullets"
 msgstr "Odrážky"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Podľa autora"
 
@@ -1182,6 +1200,9 @@ msgstr "Žiara zo stredu"
 
 msgid "Centered as Group"
 msgstr "Na stred ako skupina"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Zmeniť typ grafu"
@@ -2965,6 +2986,9 @@ msgstr "Filtrovať a zoradiť"
 msgid "Filter Recipients"
 msgstr "Filtrovať príjemcov"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Nájsť v zozname:"
 
@@ -3382,6 +3406,9 @@ msgstr "Gudžarátčina"
 
 msgid "H:"
 msgstr "V:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Predsadenie"
@@ -4085,6 +4112,9 @@ msgstr "Zarovnanie zobrazenej rovnice"
 msgid "Justified"
 msgstr "Zarovnané do bloku"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Kazachstan"
 
@@ -4662,6 +4692,9 @@ msgstr "Označiť\ncitáciu"
 msgid "Mark\nEntry"
 msgstr "Označiť\npoložku"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4881,6 +4914,9 @@ msgstr "Viacúrovňový zoznam"
 
 msgid "Multilevel List Library"
 msgstr "Knižnica viacúrovňových zoznamov"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Viac strán"
@@ -5657,6 +5693,9 @@ msgstr "Strana X z Y"
 msgid "Page {page}"
 msgstr "Strana {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Orámovanie\nstrán"
 
@@ -5782,6 +5821,9 @@ msgstr "Prilepí obrázok zo schránky."
 
 msgid "Paused"
 msgstr "Pozastavené"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -6642,6 +6684,9 @@ msgstr "Životopis"
 msgid "SAMPLE"
 msgstr "UKÁŽKA"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "So:"
 
@@ -7459,6 +7504,12 @@ msgstr "Medzera pred: {pt} b"
 
 msgid "Spacing (pt):"
 msgstr "Rozostupy (b):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španielsko"
@@ -9012,6 +9063,9 @@ msgstr "Počet strán na tlač: {count} z {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Príjemcovia na zlúčenie: {count} z {total}."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 #, fuzzy
 msgid "{field}, record {n}"
 msgstr "{field}, záznam {n}"
@@ -9206,6 +9260,9 @@ msgstr "{size} b"
 #, fuzzy
 msgid "{status} (not compared: {items})"
 msgstr "{status} (neporovnané položky: {items})"
+
+msgid "{version} ({build})"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} mm"

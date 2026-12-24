@@ -2972,7 +2972,7 @@ msgid "Custom role"
 msgstr ""
 
 msgid "Custom scale"
-msgstr ""
+msgstr "사용자 지정 배율"
 
 msgid "Custom scale:"
 msgstr "사용자 지정 배율:"
@@ -6709,7 +6709,7 @@ msgid "No errors: the structure follows the Arlington PDF Model."
 msgstr "오류 없음: 구조가 Arlington PDF 모델을 따릅니다."
 
 msgid "No field in this form calculates its value yet. Give a field a calculation on the Calculate tab of its properties, and it shows here."
-msgstr ""
+msgstr "이 양식에는 아직 계산식이 설정된 필드가 없습니다. 필드 속성의 계산 탭에서 계산식을 지정하면 여기에 표시됩니다."
 
 msgid "No field reads it"
 msgstr "No field reads it"
@@ -8830,7 +8830,7 @@ msgid "Remove {n} pages"
 msgstr "페이지 {n}개 제거"
 
 msgid "Remove {standard} identification"
-msgstr ""
+msgstr "{standard} 식별 정보 제거"
 
 msgid "removed"
 msgstr ""
@@ -9027,7 +9027,7 @@ msgid "Reset to printer defaults"
 msgstr "프린터 기본값으로 재설정"
 
 msgid "Reshape comment"
-msgstr ""
+msgstr "주석 모양 변경"
 
 msgid "Resize comment"
 msgstr "주석 크기 조정"
@@ -9967,7 +9967,7 @@ msgid "Set bookmark destination"
 msgstr "책갈피 대상 설정"
 
 msgid "Set calculation order"
-msgstr ""
+msgstr "계산 순서 설정"
 
 msgid "Set document title"
 msgstr "문서 제목 설정"
@@ -11083,7 +11083,7 @@ msgstr ""
 msgctxt "@plural"
 msgid "The calculation order has {n} entry that calculates nothing. Fix order removes it."
 msgid_plural "The calculation order has {n} entries that calculate nothing. Fix order removes them."
-msgstr[0] ""
+msgstr[0] "계산하지 않는 항목이 {n}개 있습니다. 순서 수정을 실행하면 제거됩니다."
 
 msgid "The catalog has no metadata stream (XMP)"
 msgstr ""
@@ -11098,7 +11098,7 @@ msgid "The certificate of {} does not allow this many CA certificates below it (
 msgstr "{}의 인증서는 그 아래에 이만큼의 CA 인증서를 허용하지 않으므로(경로 길이) {}을(를) 보증하는 데 사용되지 않습니다."
 
 msgid "The certificate of {} has critical extensions PdfCraft does not recognize, so it is not used to vouch for {}."
-msgstr ""
+msgstr "{}의 인증서에 PdfCraft가 인식하지 못하는 중요 확장이 있으므로 {}의 신뢰성을 보증하는 데 사용하지 않습니다."
 
 msgid "The certificate of {} is not a CA certificate that may issue certificates, so it is not used to vouch for {}."
 msgstr "{}의 인증서는 인증서를 발급할 수 있는 CA 인증서가 아니므로 {}을(를) 보증하는 데 사용되지 않습니다."
@@ -11890,13 +11890,13 @@ msgid "The signature's byte range does not match the file."
 msgstr "서명의 바이트 범위가 파일과 일치하지 않습니다."
 
 msgid "The signature's signed attributes have no content type, which CMS requires; it was read anyway."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 CMS에서 요구하는 콘텐츠 유형이 없지만, 해당 서명은 읽었습니다."
 
 msgid "The signature's signed attributes have no message digest, so the signature does not cover the document."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 메시지 다이제스트가 없어 문서 내용이 서명의 검증 대상에 포함되지 않습니다."
 
 msgid "The signature's signed attributes name a content type other than data, so it is not a signature of the document."
-msgstr ""
+msgstr "이 서명의 서명된 속성에는 데이터가 아닌 콘텐츠 유형이 지정되어 있어 문서에 대한 서명이 아닙니다."
 
 msgid "The signature's timestamp token could not be verified ({})."
 msgstr "서명의 타임스탬프 토큰을 검증할 수 없습니다({})."
@@ -12007,7 +12007,7 @@ msgid "The text's own font can't show {chars}, so the edited text is set in {fon
 msgstr ""
 
 msgid "The timestamp authority's certificate is not issued for time stamping."
-msgstr ""
+msgstr "타임스탬프 발급 기관의 인증서는 타임스탬프 발급 용도로 발급되지 않았습니다."
 
 msgid "The timestamp authority's certificate was not valid at the time of timestamping."
 msgstr "타임스탬프 기관의 인증서는 타임스탬프 시점에 유효하지 않았습니다."
@@ -12475,7 +12475,7 @@ msgid "This signature carries certification permissions, but the document does n
 msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
-msgstr ""
+msgstr "이 서명은 2048비트보다 짧은 RSA 키를 사용합니다. 이러한 키는 더 이상 서명에 충분히 안전한 것으로 간주되지 않습니다. 유효성 검사를 통과하더라도 이 서명을 신뢰해서는 안 됩니다."
 
 msgid "This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on."
 msgstr "이 서명은 더 이상 디지털 서명에 권장되지 않는 기존 160비트 해시 알고리즘 RIPEMD-160을 사용합니다. 유효성 검사를 통과하더라도 이 서명을 신뢰해서는 안 됩니다."
@@ -13448,7 +13448,7 @@ msgstr[0] ""
 msgctxt "@plural"
 msgid "{fields} is missing from the order saved in the PDF, so other PDF viewers may not calculate it."
 msgid_plural "{fields} are missing from the order saved in the PDF, so other PDF viewers may not calculate them."
-msgstr[0] ""
+msgstr[0] "{fields} 필드가 PDF에 저장된 계산 순서에서 빠져 있어 다른 PDF 뷰어에서 계산되지 않을 수 있습니다."
 
 msgctxt "@plural"
 msgid "{fields} is missing"
@@ -13461,12 +13461,12 @@ msgstr "{fields} read each other"
 msgctxt "@plural"
 msgid "{fields} reads it"
 msgid_plural "{fields} read it"
-msgstr[0] ""
+msgstr[0] "{fields} 필드가 이 값을 참조합니다"
 
 msgctxt "@plural"
 msgid "{field} calculates before {fields}, which it reads."
 msgid_plural "{field} calculates before {fields}, which it reads."
-msgstr[0] ""
+msgstr[0] "{field} 필드가 참조하는 {fields} 필드보다 먼저 계산됩니다."
 
 msgid "{field} reads fields named as it runs"
 msgstr "{field} reads fields named as it runs"
@@ -13638,7 +13638,7 @@ msgstr "{name}_서명없음.pdf"
 msgctxt "@plural"
 msgid "{n} calculation now uses the new name."
 msgid_plural "{n} calculations now use the new name."
-msgstr[0] ""
+msgstr[0] "계산식 {n}개가 새 이름을 사용합니다."
 
 msgctxt "@plural"
 msgid "{n} comment"
@@ -13662,7 +13662,7 @@ msgstr[0] "필드 이름 {n}개가 앞선 파일과 충돌하여 이름이 바�
 msgctxt "@plural"
 msgid "{n} field shows an old value"
 msgid_plural "{n} fields show old values"
-msgstr[0] ""
+msgstr[0] "필드 {n}개에 이전 값이 표시됩니다"
 
 msgid "{n} fields selected"
 msgstr "필드 {n}개 선택됨"
@@ -13724,7 +13724,7 @@ msgstr "측정값 {n}개가 지원되지 않는 형식을 사용하여 제외됩
 msgctxt "@plural"
 msgid "{n} more field calculates too early."
 msgid_plural "{n} more fields calculate too early."
-msgstr[0] ""
+msgstr[0] "추가로 필드 {n}개가 너무 일찍 계산됩니다."
 
 msgctxt "@plural"
 msgid "{n} more formula reads a missing field."

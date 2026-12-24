@@ -37,10 +37,16 @@ msgstr "1. फ़ॉर्मेटिंग प्रतिबंध"
 msgid "1.5 Line Spacing"
 msgstr "1.5 पंक्ति-अंतर"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 एम स्पेस"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "अफ़्रीकांस"
 msgid "After"
 msgstr "बाद में"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "बाद में:"
 
@@ -634,6 +643,9 @@ msgstr "असिस्टेंट"
 msgid "Assistant Suggestions"
 msgstr "असिस्टेंट के सुझाव"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "कम से कम"
 
@@ -807,6 +819,9 @@ msgstr "बेयस का नियम"
 
 msgid "Before"
 msgstr "पहले"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "पहले:"
@@ -1024,6 +1039,9 @@ msgstr "बुलेट लाइब्रेरी"
 msgid "Bullets"
 msgstr "बुलेट"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "लेखक द्वारा"
 
@@ -1137,6 +1155,9 @@ msgstr "बीच में चमक"
 
 msgid "Centered as Group"
 msgstr "ग्रुप के रूप में बीच में"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "चार्ट का प्रकार बदलें"
@@ -2843,6 +2864,9 @@ msgstr "फ़िल्टर और क्रमबद्ध करें"
 msgid "Filter Recipients"
 msgstr "प्राप्तकर्ता फ़िल्टर करें"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "सूची में खोजें:"
 
@@ -3243,6 +3267,9 @@ msgid "Gujarati"
 msgstr "गुजराती"
 
 msgid "H:"
+msgstr ""
+
+msgid "Hanging"
 msgstr ""
 
 msgid "Hanging Indent"
@@ -3927,6 +3954,9 @@ msgstr "डिस्प्ले समीकरण का संरेखण"
 msgid "Justified"
 msgstr "जस्टिफ़ाइड"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "कज़ाख़स्तान"
 
@@ -4487,6 +4517,9 @@ msgstr "उद्धरण\nचिह्नित करें"
 msgid "Mark\nEntry"
 msgstr "प्रविष्टि\nचिह्नित करें"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr ""
 
@@ -4699,6 +4732,9 @@ msgstr "मल्टीलेवल सूची"
 
 msgid "Multilevel List Library"
 msgstr "मल्टीलेवल सूची लाइब्रेरी"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "कई पृष्ठ"
@@ -5448,6 +5484,9 @@ msgstr "पृष्ठ X / Y"
 msgid "Page {page}"
 msgstr "पृष्ठ {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "पृष्ठ\nबॉर्डर"
 
@@ -5567,6 +5606,9 @@ msgstr "क्लिपबोर्ड का चित्र पेस्ट �
 
 msgid "Paused"
 msgstr "रुका हुआ"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF दस्तावेज़ (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "बायोडेटा"
 msgid "SAMPLE"
 msgstr "नमूना"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "संतृप्ति:"
 
@@ -7178,6 +7223,12 @@ msgstr "पहले स्पेस: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "अंतराल (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "स्पेन"
@@ -8653,6 +8704,9 @@ msgstr "{total} में से {count} पृष्ठ प्रिंट ह�
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} में से {count} प्राप्तकर्ता मर्ज होंगे।"
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr "{field}, रिकॉर्ड {n}"
 
@@ -8822,6 +8876,9 @@ msgstr ""
 
 msgid "{status} (not compared: {items})"
 msgstr "{status} (तुलना नहीं की गई: {items})"
+
+msgid "{version} ({build})"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr ""

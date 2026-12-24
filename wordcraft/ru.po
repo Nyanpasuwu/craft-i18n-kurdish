@@ -37,10 +37,16 @@ msgstr "1. Ограничения форматирования"
 msgid "1.5 Line Spacing"
 msgstr "Полуторный интервал"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Узкий пробел"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "Африкаанс"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "После:"
 
@@ -634,6 +643,9 @@ msgstr "Помощник"
 msgid "Assistant Suggestions"
 msgstr "Подсказки помощника"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Минимум"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "Формула Байеса"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "Библиотека маркеров"
 msgid "Bullets"
 msgstr "Маркеры"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "По автору"
 
@@ -1137,6 +1155,9 @@ msgstr "Свечение из центра"
 
 msgid "Centered as Group"
 msgstr "По центру как группа"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Изменить тип диаграммы"
@@ -2843,6 +2864,9 @@ msgstr "Фильтр и сортировка"
 msgid "Filter Recipients"
 msgstr "Фильтр получателей"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Найти в списке:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "В:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Выступ"
@@ -3927,6 +3954,9 @@ msgstr "Выравнивание отдельного уравнения"
 msgid "Justified"
 msgstr "По ширине"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Казахстан"
 
@@ -4487,6 +4517,9 @@ msgstr "Пометить\nссылку"
 msgid "Mark\nEntry"
 msgstr "Пометить\nэлемент"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "Многоуровневый список"
 
 msgid "Multilevel List Library"
 msgstr "Библиотека многоуровневых списков"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Несколько страниц"
@@ -5448,6 +5484,9 @@ msgstr "Страница X из Y"
 msgid "Page {page}"
 msgstr "Страница {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Границы\nстраниц"
 
@@ -5567,6 +5606,9 @@ msgstr "Вставляет рисунок из буфера обмена."
 
 msgid "Paused"
 msgstr "Приостановлено"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Документ PDF (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "Резюме"
 msgid "SAMPLE"
 msgstr "ОБРАЗЕЦ"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Насыщенность:"
 
@@ -7178,6 +7223,12 @@ msgstr "Интервал перед: {pt} пт"
 
 msgid "Spacing (pt):"
 msgstr "Интервал (пт):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Испания"
@@ -8653,6 +8704,9 @@ msgstr "Будет напечатано страниц: {count} из {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Получателей для слияния: {count} из {total}."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8829,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

@@ -37,10 +37,16 @@ msgstr "1. הגבלות עיצוב"
 msgid "1.5 Line Spacing"
 msgstr "מרווח שורות 1.5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "רווח של 1/4 Em"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -373,6 +379,9 @@ msgid "Afrikaans"
 msgstr "אפריקאנס"
 
 msgid "After"
+msgstr "אחרי"
+
+msgid "After text"
 msgstr ""
 
 msgid "After:"
@@ -634,6 +643,9 @@ msgstr "עוזר"
 msgid "Assistant Suggestions"
 msgstr "הצעות העוזר"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "לפחות"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "כלל בייס"
 
 msgid "Before"
+msgstr "לפני"
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "ספריית תבליטים"
 msgid "Bullets"
 msgstr "תבליטים"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "לפי מחבר"
 
@@ -1137,6 +1155,9 @@ msgstr "זוהר במרכז"
 
 msgid "Centered as Group"
 msgstr "ממורכז כקבוצה"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "שינוי סוג תרשים"
@@ -1385,7 +1406,7 @@ msgid "Circled Times"
 msgstr "כפל בעיגול"
 
 msgid "Citation Provider"
-msgstr ""
+msgstr "ספק ציטוטים"
 
 msgid "Citation Style"
 msgstr "סגנון ציטוט"
@@ -2843,6 +2864,9 @@ msgstr "סינון ומיון"
 msgid "Filter Recipients"
 msgstr "סינון נמענים"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "חיפוש ברשימה:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "ג:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "כניסה תלויה"
@@ -3927,6 +3954,9 @@ msgstr "יישור של משוואת תצוגה"
 msgid "Justified"
 msgstr "מיושר לשני הצדדים"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "קזחסטן"
 
@@ -4487,6 +4517,9 @@ msgstr "סימון\nציטוט"
 msgid "Mark\nEntry"
 msgstr "סימון\nערך"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "רשימה מרובת רמות"
 
 msgid "Multilevel List Library"
 msgstr "ספריית רשימות מרובות רמות"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "עמודים מרובים"
@@ -5239,7 +5275,7 @@ msgstr ""
 
 msgctxt "spacing"
 msgid "Open"
-msgstr ""
+msgstr "ריווח פתוח"
 
 msgid "Open a document first"
 msgstr "יש לפתוח קודם מסמך"
@@ -5448,6 +5484,9 @@ msgstr "עמוד X מתוך Y"
 msgid "Page {page}"
 msgstr "עמוד {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "גבולות\nעמוד"
 
@@ -5567,6 +5606,9 @@ msgstr "מדביק את התמונה שבלוח העריכה."
 
 msgid "Paused"
 msgstr "מושהה"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "מסמך PDF (*.pdf)"
@@ -5851,7 +5893,7 @@ msgid "Protect Document"
 msgstr "הגנה על המסמך"
 
 msgid "Provider"
-msgstr ""
+msgstr "ספק"
 
 msgid "pt"
 msgstr "נק'"
@@ -6395,6 +6437,9 @@ msgstr "קורות חיים"
 
 msgid "SAMPLE"
 msgstr "דוגמה"
+
+msgid "Sample Text"
+msgstr ""
 
 msgid "Sat:"
 msgstr "ש':"
@@ -7178,6 +7223,12 @@ msgstr "ריווח לפני: {pt} נק'"
 
 msgid "Spacing (pt):"
 msgstr "ריווח (נק'):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "ספרד"
@@ -8653,6 +8704,9 @@ msgstr "יודפסו {count} מתוך {total} עמודים"
 msgid "{count} of {total} recipients will be merged."
 msgstr "ימוזגו {count} מתוך {total} נמענים."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8829,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} נק'"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

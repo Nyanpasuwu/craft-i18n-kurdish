@@ -37,10 +37,16 @@ msgstr "1. Restrições de formatação"
 msgid "1.5 Line Spacing"
 msgstr "Espaçamento de 1,5 linha"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Espaço de 1/4 de eme"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "Africâner"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Depois:"
 
@@ -634,6 +643,9 @@ msgstr "Assistente"
 msgid "Assistant Suggestions"
 msgstr "Sugestões do assistente"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Pelo menos"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "Regra de Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "Biblioteca de marcadores"
 msgid "Bullets"
 msgstr "Marcadores"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Por autor"
 
@@ -1137,6 +1155,9 @@ msgstr "Brilho central"
 
 msgid "Centered as Group"
 msgstr "Centralizado como grupo"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Alterar tipo de gráfico"
@@ -2843,6 +2864,9 @@ msgstr "Filtrar e classificar"
 msgid "Filter Recipients"
 msgstr "Filtrar destinatários"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Localizar na lista:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "A:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Recuo deslocado"
@@ -3927,6 +3954,9 @@ msgstr "Alinhamento de uma equação destacada"
 msgid "Justified"
 msgstr "Justificado"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Cazaquistão"
 
@@ -4487,6 +4517,9 @@ msgstr "Marcar\ncitação"
 msgid "Mark\nEntry"
 msgstr "Marcar\nentrada"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "Lista de vários níveis"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteca de listas de vários níveis"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Várias páginas"
@@ -5448,6 +5484,9 @@ msgstr "Página X de Y"
 msgid "Page {page}"
 msgstr "Página {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Bordas da\npágina"
 
@@ -5567,6 +5606,9 @@ msgstr "Cola a imagem da área de transferência."
 
 msgid "Paused"
 msgstr "Pausado"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Documento PDF (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "Currículo"
 msgid "SAMPLE"
 msgstr "EXEMPLO"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sat.:"
 
@@ -7178,6 +7223,12 @@ msgstr "Espaço antes: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Espaçamento (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Espanha"
@@ -8653,6 +8704,9 @@ msgstr "{count} de {total} páginas serão impressas"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} de {total} destinatários serão mesclados."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr "{field}, registro {n}"
 
@@ -8827,6 +8881,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

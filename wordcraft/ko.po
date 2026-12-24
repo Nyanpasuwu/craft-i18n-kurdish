@@ -37,10 +37,16 @@ msgstr "1. 서식 제한"
 msgid "1.5 Line Spacing"
 msgstr "1.5줄 간격"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 전각 공백"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "아프리칸스어"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "뒤쪽:"
 
@@ -634,6 +643,9 @@ msgstr "도우미"
 msgid "Assistant Suggestions"
 msgstr "도우미 제안"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "최소"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "베이즈 정리"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "글머리 기호 라이브러리"
 msgid "Bullets"
 msgstr "글머리 기호"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "작성자별"
 
@@ -1137,6 +1155,9 @@ msgstr "가운데 광선"
 
 msgid "Centered as Group"
 msgstr "그룹으로 가운데 맞춤"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "차트 종류 변경"
@@ -2843,6 +2864,9 @@ msgstr "거르기와 정렬"
 msgid "Filter Recipients"
 msgstr "받는 사람 필터"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "목록에서 찾기:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "높이:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "내어쓰기"
@@ -3927,6 +3954,9 @@ msgstr "별도 행 수식의 맞춤"
 msgid "Justified"
 msgstr "양쪽 맞춤"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "카자흐스탄"
 
@@ -4487,6 +4517,9 @@ msgstr "인용\n표시"
 msgid "Mark\nEntry"
 msgstr "항목\n표시"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "다단계 목록"
 
 msgid "Multilevel List Library"
 msgstr "다단계 목록 라이브러리"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "여러 페이지"
@@ -5448,6 +5484,9 @@ msgstr "전체 X/Y페이지"
 msgid "Page {page}"
 msgstr "{page}페이지"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "페이지\n테두리"
 
@@ -5567,6 +5606,9 @@ msgstr "클립보드의 그림을 붙여넣습니다."
 
 msgid "Paused"
 msgstr "일시 정지됨"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF 문서 (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "이력서"
 msgid "SAMPLE"
 msgstr "견본"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "채도:"
 
@@ -7178,6 +7223,12 @@ msgstr "단락 앞 간격: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "간격 (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "스페인"
@@ -8653,6 +8704,9 @@ msgstr "페이지 {count}/{total}개를 인쇄합니다"
 msgid "{count} of {total} recipients will be merged."
 msgstr "받는 사람 {total} 명 중 {count} 명을 병합합니다."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8813,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

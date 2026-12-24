@@ -37,10 +37,16 @@ msgstr "১. ফরম্যাটিং সীমাবদ্ধতা"
 msgid "1.5 Line Spacing"
 msgstr "১.৫ লাইন ব্যবধান"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "১/৪ এম স্পেস"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "আফ্রিকান্স"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "পরে:"
 
@@ -634,6 +643,9 @@ msgstr ""
 msgid "Assistant Suggestions"
 msgstr ""
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr ""
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr ""
 msgid "Bullets"
 msgstr "বুলেট"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr ""
 
@@ -1136,6 +1154,9 @@ msgid "Center Glow"
 msgstr ""
 
 msgid "Centered as Group"
+msgstr ""
+
+msgid "ch"
 msgstr ""
 
 msgid "Change Chart Type"
@@ -2843,6 +2864,9 @@ msgstr ""
 msgid "Filter Recipients"
 msgstr ""
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr ""
 
@@ -3243,6 +3267,9 @@ msgid "Gujarati"
 msgstr ""
 
 msgid "H:"
+msgstr ""
+
+msgid "Hanging"
 msgstr ""
 
 msgid "Hanging Indent"
@@ -3927,6 +3954,9 @@ msgstr ""
 msgid "Justified"
 msgstr ""
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "কাজাখস্তান"
 
@@ -4487,6 +4517,9 @@ msgstr ""
 msgid "Mark\nEntry"
 msgstr ""
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr ""
 
@@ -4698,6 +4731,9 @@ msgid "Multilevel List"
 msgstr ""
 
 msgid "Multilevel List Library"
+msgstr ""
+
+msgid "Multiple"
 msgstr ""
 
 msgid "Multiple Pages"
@@ -5448,6 +5484,9 @@ msgstr ""
 msgid "Page {page}"
 msgstr ""
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr ""
 
@@ -5566,6 +5605,9 @@ msgid "Pastes the clipboard's picture."
 msgstr ""
 
 msgid "Paused"
+msgstr ""
+
+msgid "PDF"
 msgstr ""
 
 msgid "PDF document (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr ""
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr ""
 
@@ -7177,6 +7222,12 @@ msgid "Space before: {pt} pt"
 msgstr ""
 
 msgid "Spacing (pt):"
+msgstr ""
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
 msgstr ""
 
 msgid "Spain"
@@ -8653,6 +8704,9 @@ msgstr ""
 msgid "{count} of {total} recipients will be merged."
 msgstr ""
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8821,6 +8875,9 @@ msgid "{size} pt"
 msgstr ""
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

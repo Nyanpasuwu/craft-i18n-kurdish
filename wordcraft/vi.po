@@ -37,10 +37,16 @@ msgstr "1. Hạn chế định dạng"
 msgid "1.5 Line Spacing"
 msgstr "Giãn dòng 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Khoảng trắng 1/4 em"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -375,6 +381,9 @@ msgstr "Tiếng Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Sau:"
 
@@ -634,6 +643,9 @@ msgstr "Trợ lý"
 msgid "Assistant Suggestions"
 msgstr "Gợi ý của trợ lý"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Tối thiểu"
 
@@ -806,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "Quy tắc Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1024,6 +1039,9 @@ msgstr "Thư viện dấu đầu dòng"
 msgid "Bullets"
 msgstr "Dấu đầu dòng"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Theo tác giả"
 
@@ -1137,6 +1155,9 @@ msgstr "Phát sáng ở giữa"
 
 msgid "Centered as Group"
 msgstr "Căn giữa cả nhóm"
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Đổi kiểu biểu đồ"
@@ -2843,6 +2864,9 @@ msgstr "Lọc và sắp xếp"
 msgid "Filter Recipients"
 msgstr "Lọc người nhận"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Tìm trong danh sách:"
 
@@ -3244,6 +3268,9 @@ msgstr ""
 
 msgid "H:"
 msgstr "Cao:"
+
+msgid "Hanging"
+msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Thụt lề treo"
@@ -3927,6 +3954,9 @@ msgstr "Căn chỉnh phương trình trên dòng riêng"
 msgid "Justified"
 msgstr "Căn đều"
 
+msgid "Justify low"
+msgstr ""
+
 msgid "Kazakhstan"
 msgstr "Kazakhstan"
 
@@ -4487,6 +4517,9 @@ msgstr "Đánh dấu\ntrích dẫn"
 msgid "Mark\nEntry"
 msgstr "Đánh dấu\nmục"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -4699,6 +4732,9 @@ msgstr "Danh sách đa cấp"
 
 msgid "Multilevel List Library"
 msgstr "Thư viện danh sách đa cấp"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Nhiều trang"
@@ -5448,6 +5484,9 @@ msgstr "Trang X trên Y"
 msgid "Page {page}"
 msgstr "Trang {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Viền\ntrang"
 
@@ -5567,6 +5606,9 @@ msgstr "Dán ảnh từ bảng nhớ tạm."
 
 msgid "Paused"
 msgstr "Đã tạm dừng"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Tài liệu PDF (*.pdf)"
@@ -6396,6 +6438,9 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "BẢN MẪU"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Độ bão hòa:"
 
@@ -7178,6 +7223,12 @@ msgstr "Khoảng cách trước: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Khoảng cách (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Tây Ban Nha"
@@ -8653,6 +8704,9 @@ msgstr "Sẽ in {count} trong số {total} trang"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Sẽ phối {count} trên {total} người nhận."
 
+msgid "{field} must be from {min} to {max}"
+msgstr ""
+
 msgid "{field}, record {n}"
 msgstr ""
 
@@ -8813,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"
