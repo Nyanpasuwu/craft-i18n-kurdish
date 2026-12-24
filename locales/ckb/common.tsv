@@ -26,14 +26,14 @@
 	About	دەربارە
 	Absolute	ڕەها
 	Absolute Colorimetric	ڕەنگپێوەری ڕەها
-	Accented Edges	لایە جەختکراوەکان
+	Accented Edges	لێوارە جەختکراوەکان
 	Accessibility	دەستگەیشتن
 	Accurate	ورد
 	Actions	کردارەکان
 	Activate Panel	پانێڵ چالاک بکە
 	Active	چالاک
 	Actual Size	قەبارەی ڕاستەقینە
-	Adaptive	خۆگونجێن
+	Adaptive	خۆگونجێنەر
 	Add	زیادکردن
 	Add a comment	لێدوانێک زیاد بکە
 	Add Guide	ڕێنمایی زیاد بکە
@@ -358,17 +358,17 @@ theme	Appearance	دیمەن
 	Dot	خاڵ
 	Dots	خاڵەکان
 	Dotted	خاڵخاڵی
-	Double-click	دوو کلیک
+	Double-click	دوو جار کلیک
 	Down	خوارەوە
 	Download	داگرتن
 	Draft	ڕەشنووس
 	Draw	کێشان
 	Drop Shadow	سێبەری داکەوتوو
 	Drop Shadow…	سێبەری داکەوتوو…
-	Duplicate	لێکچووکردن
-	Duplicate Layer	چین لێکچوو بکە
-	Duplicate…	لێکچووکردن…
-	Duplication	لێکچووکردن
+	Duplicate	دووپاتکردنەوە
+	Duplicate Layer	چین دووپات بکە
+	Duplicate…	دووپاتکردنەوە…
+	Duplication	دووپاتکردنەوە
 	Duration	ماوە
 	Dutch	هۆڵەندی
 	Dynamic	جووڵاو
@@ -588,7 +588,7 @@ theme	Appearance	دیمەن
 	Interface	ڕووکار
 	Interface Language	زمانی ڕووکار
 	Interface language	زمانی ڕووکار
-	Interface Theme	شێوازی ڕووکار
+	Interface Theme	ڕووکار
 	Interlaced	ئینتەرلەیس
 	Interpolation	ئینتەرپۆلەیشن
 	Intersect	یەکتربڕین
@@ -631,7 +631,7 @@ theme	Appearance	دیمەن
 	Layers	چینەکان
 	Layout	شێوەڕێکخستن
 	Layout:	شێوەڕێکخستن:
-	Leading	پێشەڕەوی
+	Leading	بۆشایی دێڕەکان
 	Left	چەپ
 	Left Diagonal	لاری چەپ
 	Left to Right	چەپ بۆ ڕاست
@@ -695,7 +695,7 @@ theme	Appearance	دیمەن
 	Magenta	مەجنتا
 	Magic Wand Tool	ئامرازی گۆچکەی جادوو
 	Magnification	گەورەکردن
-	Margins	پەراوێزەکان
+	Margins	قەراغی لاپەڕە
 	Mask	ماسک
 	Masks	ماسکەکان
 	Matte	مات
@@ -826,8 +826,8 @@ theme	Appearance	دیمەن
 	Output:	دەرئەنجام:
 	Outside	دەرەوە
 	Oval	خڕۆکە
-	Overlap:	سەروەری:
-	Overlay	سەروەر
+	Overlap:	بەیەکداچوون:
+	Overlay	چینەسەر
 	Package…	پاکێج…
 	Page	پەڕە
 	Page {page} of {pages}	پەڕەی {page} لە {pages}
@@ -909,7 +909,7 @@ theme	Appearance	دیمەن
 	Printing	چاپکردن
 	Print…	چاپکردن…
 	Profile	پرۆفایل
-	Progressive	بەرەکەوتوو
+	Progressive	قۆناغی
 	Proof Setup	ڕێکخستنی پشکنین
 	Properties	تایبەتمەندییەکان
 	Protect	پاراستن
@@ -942,7 +942,7 @@ theme	Appearance	دیمەن
 	Rectangle Tool	ئامرازی لاکێشە
 	Rectangular	لاکێشەیی
 	Red	سوور
-	Redo	دووبارەکردنەوە
+	Redo	گەڕانەوە
 	Reduce Noise	نۆیز کەم بکەرەوە
 	Refine	وردکردنەوە
 	Reflected	ڕەنگدانەوە

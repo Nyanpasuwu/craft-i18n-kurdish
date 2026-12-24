@@ -46,7 +46,7 @@
 	a drawing canvas can't be ungrouped	کانواسی وێنەکێشان ناتوانرێت کۆمەڵەەکەی هەڵبوەشێنرێتەوە
 	a drawing canvas can't go inside a text box	کانواسی وێنەکێشان ناتوانرێت بچێتە ناو سندوقی دەق
 	A file dialog is already open.	پەنجەرەیەکی فایل هەر ئێستا کراوەیە.
-	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	وەرگرێکی نووسینی بێبەرامبەر و سەرچاوەکراوە کە لە سفرەوە بە Rust نووسراوە.\nبەشێک لە Crafting Apps لە تیمی ArtCraft.
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	وشەسازێکی بێبەرامبەر و سەرچاوەکراوە کە لە سفرەوە بە Rust نووسراوە.\nبەشێک لە Crafting Apps لە تیمی ArtCraft.
 	a group holding Word ink can't be ungrouped yet	کۆمەڵەیەک کە نووسینی دەستی Wordی تێدایە هێشتا ناتوانرێت هەڵبوەشێنرێتەوە
 	A mail merge field	خانەیەکی یەکخستنی نامە
 	A numbered sequence (figures, tables…)	زنجیرەیەکی ژمارەکراو (وێنەکان، خشتەکان…)
@@ -299,7 +299,7 @@ numerals	Arabic	عەرەبی
 	Both Sides	هەردوو لاو
 	Bottom Border	چوارچێوەی خوارەوە
 	Bottom Left Cell	خانەی خوارەوەی چەپ
-	Bottom Margin	پەراوێزی خوارەوە
+	Bottom Margin	قەراغی خوارەوە
 	Bottom of Page	خوارەوەی پەڕە
 	Bottom Right Cell	خانەی خوارەوەی ڕاست
 	Box	سندوق
@@ -319,7 +319,7 @@ numerals	Arabic	عەرەبی
 	Brightness, contrast and sharpness	ڕووناکی، کۆنتراست و تیژی
 	Browse in WordCraft…	گەڕان لە WordCraft…
 	Building Block Gallery Content Control	کۆنترۆڵی ناوەڕۆکی گەلەری بلۆکی بیناسازی
-	Built in	دامەزراو
+	Built in	ناوخۆیی
 	Built-In	دامەزراو
 	Built-in Heading styles	شێوازەکانی سەردێڕی دامەزراو
 	Built-in style	شێوازی دامەزراو
@@ -358,8 +358,8 @@ numerals	Arabic	عەرەبی
 	Category {n}	پۆلی {n}
 	Ceiling	سەقف
 	Cell	خانە
-	Cell Margins	پەراوێزەکانی خانە
-	Cell\nMargins	پەراوێزەکانی\nخانە
+	Cell Margins	قەراغەکانی خانە
+	Cell\nMargins	قەراغەکانی\nخانە
 	Center Glow	درەوشانەوەی ناوەڕاست
 	Centered as Group	بە کۆمەڵە ناوەڕاستکراو
 	Change Chart Type	جۆری هێلکاری بگۆڕە
@@ -445,7 +445,7 @@ numerals	Arabic	عەرەبی
 	Clear Character Style	شێوازی پیت پاک بکەرەوە
 	Clear Formatting Level	ئاستی فۆرماتکردن پاک بکەرەوە
 	Clear Paragraph Formatting	فۆرماتکردنی پاراگراف پاک بکەرەوە
-	Click a border between two cells to merge them. Esc stops.	کلیک لە چوارچێوەی نێوان دوو خانە بکە بۆ یەکخستنیان. Esc دەروەستێنێت.
+	Click a border between two cells to merge them. Esc stops.	کلیک لە چوارچێوەی نێوان دوو خانە بکە بۆ یەکخستنیان. Esc ڕادەوەستێنێت.
 	Click an item to paste it.	کلیک لە بەندێک بکە بۆ لکاندنی.
 	Click level to modify:	کلیک لە ئاست بکە بۆ دەستکاریکردن:
 	Click the empty text box the text should continue in (Esc cancels)	کلیک لە سندوقی دەقی بەتاڵ بکە کە دەقەکە دەبێت بەردەوام بێت تێیدا (Esc هەڵدەوەشێنێتەوە)
@@ -497,7 +497,7 @@ numerals	Arabic	عەرەبی
 	Compare Documents	بەڵگەنامەکان بەراورد بکە
 	Compare to	بەراورد لەگەڵ
 	Compared: {changes} changes	بەراوردکرا: {changes} گۆڕانکاری
-	Comparing with another file needs the desktop app.	بەراوردکردن لەگەڵ فایلێکی تر ئەپی سەر شیزنگە پێویستە.
+	Comparing with another file needs the desktop app.	بەراوردکردن لەگەڵ فایلێکی تر پێویستی بە ئەپی دێسکتۆپە.
 	Comparison settings	ڕێکخستنەکانی بەراورد
 	Compress Pictures	وێنەکان پەستێنە
 	Compress punctuation at the start of a line	هێماکانی سەرەتای دێڕ پەستێنە
@@ -506,7 +506,7 @@ numerals	Arabic	عەرەبی
 	CONFIDENTIAL	نهێنی
 	Confirm password:	وشەی نهێنی پشتڕاست بکەرەوە:
 	Connect Shapes	شێوەکان ببەستەرەوە
-	Container Title	ناونیشانی گلدانکەر
+	Container Title	ناونیشانی چوارچێوە
 	Content Control at Selection	کۆنترۆڵی ناوەڕۆک لە هەڵبژاردە
 	Content Control Properties	تایبەتمەندییەکانی کۆنترۆڵی ناوەڕۆک
 	Contents can't be edited	ناوەڕۆک ناتوانرێت دەستکاری بکرێت
@@ -554,7 +554,7 @@ numerals	Context	چوارچێوە
 	Couldn't open {path}: {error}	نەتوانرا {path} بکرێتەوە: {error}
 	Couldn't remove: {error}	نەتوانرا لاببردرێت: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	نەتوانرا {name} پاشەکەوت بکرێت، بۆیە هێشتا کراوەیە و هیچ ون نەبوو: {error}
-	Couldn't turn on downloading: {error}	نەتوانرا دابەزاندن هەڵبکرێت: {error}
+	Couldn't turn on downloading: {error}	نەتوانرا دابەزاندن چالاک بکرێت: {error}
 	Count by:	ژماردن بەپێی:
 	Count words in text boxes and notes	وشەکان بژمێرە لە سندوقەکانی دەق و تێبینییەکاندا
 	Courtesy Title	ناونیشانی ڕێز
@@ -586,7 +586,7 @@ numerals	Context	چوارچێوە
 	Curved Connector	بەستەرەوەی چەماوە
 	Custom dictionary	فەرهەنگی تایبەت
 	Custom Document Properties	تایبەتمەندییەکانی بەڵگەنامەی تایبەت
-	Custom Margins…	پەراوێزی تایبەت…
+	Custom Margins…	قەراغی تایبەت…
 	Custom mark:	نیشانەی تایبەت:
 	Custom range	مەودای تایبەت
 	Custom size	قەبارەی تایبەت
@@ -607,7 +607,7 @@ numerals	Context	چوارچێوە
 	Dark Mode	دۆخی تاریک
 	Dark page (white text on black)	پەڕەی تاریک (دەقی سپی لەسەر ڕەش)
 	Dark Red	سووری تاریک
-	Dark Variations	جیاوازییە تاریکەکان
+	Dark Variations	گۆڕاوە تاریکەکان
 	Dark with Shadow	تاریک لەگەڵ سێبەر
 	Dark Yellow	زەردی تاریک
 	Darker −20%	تاریکتر −20%
@@ -618,7 +618,7 @@ numerals	Context	چوارچێوە
 	Date Picker Content Control	کۆنترۆڵی ناوەڕۆکی هەڵبژاردنی بەروار
 	Day	ڕۆژ
 	Decimal	دەیی
-	Decorative objects only add visual interest: screen readers skip them.	شتە ڕازاوەکان تەنها سەرنجی بینراو زیاد دەکەن: خوێنەرەوەکانی شاشە پەڕیان پێدا دەکەن.
+	Decorative objects only add visual interest: screen readers skip them.	شتە ڕازاوەکان تەنها سەرنجی بینراو زیاد دەکەن: خوێنەرەوەکانی شاشە پشتگوێیان دەخەن.
 	Decrease Indent	چوونەژوورەوە کەم بکەرەوە
 	Deep	قووڵ
 	Default formatting	فۆرماتکردنی بنەڕەتی
@@ -650,7 +650,7 @@ numerals	Context	چوارچێوە
 	Delta over arrow	دێلتا بەسەر تیر
 	Demote	دابەزاندن
 	Demote to Body Text	دابەزێنە بۆ دەقی سەرەکی
-	Derivative as a limit	گرتە وەک سنوور
+	Derivative as a limit	داتاشراو وەک سنوور
 	Describe what this object shows, for people who can't see it.	باس بکە ئەم شتە چی نیشان دەدات، بۆ ئەو کەسانەی ناتوانن بیبینن.
 	Describe what this table shows, for people who can't see it.	باس بکە ئەم خشتەیە چی نیشان دەدات، بۆ ئەو کەسانەی ناتوانن بیبینن.
 	Design	دیزاین
@@ -742,7 +742,7 @@ numerals	Context	چوارچێوە
 	Downloading the {language} dictionary…	داگرتنی فەرهەنگی {language}…
 	Downloading…	داگرتن…
 	DRAFT	ڕەشنووس
-	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	چوارگۆشەیەک ڕابکێشە بۆ کێشانی خشتەیەک، یان هێڵێک بەسەر خانەکاندا بۆ دابەشکردنیان. Esc دەروەستێنێت.
+	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	چوارگۆشەیەک ڕابکێشە بۆ کێشانی خشتەیەک، یان هێڵێک بەسەر خانەکاندا بۆ دابەشکردنیان. Esc ڕادەوەستێنێت.
 	Draw Ink	نووسینی دەستی بکێشە
 	Draw Table	خشتە بکێشە
 	Draw\nTable	کێشانی\nخشتە
@@ -754,7 +754,7 @@ numerals	Context	چوارچێوە
 	Drop Cap Options…	هەڵبژاردەکانی پیتی دەستپێک…
 	drop caps can't go in a table	پیتەکانی دەستپێک ناتوانرێن بچنە ناو خشتەیەک
 	Drop-Down List Content Control	کۆنترۆڵی ناوەڕۆکی پێڕستی دابەزێنراو
-	Dropped	فڕێدرا
+	Dropped	داکەوتوو
 	Drops all formatting and pastes plain text.	هەموو فۆرماتکردنەکان لادەبەرێت و دەقی سادە دەلکێنێت.
 	Dutch, Nederlands or nl	هۆڵەندی، Nederlands یان nl
 	E-mail Messages	نامەکانی ئیمەیل
@@ -776,7 +776,7 @@ numerals	Context	چوارچێوە
 	Edit\nRecipient List	دەستکاریکردنی\nپێڕستی وەرگرەکان
 	Edited	دەستکاریکرا
 	Editing endnote	دەستکاریکردنی کۆتایینووس
-	Editing footnote	دەستکاریکردنی پێنووس
+	Editing footnote	دەستکاریکردنی پەراوێز
 	Editing header/footer	دەستکاریکردنی سەرپەڕە/ژێرپەڕە
 	Editing in this document is restricted.	دەستکاریکردن لەم بەڵگەنامەیەدا سنووردارە.
 	Editing is blocked in Viewing mode.	دەستکاریکردن لە دۆخی بینیندا بلۆک کراوە.
@@ -785,8 +785,8 @@ numerals	Context	چوارچێوە
 	Editor	دەستکاریکەر
 	Egypt	میسر
 	El Salvador	ئێلسەلڤادۆر
-	Elbow Arrow Connector	بەستەرەوەی تیری ئەنگوستیلە
-	Elbow Connector	بەستەرەوەی ئەنگوستیلە
+	Elbow Arrow Connector	بەستەرەوەی تیری ئانیشکی
+	Elbow Connector	بەستەرەوەی ئانیشکی
 	Emphasis	جەختکردنەوە
 	Empty Matrices	ماتریکسە بۆشەکان
 	Enclose Characters	پیتەکان بپۆشە
@@ -799,7 +799,7 @@ numerals	Context	چوارچێوە
 	Endnote Reference	ئاماژەی کۆتایینووس
 	Endnote Text	دەقی کۆتایینووس
 	Endnotes	کۆتایینووسەکان
-	Endnotes to footnotes	کۆتایینووسەکان بۆ پێنووسەکان
+	Endnotes to footnotes	کۆتایینووسەکان بۆ پەراوێزەکان
 	English (Australia)	ئینگلیزی (ئوسترالیا)
 	English (Canada)	ئینگلیزی (کانادا)
 	English (India)	ئینگلیزی (هیندستان)
@@ -906,10 +906,10 @@ numerals	Context	چوارچێوە
 	First row of data contains column headers	یەکەم ڕیزی داتا سەردێڕی ستوونەکانی تێدایە
 	Fix Position on Page	شوێن لەسەر پەڕە جێگیر بکە
 	Fixed Column Width	پانی ستوونی جێگیر
-	Float	سەلکە
+	Float	سەرئاوکەوتوو
 	Floor	زەوی
 	Folder path	ڕێڕەوی بوخچە
-	Follow number with:	ژمارەکە بەمە بشۆ:
+	Follow number with:	دوای ژمارە دابنێ:
 	Font Color	ڕەنگی خەت
 	Font color	ڕەنگی خەت
 	Font color:	ڕەنگی خەت:
@@ -917,12 +917,12 @@ numerals	Context	چوارچێوە
 	Font: {font}	خەت: {font}
 	Font…	خەت…
 	Footer	ژێرپەڕە
-	Footnote and Endnote	پێنووس و کۆتایینووس
-	Footnote Reference	ئاماژەی پێنووس
-	Footnote Text	دەقی پێنووس
-	Footnotes	پێنووسەکان
-	Footnotes and endnotes	پێنووسەکان و کۆتایینووسەکان
-	Footnotes to endnotes	پێنووسەکان بۆ کۆتایینووسەکان
+	Footnote and Endnote	پەراوێز و کۆتایینووس
+	Footnote Reference	ئاماژەی پەراوێز
+	Footnote Text	دەقی پەراوێز
+	Footnotes	پەراوێزەکان
+	Footnotes and endnotes	پەراوێزەکان و کۆتایینووسەکان
+	Footnotes to endnotes	پەراوێزەکان بۆ کۆتایینووسەکان
 	For which item:	بۆ کام بەند:
 	Format Page Numbers	فۆرماتی ژمارەکانی پەڕە بکە
 	Format Page Numbers…	فۆرماتی ژمارەکانی پەڕە بکە…
@@ -1086,16 +1086,16 @@ numerals	Hindi	هیندی
 	Ignore words with numbers	وشەکانی ژمارەدار پشتگوێ بخە
 	Illustrations	وێنەکارییەکان
 	Immersive	قووڵ
-	Immersive Reader	خوێنەرەوەی قووڵ
-	Immersive\nReader	خوێنەرەوەی\nقووڵ
+	Immersive Reader	خوێنەرەوەی سەرنجڕاکێش
+	Immersive\nReader	خوێنەرەوەی\nسەرنجڕاکێش
 	Imported 1 source	1 سەرچاوە هاوردەکرا
 	Imported {n} sources	{n} سەرچاوە هاوردەکرا
 	In Default apps, choose WordCraft for the document types you want it to open.	لە ئەپەکانی بنەڕەتدا، WordCraft بۆ ئەو جۆرە بەڵگەنامانە هەڵبژێرە کە دەتەوێت بیکاتەوە.
 	In equations, typing a name after a backslash replaces it with its symbol.	لە هاوکێشەکاندا، نووسینی ناوێک دوای بەکسلاش هێماکەی دەگۆڕێت.
 	In Front of Text	لە پێش دەق
 	In Line with Text	لە هێڵ لەگەڵ دەق
-	In margin	لە پەراوێزدا
-	In the margin	لە پەراوێزدا
+	In margin	لە قەراغدا
+	In the margin	لە قەراغدا
 	Include label and number	نیشانە و ژمارە لەخۆ بگرە
 	Include level number from:	ژمارەی ئاست لەخۆ بگرە لە:
 	Include page numbers	ژمارەکانی پەڕە لەخۆ بگرە
@@ -1132,7 +1132,7 @@ numerals	Hindi	هیندی
 	Insert Columns to the Right	ستوون لە ڕاستەوە بخەرە ناو
 	Insert Date Field	خانەی بەروار بخەرە ناو
 	Insert Endnote	کۆتایینووس بخەرە ناو
-	Insert Footnote	پێنووس بخەرە ناو
+	Insert Footnote	پەراوێز بخەرە ناو
 	Insert Hyperlink	هایپەرلینک بخەرە ناو
 	Insert Index	پێڕست بخەرە ناو
 	Insert Left	لە چەپ بخەرە ناو
@@ -1152,14 +1152,14 @@ numerals	Hindi	هیندی
 	Insert Structure	پێکهاتە بخەرە ناو
 	Insert Symbol	هێما بخەرە ناو
 	Insert Table	خشتە بخەرە ناو
-	Insert Table of Authorities	خشتەی دەسەلاتدارەکان بخەرە ناو
+	Insert Table of Authorities	خشتەی سەرچاوە یاساییەکان بخەرە ناو
 	Insert Table of Figures	خشتەی وێنەکان بخەرە ناو
 	Insert Table…	خشتە بخەرە ناو…
 	Insert Time Field	خانەی کات بخەرە ناو
 	Insert\nAbove	خستنەناو لە\nسەرەوە
 	Insert\nCaption	خستنەناوی\nژێرنووس
 	Insert\nCitation	خستنەناوی\nئاماژە
-	Insert\nFootnote	خستنەناوی\nپێنووس
+	Insert\nFootnote	خستنەناوی\nپەراوێز
 	Insertions and Deletions	خستنەناوەکان و سڕینەوەکان
 	Insertions:	خستنەناوەکان:
 	Inside Borders	چوارچێوەکانی ناوەوە
@@ -1185,8 +1185,8 @@ numerals	Hindi	هیندی
 	Intense Reference	ئاماژەی توند
 	Interface language:	زمانی ڕووکار:
 	Interface size:	قەبارەی ڕووکار:
-	Interface theme:	شێوازی ڕووکار:
-	Interface\nTheme	شێوازی\nڕووکار
+	Interface theme:	ڕووکار:
+	Interface\nTheme	ڕووکار
 	Internet addresses as links	ناونیشانەکانی ئینتەرنێت وەک بەستەر
 	Intersection with Limits	یەکتربڕین لەگەڵ سنوورەکان
 	Intersection with Lower Limit	یەکتربڕین لەگەڵ سنووری خوارەوە
@@ -1271,7 +1271,7 @@ numerals	Hindi	هیندی
 	Left border	چوارچێوەی چەپ
 	Left Bracket Twice	کەوانەی چەپ دوو جار
 	Left indent	چوونەژوورەوەی چەپ
-	Left Margin	پەراوێزی چەپ
+	Left Margin	قەراغی چەپ
 	Left Only	تەنها چەپ
 	Left Right Arrow Above	تیری چەپ-ڕاست لە سەرەوە
 	Left Right Arrow with Text Above	تیری چەپ-ڕاست لەگەڵ دەق لە سەرەوە
@@ -1291,7 +1291,7 @@ template	Letter	نامە
 	Letter   8.50" × 11.00"	Letter   8.50" × 11.00"
 	Letter headings	سەردێڕەکانی نامە
 	Letter template	قاڵبی نامە
-	Letter-Like Symbols	هێماکانەی وەک پیت
+	Letter-Like Symbols	هێماکانی وەک پیت
 	Letters	پیتەکان
 	Level 5	ئاستی 5
 	Level 6	ئاستی 6
@@ -1423,7 +1423,7 @@ template	Letter	نامە
 	Midline Dots	خاڵەکانی ناوەڕاستی هێڵ
 	Minus Equal	کەمکردنەوە یەکسان
 	Mirror indents	چوونەژوورەوەکان ئاوێنە بکە
-	Mirror margins	پەراوێزەکان ئاوێنە بکە
+	Mirror margins	قەراغەکان ئاوێنە بکە
 	Mirrored	ئاوێنەکراو
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT یان Apache-2.0. مافی لەبەرگرتنەوە (c) 2026 تیمی ArtCraft و بەشداربووانی WordCraft.
 	MLA	MLA
@@ -1462,7 +1462,7 @@ template	Letter	نامە
 	Move with Text	لەگەڵ دەق بجووڵێنە
 	Moved from	جووڵێنرا لە
 	Moved from:	جووڵێنرا لە:
-	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	شتە جووڵێنراوەکان دەلکێن بە لایەکان و ناوەڕاستی پەڕە، پەراوێزەکان و شتەکانی تر. Alt دابگرە بۆ جووڵانی ئازاد.
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	شتە جووڵێنراوەکان دەلکێن بە لایەکان و ناوەڕاستی پەڕە، قەراغەکان و شتەکانی تر. Alt دابگرە بۆ جووڵانی ئازاد.
 	Moved to	جووڵێنرا بۆ
 	Moved to:	جووڵێنرا بۆ:
 	Moves	جووڵانەکان
@@ -1507,7 +1507,7 @@ template	Letter	نامە
 	New\nWindow	پەنجەرەی\nنوێ
 	Next Comment	لێدوانی داهاتوو
 	Next Field	خانەی داهاتوو
-	Next Footnote	پێنووسی داهاتوو
+	Next Footnote	پەراوێزی داهاتوو
 	Next Record	تۆماری داهاتوو
 	Next Section	بەشی داهاتوو
 	Next Sentence	ڕستەی داهاتوو
@@ -1583,7 +1583,7 @@ template	Letter	نامە
 	nothing is selected	هیچ هەڵنەبژێردراوە
 	Nothing of this type in the document.	هیچ شتێک لەم جۆرە لە بەڵگەنامەکەدا نییە.
 	Now used by {command}	ئێستا لەلایەن {command} بەکاردێت
-	Nudge	پاڵنەدان
+	Nudge	پاڵنانی کەم
 	Num Occurrences	ژمارەی ڕوودان
 	Number alignment:	هاوتەریبکردنی ژمارە:
 	Number format	فۆرماتی ژمارە
@@ -1593,7 +1593,7 @@ template	Letter	نامە
 	Number of the section the field sits in	ژمارەی ئەو بەشەی خانەکە تێیدایە
 	Number only, without the label's words	تەنها ژمارە، بەبێ وشەکانی نیشانەکە
 	Number style for this level:	شێوازی ژمارە بۆ ئەم ئاستە:
-	Number the equation; the number sits at the right margin (or type # then the number)	هاوکێشەکە ژمارە بکە؛ ژمارەکە لە پەراوێزی ڕاست دادەنیشێت (یان # بنووسە پاشان ژمارەکە)
+	Number the equation; the number sits at the right margin (or type # then the number)	هاوکێشەکە ژمارە بکە؛ ژمارەکە لە قەراغی ڕاست دادەنیشێت (یان # بنووسە پاشان ژمارەکە)
 	Numbering	ژمارەکردن
 	Numbering:	ژمارەکردن:
 	Numbering…	ژمارەکردن…
@@ -1691,7 +1691,7 @@ spacing	Open	فراوانکراو
 	Page Number Format	فۆرماتی ژمارەی پەڕە
 	Page number style	شێوازی ژمارەی پەڕە
 	Page numbering	ژمارەکردنی پەڕە
-	Page numbers at the right margin	ژمارەکانی پەڕە لە پەراوێزی ڕاست
+	Page numbers at the right margin	ژمارەکانی پەڕە لە قەراغی ڕاست
 	Page on which a bookmarked passage falls	ئەو پەڕەیەی پارچەیەکی نیشانەکراو لەسەری دەکەوێت
 	Page Setup	ڕێکخستنی پەڕە
 	Page title	ناونیشانی پەڕە
@@ -1829,7 +1829,7 @@ spacing	Open	فراوانکراو
 	Put the caret in a content control first.	سەرەتا نیشانەکەر لە کۆنترۆڵی ناوەڕۆکێکدا دابنێ.
 	Put the default commands back on the Quick Access Toolbar?	فەرمانە بنەڕەتییەکان بگەڕێنرێنەوە بۆ شریتی ئامرازی دەستگەیشتنی خێرا؟
 	Qatar	قەتەر
-	Quadratic Root	ڕەگی دووجا
+	Quadratic Root	ڕەگی هاوکێشەی دووجا
 	Quick Access Toolbar	شریتی ئامرازی دەستگەیشتنی خێرا
 	Quick Parts	بەشە خێراکان
 	Quick Tables	خشتە خێراکان
@@ -1964,7 +1964,7 @@ spacing	Open	فراوانکراو
 	Right border	چوارچێوەی ڕاست
 	Right Bracket Twice	کەوانەی ڕاست دوو جار
 	Right indent	چوونەژوورەوەی ڕاست
-	Right Margin	پەراوێزی ڕاست
+	Right Margin	قەراغی ڕاست
 	Right Only	تەنها ڕاست
 	Right-to-left	ڕاست بۆ چەپ
 	Right-to-Left Section	بەشی ڕاست بۆ چەپ
@@ -2008,8 +2008,8 @@ spacing	Open	فراوانکراو
 	Scale to paper size	بپێوە بۆ قەبارەی کاغەز
 	Scatter	پەرشوبڵاو
 	Script	سکریپت
-	Scroll ribbon left	شریتی ئامرازەکان بۆ چەپ بگەڕێ
-	Scroll ribbon right	شریتی ئامرازەکان بۆ ڕاست بگەڕێ
+	Scroll ribbon left	شریتی ئامرازەکان بۆ چەپ بخزێنە
+	Scroll ribbon right	شریتی ئامرازەکان بۆ ڕاست بخزێنە
 	Search Commands	فەرمانەکان بگەڕێ
 	Search commands and help	فەرمان و یارمەتی بگەڕێ
 	Search document	بەڵگەنامە بگەڕێ
@@ -2030,7 +2030,7 @@ spacing	Open	فراوانکراو
 	select a chart first	سەرەتا هێلکارییەک هەڵبژێرە
 	select a connector first	سەرەتا بەستەرەوەیەک هەڵبژێرە
 	select a drawing canvas first	سەرەتا کانواسی وێنەکێشانێک هەڵبژێرە
-	select a floating picture or shape first	سەرەتا وێنەیەکی سەلکە یان شێوەیەک هەڵبژێرە
+	select a floating picture or shape first	سەرەتا وێنەیەکی سەرئاوکەوتوو یان شێوەیەک هەڵبژێرە
 	select a group first	سەرەتا کۆمەڵەیەک هەڵبژێرە
 	select a picture first	سەرەتا وێنەیەک هەڵبژێرە
 	Select a picture first.	سەرەتا وێنەیەک هەڵبژێرە.
@@ -2156,7 +2156,7 @@ spacing	Open	فراوانکراو
 	Shows a tree: each item below the item it belongs to.	درەختێک پیشان دەدات: هەر بەندێک لەژێر ئەو بەندەی کە پێی تعلق دەگرێت.
 	Shows items around a central idea: the first item is the centre.	بەندەکان لە دەوری بیرۆکەیەکی ناوەندی پیشان دەدات: یەکەم بەند ناوەڕاستە.
 	Shows items of equal weight as blocks in rows.	بەندەکانی هەمان کێش بە بلۆک لە ڕیزەکاندا پیشان دەدات.
-	Shows overlapping ideas as overlapping circles.	بیرۆکەکانی سەروەری بە بازنەی سەروەر پیشان دەدات.
+	Shows overlapping ideas as overlapping circles.	بیرۆکە بەیەکداچووەکان بە بازنەی بەیەکداچوو پیشان دەدات.
 	Shows parts of a whole as quadrants.	بەشەکانی تەواوێک بە چارەک پیشان دەدات.
 	Shows parts that build on each other, largest at the bottom.	بەشەکانی یەکتر بنیاتنەر پیشان دەدات، گەورەترین لە خوارەوە.
 	Shows steps in order, left to right, with arrows between them.	هەنگاوەکان بە ڕیز لە چەپ بۆ ڕاست لەگەڵ تیر لە نێوانیان پیشان دەدات.
@@ -2206,7 +2206,7 @@ spacing	Open	فراوانکراو
 	SmartArt	SmartArt
 	SmartArt Design	دیزاینی SmartArt
 	SmartArt Styles	شێوازەکانی SmartArt
-	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	گەڕانی نەرم و گەورەکردن، و پێڕست و دوگمەکان کە کاڵ دەبنەوە. کوژاو هەموو گۆڕانکارییەک یەکسەر پیشان دەدات.
+	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	خزاندنی نەرم و گەورەکردن، و پێڕست و دوگمەکان کە کاڵ دەبنەوە. کوژاو هەموو گۆڕانکارییەک یەکسەر پیشان دەدات.
 	Soft Edge	لای نەرم
 	Soft Edges	لایە نەرمەکان
 	Soft Glow	درەوشانەوەی نەرم
@@ -2214,7 +2214,7 @@ spacing	Open	فراوانکراو
 	Solid fill	پڕکردنەوەی ڕەق
 	Sometimes	هەندێ جار
 	Sort by:	ڕیزکردن بەپێی:
-	Sort order:	ڕیزی ڕیزکردن:
+	Sort order:	ڕیزبەندی ڕیزکردن:
 	Sort Recipients	وەرگرەکان ڕیز بکە
 	Source code: github.com/storytold/wordcraft	کۆدی سەرچاوە: github.com/storytold/wordcraft
 	Source Manager	بەڕێوەبەری سەرچاوە
@@ -2247,8 +2247,8 @@ spacing	Open	فراوانکراو
 	Split Cells	خانەکان دابەش بکە
 	Split Table	خشتە دابەش بکە
 	Spreadsheet Table	خشتەی سپرێدشییت
-	Square Root	ڕەگی چوارگۆشە
-	Square Root with Degree	ڕەگی چوارگۆشە لەگەڵ پلە
+	Square Root	ڕەگی دووجا
+	Square Root with Degree	ڕەگی دووجا لەگەڵ پلە
 	Square Union	یەکگرتنی چوارگۆشە
 	Stack Object	شتی کۆکراوە
 	Stack Object (Three)	شتی کۆکراوە (سێ)
@@ -2311,7 +2311,7 @@ spacing	Open	فراوانکراو
 	Surface Integral with Limits	ئینتێگراڵی ڕوو لەگەڵ سنوورەکان
 	Surface Integral with Stacked Limits	ئینتێگراڵی ڕوو لەگەڵ سنوورەکانی کۆکراوە
 	Swahili	سواحیلی
-	Swap footnotes and endnotes	پێنووس و کۆتایینووسەکان بگۆڕە
+	Swap footnotes and endnotes	پەراوێز و کۆتایینووسەکان بگۆڕە
 	Swedish	سویدی
 	Switch Modes	دۆخەکان بگۆڕە
 	Switch Windows	پەنجەرەکان بگۆڕە
@@ -2397,7 +2397,7 @@ numerals	System	سیستەم
 	The document or selection changed. Check again to continue.	بەڵگەنامە یان هەڵبژاردە گۆڕا. دووبارە پشکنین بکە بۆ بەردەوامبوون.
 	The document will be saved with a password. Save it to protect it.	بەڵگەنامەکە بە وشەی نهێنی پاشەکەوت دەکرێت. پاشەکەوتی بکە بۆ پاراستنی.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	ئەو بەڵگەنامەیەی دەستکاری دەکەیت ناو و بەروارەکان دەپارێزێت؛ تەنها فایلە پاشەکەوتکراوەکە لێیان دەردەهێنێت.
-	The margins don't fit on a page this size; make the margins smaller first.	پەراوێزەکان لە پەڕەیەکی ئەم قەبارەیەدا جێ نابن؛ سەرەتا پەراوێزەکان بچووکتر بکە.
+	The margins don't fit on a page this size; make the margins smaller first.	قەراغەکان لە پەڕەیەکی ئەم قەبارەیەدا جێ نابن؛ سەرەتا قەراغەکان بچووکتر بکە.
 	The measurement must be between {min} and {max}.	پێوانەکە دەبێت لە نێوان {min} و {max} بێت.
 	The new style takes the formatting of the current paragraph.	شێوازە نوێیەکە فۆرماتکردنی پاراگرافی ئێستا وەردەگرێت.
 	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	قاڵبی Normal نەخوێندرایەوە، بۆیە ئەم بەڵگەنامەیە فۆرماتکردنی دامەزراوی WordCraft بەکاردەهێنێت.
@@ -2407,7 +2407,7 @@ numerals	System	سیستەم
 	the paragraph starts with a space	پاراگرافەکە بە بۆشاییەوە دەست پێدەکات
 	The password is optional; without it anyone can stop the protection.	وشەی نهێنی ئارەزوومەندانەیە؛ بەبێ ئەو هەرکەسێک دەتوانێت پاراستنەکە بوەستێنێت.
 	The password is removed. Save the document to keep the change.	وشەی نهێنی لابرا. بەڵگەنامەکە پاشەکەوت بکە بۆ پاراستنی گۆڕانکارییەکە.
-	The printer, two-sided printing and pages per sheet are chosen in that dialog.	چاپکەر، چاپکردنی دوولایەنە و پەڕەی هەر پەڕەیەک لەو پەنجەرەیەدا هەڵدەبژێردرێن.
+	The printer, two-sided printing and pages per sheet are chosen in that dialog.	چاپکەر، چاپکردنی دوولایەنە و ژمارەی پەڕە لە هەر گەڵایەکدا لەو پەنجەرەیەدا هەڵدەبژێردرێن.
 	The recipient-list field that fills each part of an address block and greeting line.	ئەو خانەیەی پێڕستی وەرگرەکان کە هەر بەشێکی بلۆکی ناونیشان و دێڕی سڵاوکردن پڕ دەکاتەوە.
 	The spelling and grammar check is complete.	پشکنینی ڕێنووس و ڕێزمان تەواو بوو.
 	The spelling and hyphenation data WordCraft uses, and their licences.	ئەو داتایەی ڕێنووس و هایفێنکردن کە WordCraft بەکاری دەهێنێت، و مۆڵەتەکانیان.
@@ -2475,7 +2475,7 @@ preview	Title	ناونیشان
 	Top and Bottom	سەرەوە و خوارەوە
 	Top Border	چوارچێوەی سەرەوە
 	Top Left Cell	خانەی سەرەوەی چەپ
-	Top Margin	پەراوێزی سەرەوە
+	Top Margin	قەراغی سەرەوە
 	Top of Page	سەرەوەی پەڕە
 	Top of the Document	سەرەوەی بەڵگەنامە
 	Top Right Cell	خانەی سەرەوەی ڕاست
@@ -2548,8 +2548,8 @@ preview	Title	ناونیشان
 	Unions and Intersections	یەکگرتنەکان و یەکتربڕینەکان
 	United Kingdom	شانشینی یەکگرتوو
 	United States	ویلایەتە یەکگرتووەکان
-	Unlink Fields	بەستەری خانەکان بکەرەوە
-	Unlink\nCitations	بەستەرنەکردنەوەی\nئاماژەکان
+	Unlink Fields	لابردنی بەستەری خانەکان
+	Unlink\nCitations	لابردنی بەستەری\nئاماژەکان
 	Unlock Fields	خانەکان بکەرەوە
 	Up Diagonal Dots	خاڵە لارەکانی سەرەوە
 	Up one level	ئاستێک بەرەو سەرەوە

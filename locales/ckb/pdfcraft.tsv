@@ -52,7 +52,7 @@
 	A diagonal CONFIDENTIAL watermark on every page.	نیشانەی ئاوی CONFIDENTIAL لار لەسەر هەموو پەڕەیەک.
 	a document must keep at least one page	بەڵگەنامە دەبێت لانیکەم یەک پەڕەی هەبێت
 	A document needs at least one page: copy instead	بەڵگەنامە لانیکەم پێویستی بە یەک پەڕەیە: لە جیاتی ئەوە کۆپی بکە
-	A font isn't embedded	فۆنتێک تێکەڵ نەکراوە
+	A font isn't embedded	فۆنتێک تێنەخستراویە
 	A form field has additional actions	خانەیەکی فۆڕم کرداری زیادەی هەیە
 	A link	بەستەر
 	A link or special file, which isn't followed	A link or special file, which isn't followed
@@ -262,7 +262,7 @@ calendar date	April	نیسان
 	Arrange image	ڕێکخستنی وێنە
 	Ask about this document	پرسیار لەبارەی ئەم بەڵگەنامەیە
 	Ask before a document opens in Full Screen mode	پرسیار بکە پێش ئەوەی بەڵگەنامەیەک لە دۆخی شاشەی پڕدا بکرێتەوە
-	Asks GitHub for the latest release. Nothing is downloaded or installed automatically.	لە GitHub دەپرسێت بۆ نوێترین وەشان. هیچ شتێک بە شێوەی خۆکار داگیر ناکرێت یان دادەمەزرێنرێت.
+	Asks GitHub for the latest release. Nothing is downloaded or installed automatically.	لە GitHub دەپرسێت بۆ نوێترین وەشان. هیچ شتێک بە شێوەی خۆکار دابەزێنرێت یان دادەمەزرێنێت.
 	Associated with content	بەستراوە بە ناوەڕۆکەوە
 	At least one signature has problems.	لانیکەم واژوویەک کێشەی هەیە.
 	At least one signature is invalid.	لانیکەم واژوویەک نادروستە.
@@ -330,7 +330,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Box	سندووق
 	Brightness	Brightness
 	Bring All to Front	هێنانی هەموو بۆ پێشەوە
-	Bring forward	چینێک بۆ پێشەوە
+	Bring forward	بەرەو پێش بهێنە
 	Bring to front	بۆ پێشەوە
 	Bring your own model (off by default)	مۆدێلی خۆت بهێنە (بە بنەڕەت کوژاوەتەوە)
 	Browser's print dialog	دیالۆگی چاپکردنی وێبگەڕ
@@ -670,9 +670,9 @@ key	Ctrl	Ctrl
 	Cut {what}	{what} بڕدرا
 	Cuts each page to its printed area, turns it upright and fits it to the sheet without stretching. One label per sheet.	هەر پەڕەیەک دەبڕێتەوە بۆ ناوچە چاپکراوەکەی، ڕاست دەکرێتەوە و بەبێ کێشانەوە بۆ کاغەزەکە دەگونجێنرێت. یەک نیشانە بۆ هەر کاغەزێک.
 	Dark gray	خۆڵەمێشیی تاریک
-	Dark gray theme	تیمی خۆڵەمێشیی تاریک
+	Dark gray theme	ڕووکاری خۆڵەمێشیی تاریک
 	Dark ink	مەرەکەبی تاریک
-	Dark theme	تیمی تاریک
+	Dark theme	ڕووکاری تاریک
 	Dashed	خاڵخاڵی
 	Data Encipherment	کۆدکردنی داتا
 	Date field	خانەی بەروار
@@ -754,7 +754,7 @@ key	Delete	Delete
 	Discard User Data	فڕێدانی داتاکانی بەکارهێنەر
 	Dismiss	پشتگوێخستن
 	Display name	ناوی پیشاندراو
-	Display theme	تیمی پیشاندان
+	Display theme	ڕووکاری پیشاندان
 	Distinguished name	ناوی جیاکراوە
 	Distribute	دابەشکردن
 	Distribute fields	دابەشکردنی خانەکان
@@ -788,7 +788,7 @@ key	Delete	Delete
 	Done adding text	تەواوبوونی زیادکردنی دەق
 	Double-click	دوو کرتە
 	Download historical OCR add-on (13 MB)	داگرتنی پاشکۆی OCRی مێژوویی (١٣ مێگابایت)
-	Downloaded {name}	{name} داگیرا
+	Downloaded {name}	{name} دابەزێنرا
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	{n} PDF دابەزێنرا|{n} PDF دابەزێنرا
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	داگرتنی پێوەکراوەکان لە وێبدا لەگەڵ M3.10 بەردەست دەبێت ({n} بایت ئامادەیە)
 	Downsample to	کەمکردنەوەی ڕوونی بۆ
@@ -874,7 +874,7 @@ comment menu	Edit	دەستکاریکردن
 	Encrypt with certificate	کۆدکردن بە بڕوانامە
 	Encryption	کۆدکردن
 key	End	End
-	End entity	قیتەعی کۆتایی
+	End entity	قەوارەی کۆتایی
 	Endpoints	خاڵەکانی کۆتایی
 	English	ئینگلیزی
 	Enhance camera image	باشترکردنی وێنەی کامێرا
@@ -905,7 +905,7 @@ key	Esc	Esc
 	Exclude images smaller than	دەرهێنانی ئەو وێنانەی بچووکترن لە
 	Exclude tagged code blocks	دەرکردنی بلۆکە کۆدە تاگکراوەکان
 	Exclude tagged tables	دەرکردنی خشتە تاگکراوەکان
-	Exclusions use PDF tags. Untagged tables and code remain included. Image exclusion also removes invisible text.	دەرکردنەکان تاگەکانی PDF بەکاردەهێنن. خشتە و کۆدە بێ تاگەکان بە شمێندراوی دەمێننەوە. دەرکردنی وێنە دەقی نادیاریش لادەبات.
+	Exclusions use PDF tags. Untagged tables and code remain included. Image exclusion also removes invisible text.	دەرکردنەکان تاگەکانی PDF بەکاردەهێنن. خشتە و کۆدە بێ تاگەکان بە تێداچوویی دەمێننەوە. دەرکردنی وێنە دەقی نادیاریش لادەبات.
 	Execute a menu item	جێبەجێکردنی بابەتێکی پێڕست
 	Expand all	فراوانکردنی هەموو
 	Expand all bookmarks	فراوانکردنی هەموو دڵخوازەکان
@@ -1128,7 +1128,7 @@ calendar weekday	Fr	هەینی
 	Hidden layers	چینە شاراوەکان
 	Hidden tools stay available from the menus, the mode tabs and keyboard shortcuts.	ئامرازە شاراوەکان لە لیستەکان، تابەکانی دۆخ و کورتەڕێگاکانی تەختەکلیلەوە بەردەست دەمێننەوە.
 	Hide a field	شاردنەوەی خانە
-	Hide all comments	شارینەوەی هەموو لێدوانەکان
+	Hide all comments	شاردنەوەی هەموو لێدوانەکان
 	Hide field highlights	شاردنەوەی هایلایتی خانەکان
 	Hide gaps to join page edges. Margins inside the PDF remain unchanged.	شاردنەوەی بۆشاییەکان بۆ لکاندنی لێواری پەڕەکان. پەراوێزەکانی ناو PDF وەک خۆیان دەمێننەوە.
 	Hide hover previews for highlights without comment text	شاردنەوەی پێشبینینەکانی هۆڤەر بۆ ئەو هایلایتانەی دەقی لێدوانیان نییە
@@ -1306,7 +1306,7 @@ certificate	Key usage	بەکارهێنانی کلیل
 	Light blue	شینی کاڵ
 	Light gray	خۆڵەمێشیی ڕووناک
 	Light ink	مەرەکەبی ڕوون
-	Light theme	تیمی ڕووناک
+	Light theme	ڕووکاری ڕووناک
 	Like macOS (fuller strokes, sub-pixel placement)	وەک macOS (هێڵی پڕتر، شوێنی ژێرپیکسڵ)
 	Limit of	سنووری
 	Line delta	جیاوازی هێڵەکان
@@ -1340,7 +1340,7 @@ certificate	Key usage	بەکارهێنانی کلیل
 	Load to edit	Load to edit
 	Loading {name}…	Loading {name}…
 	Loading…	بارکردن…
-	Local cross-PDF links require the desktop app	بەستەرە نێوان-PDF ـە ناوخۆییەکان پێویستیان بە ئەپی سەر مێزە
+	Local cross-PDF links require the desktop app	بەستەرە نێوان-PDF ـە ناوخۆییەکان پێویستیان بە ئەپی دێسکتۆپە
 	Location: 	شوێن: 
 	Lock and save	جێگیرکردن و پاشەکەوتکردن
 	Lock comment	قفڵکردنی لێدوان
@@ -1727,7 +1727,7 @@ animation effects	On	چالاک
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	پەڕەکانی {pages} پڕکردنەوەیەکی سپیی خۆیان هەیە کە پاشبنەماکە دەشارێتەوە. جێگرتنەوە
 	Pages:	پەڕەکان:
 	Pages: {k} of {n}	پەڕەکان: {k} لە {n}
-	Pan & zoom	پانیۆڕاما و زووم
+	Pan & zoom	ڕاکێشان و زووم
 	Panel layout could not be restored: {error}	شێوازی پانێڵەکان نەگەڕێنرایەوە: {error}
 	Panel move was not applied: {error}	گواستنەوەی پانێڵ جێبەجێ نەکرا: {error}
 	Paper:	کاغەز:
@@ -2194,7 +2194,7 @@ calendar weekday	Sa	شەممە
 	Selection	هەڵبژاردن
 	Self-signed	واژووکراو بە خۆی
 certificate	Self-signed	خۆواژووکراو
-	Send backward	چینێک بۆ دواوە
+	Send backward	بۆ دواوە بنێرە
 	Send to back	بۆ دواوە
 	Sending sheet {s} of {n} to {printer}…	لە ناردنی پەڕەی {s} لە {n} بۆ {printer}دایە…
 	Sending to {printer}…	لە ناردن بۆ {printer}دایە…
@@ -2244,7 +2244,7 @@ key	Shift	Shift
 	Shift- or Ctrl/Command-click to select several fields.	بۆ هەڵبژاردنی چەند خانەیەک کرتە بە Shift یان Ctrl/Command بکە.
 	Shift-click to select several objects. Drag empty space to select an area.	کرتە بە Shift بکە بۆ هەڵبژاردنی چەند تەنێک. لە بۆشاییەکی بەتاڵدا ڕابکێشە بۆ هەڵبژاردنی ناوچەیەک.
 	ships in milestone {m}	لە قۆناغی {m} دەردەچێت
-	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	شریتێکی ناونیشانی سادە بۆ دوگمەکانی پەنجەرە پیشان بدە لە جیاتی شریتی بازدەرەکان. GNOME شریتی ناونیشان بۆ ئەپەکان ناکێشێت، بۆیە ئەمە شوێنی تیمی خۆی ناکەوێت.
+	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	شریتێکی ناونیشانی سادە بۆ دوگمەکانی پەنجەرە پیشان بدە لە جیاتی شریتی بازدەرەکان. GNOME شریتی ناونیشان بۆ ئەپەکان ناکێشێت، بۆیە ئەمە شوێنی ڕووکاری خۆی ناکەوێت.
 	Show a field	پیشاندانی خانە
 	Show a notice when a document is secured	پیشاندانی ئاگادارکردنەوە کاتێک بەڵگەنامەیەک پارێزراوە
 	Show All	پیشاندانی هەمووی
@@ -2304,7 +2304,7 @@ key	Shift	Shift
 	Signer	واژووکەر
 	Signer's name	ناوی واژووکەر
 	Signing time	کاتی واژووکردن
-	Signing time is from the clock on the signer's computer.	کاتی واژووکردن لە کاتژمێری کۆمپیوتەری واژووکەرەوەیە.
+	Signing time is from the clock on the signer's computer.	کاتی واژووکردن لە کاتژمێری کۆمپیوتەری واژۆکەرەکە.
 	Simplified field notation:	نیشانەکردنی سادەکراوی خانەکان:
 	Single file	یەک فایل
 	Single Page	تاکە پەڕە
@@ -2326,7 +2326,7 @@ scroll speed	Slow	هێواش
 	Soft dark gray	خۆڵەمێشی تاریکی نەرم
 	Solid	پتەو
 	Some bookmarks are not shown here: the panel lists a limited number, nested a limited depth.	هەندێک لە دڵخوازەکان لێرە پیشان نادرێن: پانێڵەکە ژمارەیەکی سنووردار پێڕست دەکات، بە قووڵییەکی سنوورداری نێوخستن.
-	Some content could not be classified safely and was kept in the count.	هەندێک ناوەڕۆک بە شێوەیەکی سەلامەت پۆلێن نەکرا و لە ژماردنەکەدا هێڵرایەوە.
+	Some content could not be classified safely and was kept in the count.	هەندێک ناوەڕۆک بە شێوەیەکی سەلامەت پۆلێن نەکرا و لە ژماردنەکەدا ماوە.
 	Some names are built as it runs	Some names are built as it runs
 	Some page content couldn't be read; snapping uses the rest.	بەشێک لە ناوەڕۆکی پەڕەکە نەخوێنرایەوە؛ لکاندن پاشماوەکە بەکاردەهێنێت.
 	Some pages contain no countable text. Scanned images need OCR first.	هەندێک پەڕە دەقی ژمێردراویان تێدا نییە. وێنە سکانکراوەکان سەرەتا پێویستیان بە OCR هەیە.
@@ -2382,7 +2382,7 @@ certificate	Subject	بابەت
 	Summarize comments	کورتکردنەوەی لێدوانەکان
 	Summarize Options	هەڵبژاردەکانی کورتکردنەوە
 	Swap width and height	گۆڕینەوەی پانی و بەرزی
-	Switch light / dark theme	گۆڕینی تیمی ڕووناک / تاریک
+	Switch light / dark theme	گۆڕینی ڕووکاری ڕووناک / تاریک
 	Switch the scanner off and on again, wait until it is ready, then choose Continue.	Switch the scanner off and on again, wait until it is ready, then choose Continue.
 	Switch the scanner off and on again, wait until it is ready, then choose Try again.	Switch the scanner off and on again, wait until it is ready, then choose Try again.
 	Switch to List view to change the pages it takes.	بگۆڕە بۆ بینینی پێڕست بۆ گۆڕینی ئەو پەڕانەی وەریاندەگرێت.
@@ -2445,7 +2445,7 @@ calendar weekday	Th	پێنجشەممە
 	TH and TD must be children of TR	TH و TD دەبێت منداڵی TR بن
 	Thai and Arabic use regular fallback fonts when available.	تایلەندی و عەرەبی کاتێک بەردەست بن فۆنتی جێگرەوەی ئاسایی بەکاردەهێنن.
 	That didn't work: an internal error stopped it ({m}).	ئەوە سەرنەکەوت: هەڵەیەکی ناوخۆیی ڕایگرت ({m}).
-	That didn't work: an internal error stopped it ({m}). Your documents are unchanged.	ئەوە سەرینەگرت: هەڵەیەکی ناوخۆیی وەستاندی ({m}). بەڵگەنامەکانت نەگۆڕان.
+	That didn't work: an internal error stopped it ({m}). Your documents are unchanged.	ئەوە سەرنەگرت: هەڵەیەکی ناوخۆیی وەستاندی ({m}). بەڵگەنامەکانت نەگۆڕان.
 	The bed scans one page at a time. Scan one front, flip it, then scan its reverse side.	The bed scans one page at a time. Scan one front, flip it, then scan its reverse side.
 	The certificate of {} does not allow this many CA certificates below it (path length), so it is not used to vouch for {}.	بڕوانامەی {} ڕێگە بەم ژمارەیە بڕوانامەی CA ـی لەژێر خۆیدا نادات (درێژی ڕێڕەو)، بۆیە بۆ پشتڕاستکردنەوەی {} بەکارناهێنرێت.
 	The certificate of {} is not a CA certificate that may issue certificates, so it is not used to vouch for {}.	بڕوانامەی {} بڕوانامەی CA نییە کە بتوانێت بڕوانامە دەربکات، بۆیە بۆ پشتڕاستکردنەوەی {} بەکارناهێنرێت.
@@ -2612,7 +2612,6 @@ calendar weekday	Th	پێنجشەممە
 	The window should show a meaningful title rather than the file name. Set a title and Initial View > Show: Document Title.	پەنجەرەکە دەبێت ناونیشانێکی بەمانا پیشان بدات لە جیاتی ناوی فایلەکە. ناونیشانێک دابنێ و لە بینینی سەرەتایی > پیشاندان: ناونیشانی بەڵگەنامە.
 	The window shows the file name, not the title (Initial View > Show)	پەنجەرەکە ناوی فایل پیشان دەدات، نەک ناونیشانەکە (بینینی سەرەتایی > پیشاندان)
 	The Windows store's digital IDs couldn't be listed: {e}	ناسنامە دیجیتاڵییەکانی کۆگای Windows نەتوانران ڕیز بکرێن: {e}
-	Theme	تیم
 	There are no other pages in that range.	هیچ پەڕەیەکی تر لەو مەودایەدا نییە.
 	there are no pages to print	هیچ پەڕەیەک نییە بۆ چاپکردن
 	There are no redaction marks (mark text, areas or pages first)	هیچ نیشانەی شاردنەوە نییە (سەرەتا دەق، ناوچە یان پەڕە نیشان بکە)
