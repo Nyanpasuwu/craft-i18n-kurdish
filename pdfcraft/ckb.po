@@ -257,7 +257,7 @@ msgid "A folder is asked for when a multiple-file run starts"
 msgstr ""
 
 msgid "A font isn't embedded"
-msgstr "فۆنتێک تێکەڵ نەکراوە"
+msgstr "فۆنتێک تێنەخستراویە"
 
 msgid "A form field has additional actions"
 msgstr "خانەیەکی فۆڕم کرداری زیادەی هەیە"
@@ -1245,7 +1245,7 @@ msgid "Asking {server}…"
 msgstr ""
 
 msgid "Asks GitHub for the latest release. Nothing is downloaded or installed automatically."
-msgstr "لە GitHub دەپرسێت بۆ نوێترین وەشان. هیچ شتێک بە شێوەی خۆکار داگیر ناکرێت یان دادەمەزرێنرێت."
+msgstr "لە GitHub دەپرسێت بۆ نوێترین وەشان. هیچ شتێک بە شێوەی خۆکار دابەزێنرێت یان دادەمەزرێنێت."
 
 msgid "Assistant"
 msgstr ""
@@ -1553,7 +1553,7 @@ msgid "Bring All to Front"
 msgstr "هێنانی هەموو بۆ پێشەوە"
 
 msgid "Bring forward"
-msgstr "چینێک بۆ پێشەوە"
+msgstr "بەرەو پێش بهێنە"
 
 msgid "Bring to front"
 msgstr "بۆ پێشەوە"
@@ -3024,7 +3024,7 @@ msgid "Cuts each page to its printed area, turns it upright and fits it to the s
 msgstr "هەر پەڕەیەک دەبڕێتەوە بۆ ناوچە چاپکراوەکەی، ڕاست دەکرێتەوە و بەبێ کێشانەوە بۆ کاغەزەکە دەگونجێنرێت. یەک نیشانە بۆ هەر کاغەزێک."
 
 msgid "Dark gray theme"
-msgstr "تیمی خۆڵەمێشیی تاریک"
+msgstr "ڕووکاری خۆڵەمێشیی تاریک"
 
 msgid "Dark Grey"
 msgstr ""
@@ -3042,7 +3042,7 @@ msgid "Dark PDF pages"
 msgstr ""
 
 msgid "Dark theme"
-msgstr "تیمی تاریک"
+msgstr "ڕووکاری تاریک"
 
 msgid "Data Encipherment"
 msgstr "کۆدکردنی داتا"
@@ -3389,7 +3389,7 @@ msgid "Disk {size}"
 msgstr ""
 
 msgid "Display theme"
-msgstr "تیمی پیشاندان"
+msgstr "ڕووکاری پیشاندان"
 
 msgid "DisplayDocTitle isn't true: the window shows the file name"
 msgstr ""
@@ -3551,7 +3551,7 @@ msgid "Download with Ollama"
 msgstr ""
 
 msgid "Downloaded {name}"
-msgstr "{name} داگیرا"
+msgstr "{name} دابەزێنرا"
 
 msgctxt "@plural"
 msgid "Downloaded {n} PDF"
@@ -3928,7 +3928,7 @@ msgid "End"
 msgstr "End"
 
 msgid "End entity"
-msgstr "قیتەعی کۆتایی"
+msgstr "قەوارەی کۆتایی"
 
 msgid "Endpoints"
 msgstr "خاڵەکانی کۆتایی"
@@ -4088,7 +4088,7 @@ msgid "Exclude tagged tables"
 msgstr "دەرکردنی خشتە تاگکراوەکان"
 
 msgid "Exclusions use PDF tags. Untagged tables and code remain included. Image exclusion also removes invisible text."
-msgstr "دەرکردنەکان تاگەکانی PDF بەکاردەهێنن. خشتە و کۆدە بێ تاگەکان بە شمێندراوی دەمێننەوە. دەرکردنی وێنە دەقی نادیاریش لادەبات."
+msgstr "دەرکردنەکان تاگەکانی PDF بەکاردەهێنن. خشتە و کۆدە بێ تاگەکان بە تێداچوویی دەمێننەوە. دەرکردنی وێنە دەقی نادیاریش لادەبات."
 
 msgid "Execute a menu item"
 msgstr "جێبەجێکردنی بابەتێکی پێڕست"
@@ -5135,7 +5135,7 @@ msgid "Hide a field"
 msgstr "شاردنەوەی خانە"
 
 msgid "Hide all comments"
-msgstr "شارینەوەی هەموو لێدوانەکان"
+msgstr "شاردنەوەی هەموو لێدوانەکان"
 
 msgid "Hide community card"
 msgstr ""
@@ -5873,7 +5873,7 @@ msgid "Light ink"
 msgstr "مەرەکەبی ڕوون"
 
 msgid "Light theme"
-msgstr "تیمی ڕووناک"
+msgstr "ڕووکاری ڕووناک"
 
 msgid "Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border"
 msgstr ""
@@ -5996,7 +5996,7 @@ msgid "Local and private"
 msgstr ""
 
 msgid "Local cross-PDF links require the desktop app"
-msgstr "بەستەرە نێوان-PDF ـە ناوخۆییەکان پێویستیان بە ئەپی سەر مێزە"
+msgstr "بەستەرە نێوان-PDF ـە ناوخۆییەکان پێویستیان بە ئەپی دێسکتۆپە"
 
 msgid "Location: "
 msgstr "شوێن: "
@@ -7765,7 +7765,7 @@ msgid "Pages: {k} of {n}"
 msgstr "پەڕەکان: {k} لە {n}"
 
 msgid "Pan & zoom"
-msgstr "پانیۆڕاما و زووم"
+msgstr "ڕاکێشان و زووم"
 
 msgid "Panel layout could not be restored: {error}"
 msgstr "شێوازی پانێڵەکان نەگەڕێنرایەوە: {error}"
@@ -9876,7 +9876,7 @@ msgid "Send"
 msgstr ""
 
 msgid "Send backward"
-msgstr "چینێک بۆ دواوە"
+msgstr "بۆ دواوە بنێرە"
 
 msgid "Send by email…"
 msgstr ""
@@ -10106,7 +10106,7 @@ msgid "ships in milestone {m}"
 msgstr "لە قۆناغی {m} دەردەچێت"
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
-msgstr "شریتێکی ناونیشانی سادە بۆ دوگمەکانی پەنجەرە پیشان بدە لە جیاتی شریتی بازدەرەکان. GNOME شریتی ناونیشان بۆ ئەپەکان ناکێشێت، بۆیە ئەمە شوێنی تیمی خۆی ناکەوێت."
+msgstr "شریتێکی ناونیشانی سادە بۆ دوگمەکانی پەنجەرە پیشان بدە لە جیاتی شریتی بازدەرەکان. GNOME شریتی ناونیشان بۆ ئەپەکان ناکێشێت، بۆیە ئەمە شوێنی ڕووکاری خۆی ناکەوێت."
 
 msgid "Show a field"
 msgstr "پیشاندانی خانە"
@@ -10382,7 +10382,7 @@ msgid "Signing time"
 msgstr "کاتی واژووکردن"
 
 msgid "Signing time is from the clock on the signer's computer."
-msgstr "کاتی واژووکردن لە کاتژمێری کۆمپیوتەری واژووکەرەوەیە."
+msgstr "کاتی واژووکردن لە کاتژمێری کۆمپیوتەری واژۆکەرەکە."
 
 msgid "Signing was cancelled; nothing was saved."
 msgstr ""
@@ -10512,7 +10512,7 @@ msgid "Some bookmarks are not shown here: the panel lists a limited number, nest
 msgstr "هەندێک لە دڵخوازەکان لێرە پیشان نادرێن: پانێڵەکە ژمارەیەکی سنووردار پێڕست دەکات، بە قووڵییەکی سنوورداری نێوخستن."
 
 msgid "Some content could not be classified safely and was kept in the count."
-msgstr "هەندێک ناوەڕۆک بە شێوەیەکی سەلامەت پۆلێن نەکرا و لە ژماردنەکەدا هێڵرایەوە."
+msgstr "هەندێک ناوەڕۆک بە شێوەیەکی سەلامەت پۆلێن نەکرا و لە ژماردنەکەدا ماوە."
 
 msgid "Some content could not be read for device colour"
 msgstr ""
@@ -10808,7 +10808,7 @@ msgid "Swap width and height"
 msgstr "گۆڕینەوەی پانی و بەرزی"
 
 msgid "Switch light / dark theme"
-msgstr "گۆڕینی تیمی ڕووناک / تاریک"
+msgstr "گۆڕینی ڕووکاری ڕووناک / تاریک"
 
 msgid "Switch page theme"
 msgstr ""
@@ -11049,7 +11049,7 @@ msgid "That didn't work: an internal error stopped it ({m})."
 msgstr "ئەوە سەرنەکەوت: هەڵەیەکی ناوخۆیی ڕایگرت ({m})."
 
 msgid "That didn't work: an internal error stopped it ({m}). Your documents are unchanged."
-msgstr "ئەوە سەرینەگرت: هەڵەیەکی ناوخۆیی وەستاندی ({m}). بەڵگەنامەکانت نەگۆڕان."
+msgstr "ئەوە سەرنەگرت: هەڵەیەکی ناوخۆیی وەستاندی ({m}). بەڵگەنامەکانت نەگۆڕان."
 
 msgid "That is the source file; choose another destination"
 msgstr ""

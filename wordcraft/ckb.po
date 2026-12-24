@@ -127,7 +127,7 @@ msgid "A file dialog is already open."
 msgstr "پەنجەرەیەکی فایل هەر ئێستا کراوەیە."
 
 msgid "A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team."
-msgstr "وەرگرێکی نووسینی بێبەرامبەر و سەرچاوەکراوە کە لە سفرەوە بە Rust نووسراوە.\nبەشێک لە Crafting Apps لە تیمی ArtCraft."
+msgstr "وشەسازێکی بێبەرامبەر و سەرچاوەکراوە کە لە سفرەوە بە Rust نووسراوە.\nبەشێک لە Crafting Apps لە تیمی ArtCraft."
 
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "کۆمەڵەیەک کە نووسینی دەستی Wordی تێدایە هێشتا ناتوانرێت هەڵبوەشێنرێتەوە"
@@ -938,7 +938,7 @@ msgid "Bottom Left Cell"
 msgstr "خانەی خوارەوەی چەپ"
 
 msgid "Bottom Margin"
-msgstr "پەراوێزی خوارەوە"
+msgstr "قەراغی خوارەوە"
 
 msgid "Bottom of Page"
 msgstr "خوارەوەی پەڕە"
@@ -998,7 +998,7 @@ msgid "Building Block Gallery Content Control"
 msgstr "کۆنترۆڵی ناوەڕۆکی گەلەری بلۆکی بیناسازی"
 
 msgid "Built in"
-msgstr "دامەزراو"
+msgstr "ناوخۆیی"
 
 msgid "Built-In"
 msgstr "دامەزراو"
@@ -1127,10 +1127,10 @@ msgid "Cell"
 msgstr "خانە"
 
 msgid "Cell Margins"
-msgstr "پەراوێزەکانی خانە"
+msgstr "قەراغەکانی خانە"
 
 msgid "Cell\nMargins"
-msgstr "پەراوێزەکانی\nخانە"
+msgstr "قەراغەکانی\nخانە"
 
 msgid "Center Glow"
 msgstr "درەوشانەوەی ناوەڕاست"
@@ -1412,7 +1412,7 @@ msgid "Clear Paragraph Formatting"
 msgstr "فۆرماتکردنی پاراگراف پاک بکەرەوە"
 
 msgid "Click a border between two cells to merge them. Esc stops."
-msgstr "کلیک لە چوارچێوەی نێوان دوو خانە بکە بۆ یەکخستنیان. Esc دەروەستێنێت."
+msgstr "کلیک لە چوارچێوەی نێوان دوو خانە بکە بۆ یەکخستنیان. Esc ڕادەوەستێنێت."
 
 msgid "Click an item to paste it."
 msgstr "کلیک لە بەندێک بکە بۆ لکاندنی."
@@ -1574,7 +1574,7 @@ msgid "Compared: {changes} changes"
 msgstr "بەراوردکرا: {changes} گۆڕانکاری"
 
 msgid "Comparing with another file needs the desktop app."
-msgstr "بەراوردکردن لەگەڵ فایلێکی تر ئەپی سەر شیزنگە پێویستە."
+msgstr "بەراوردکردن لەگەڵ فایلێکی تر پێویستی بە ئەپی دێسکتۆپە."
 
 msgid "Comparison settings"
 msgstr "ڕێکخستنەکانی بەراورد"
@@ -1604,7 +1604,7 @@ msgid "Connection sites"
 msgstr ""
 
 msgid "Container Title"
-msgstr "ناونیشانی گلدانکەر"
+msgstr "ناونیشانی چوارچێوە"
 
 msgid "Content Control at Selection"
 msgstr "کۆنترۆڵی ناوەڕۆک لە هەڵبژاردە"
@@ -1770,7 +1770,7 @@ msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "نەتوانرا {name} پاشەکەوت بکرێت، بۆیە هێشتا کراوەیە و هیچ ون نەبوو: {error}"
 
 msgid "Couldn't turn on downloading: {error}"
-msgstr "نەتوانرا دابەزاندن هەڵبکرێت: {error}"
+msgstr "نەتوانرا دابەزاندن چالاک بکرێت: {error}"
 
 msgid "Count by:"
 msgstr "ژماردن بەپێی:"
@@ -1869,7 +1869,7 @@ msgid "Custom Document Properties"
 msgstr "تایبەتمەندییەکانی بەڵگەنامەی تایبەت"
 
 msgid "Custom Margins…"
-msgstr "پەراوێزی تایبەت…"
+msgstr "قەراغی تایبەت…"
 
 msgid "Custom mark:"
 msgstr "نیشانەی تایبەت:"
@@ -1935,7 +1935,7 @@ msgid "Dark Red"
 msgstr "سووری تاریک"
 
 msgid "Dark Variations"
-msgstr "جیاوازییە تاریکەکان"
+msgstr "گۆڕاوە تاریکەکان"
 
 msgid "Dark with Shadow"
 msgstr "تاریک لەگەڵ سێبەر"
@@ -1971,7 +1971,7 @@ msgid "Decimal"
 msgstr "دەیی"
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
-msgstr "شتە ڕازاوەکان تەنها سەرنجی بینراو زیاد دەکەن: خوێنەرەوەکانی شاشە پەڕیان پێدا دەکەن."
+msgstr "شتە ڕازاوەکان تەنها سەرنجی بینراو زیاد دەکەن: خوێنەرەوەکانی شاشە پشتگوێیان دەخەن."
 
 msgid "Decorative Text"
 msgstr ""
@@ -2097,7 +2097,7 @@ msgid "Demote to Body Text"
 msgstr "دابەزێنە بۆ دەقی سەرەکی"
 
 msgid "Derivative as a limit"
-msgstr "گرتە وەک سنوور"
+msgstr "داتاشراو وەک سنوور"
 
 msgid "Describe what this object shows, for people who can't see it."
 msgstr "باس بکە ئەم شتە چی نیشان دەدات، بۆ ئەو کەسانەی ناتوانن بیبینن."
@@ -2397,7 +2397,7 @@ msgid "DRAFT"
 msgstr "ڕەشنووس"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
-msgstr "چوارگۆشەیەک ڕابکێشە بۆ کێشانی خشتەیەک، یان هێڵێک بەسەر خانەکاندا بۆ دابەشکردنیان. Esc دەروەستێنێت."
+msgstr "چوارگۆشەیەک ڕابکێشە بۆ کێشانی خشتەیەک، یان هێڵێک بەسەر خانەکاندا بۆ دابەشکردنیان. Esc ڕادەوەستێنێت."
 
 msgid "Draw Ink"
 msgstr "نووسینی دەستی بکێشە"
@@ -2433,7 +2433,7 @@ msgid "Drop-Down List Content Control"
 msgstr "کۆنترۆڵی ناوەڕۆکی پێڕستی دابەزێنراو"
 
 msgid "Dropped"
-msgstr "فڕێدرا"
+msgstr "داکەوتوو"
 
 msgid "Drops all formatting and pastes plain text."
 msgstr "هەموو فۆرماتکردنەکان لادەبەرێت و دەقی سادە دەلکێنێت."
@@ -2499,7 +2499,7 @@ msgid "Editing endnote"
 msgstr "دەستکاریکردنی کۆتایینووس"
 
 msgid "Editing footnote"
-msgstr "دەستکاریکردنی پێنووس"
+msgstr "دەستکاریکردنی پەراوێز"
 
 msgid "Editing header/footer"
 msgstr "دەستکاریکردنی سەرپەڕە/ژێرپەڕە"
@@ -2526,10 +2526,10 @@ msgid "El Salvador"
 msgstr "ئێلسەلڤادۆر"
 
 msgid "Elbow Arrow Connector"
-msgstr "بەستەرەوەی تیری ئەنگوستیلە"
+msgstr "بەستەرەوەی تیری ئانیشکی"
 
 msgid "Elbow Connector"
-msgstr "بەستەرەوەی ئەنگوستیلە"
+msgstr "بەستەرەوەی ئانیشکی"
 
 msgid "Emphasis"
 msgstr "جەختکردنەوە"
@@ -2571,7 +2571,7 @@ msgid "Endnotes"
 msgstr "کۆتایینووسەکان"
 
 msgid "Endnotes to footnotes"
-msgstr "کۆتایینووسەکان بۆ پێنووسەکان"
+msgstr "کۆتایینووسەکان بۆ پەراوێزەکان"
 
 msgid "English (Australia)"
 msgstr "ئینگلیزی (ئوسترالیا)"
@@ -2919,7 +2919,7 @@ msgid "Flat OpenDocument Text (*.fodt)"
 msgstr ""
 
 msgid "Float"
-msgstr "سەلکە"
+msgstr "سەرئاوکەوتوو"
 
 msgid "Floor"
 msgstr "زەوی"
@@ -2928,7 +2928,7 @@ msgid "Folder path"
 msgstr "ڕێڕەوی بوخچە"
 
 msgid "Follow number with:"
-msgstr "ژمارەکە بەمە بشۆ:"
+msgstr "دوای ژمارە دابنێ:"
 
 msgid "Font Color"
 msgstr "ڕەنگی خەت"
@@ -2955,22 +2955,22 @@ msgid "Footer"
 msgstr "ژێرپەڕە"
 
 msgid "Footnote and Endnote"
-msgstr "پێنووس و کۆتایینووس"
+msgstr "پەراوێز و کۆتایینووس"
 
 msgid "Footnote Reference"
-msgstr "ئاماژەی پێنووس"
+msgstr "ئاماژەی پەراوێز"
 
 msgid "Footnote Text"
-msgstr "دەقی پێنووس"
+msgstr "دەقی پەراوێز"
 
 msgid "Footnotes"
-msgstr "پێنووسەکان"
+msgstr "پەراوێزەکان"
 
 msgid "Footnotes and endnotes"
-msgstr "پێنووسەکان و کۆتایینووسەکان"
+msgstr "پەراوێزەکان و کۆتایینووسەکان"
 
 msgid "Footnotes to endnotes"
-msgstr "پێنووسەکان بۆ کۆتایینووسەکان"
+msgstr "پەراوێزەکان بۆ کۆتایینووسەکان"
 
 msgid "For which item:"
 msgstr "بۆ کام بەند:"
@@ -3481,10 +3481,10 @@ msgid "Immersive"
 msgstr "قووڵ"
 
 msgid "Immersive Reader"
-msgstr "خوێنەرەوەی قووڵ"
+msgstr "خوێنەرەوەی سەرنجڕاکێش"
 
 msgid "Immersive\nReader"
-msgstr "خوێنەرەوەی\nقووڵ"
+msgstr "خوێنەرەوەی\nسەرنجڕاکێش"
 
 msgid "Imported 1 source"
 msgstr "1 سەرچاوە هاوردەکرا"
@@ -3505,10 +3505,10 @@ msgid "In Line with Text"
 msgstr "لە هێڵ لەگەڵ دەق"
 
 msgid "In margin"
-msgstr "لە پەراوێزدا"
+msgstr "لە قەراغدا"
 
 msgid "In the margin"
-msgstr "لە پەراوێزدا"
+msgstr "لە قەراغدا"
 
 msgid "Include label and number"
 msgstr "نیشانە و ژمارە لەخۆ بگرە"
@@ -3634,7 +3634,7 @@ msgid "Insert Endnote"
 msgstr "کۆتایینووس بخەرە ناو"
 
 msgid "Insert Footnote"
-msgstr "پێنووس بخەرە ناو"
+msgstr "پەراوێز بخەرە ناو"
 
 msgid "Insert Hyperlink"
 msgstr "هایپەرلینک بخەرە ناو"
@@ -3694,7 +3694,7 @@ msgid "Insert Table"
 msgstr "خشتە بخەرە ناو"
 
 msgid "Insert Table of Authorities"
-msgstr "خشتەی دەسەلاتدارەکان بخەرە ناو"
+msgstr "خشتەی سەرچاوە یاساییەکان بخەرە ناو"
 
 msgid "Insert Table of Figures"
 msgstr "خشتەی وێنەکان بخەرە ناو"
@@ -3715,7 +3715,7 @@ msgid "Insert\nCitation"
 msgstr "خستنەناوی\nئاماژە"
 
 msgid "Insert\nFootnote"
-msgstr "خستنەناوی\nپێنووس"
+msgstr "خستنەناوی\nپەراوێز"
 
 msgid "Inserted"
 msgstr ""
@@ -3796,10 +3796,10 @@ msgid "Interface size:"
 msgstr "قەبارەی ڕووکار:"
 
 msgid "Interface theme:"
-msgstr "شێوازی ڕووکار:"
+msgstr "ڕووکار:"
 
 msgid "Interface\nTheme"
-msgstr "شێوازی\nڕووکار"
+msgstr "ڕووکار"
 
 msgid "Internet addresses as links"
 msgstr "ناونیشانەکانی ئینتەرنێت وەک بەستەر"
@@ -4084,7 +4084,7 @@ msgid "Left indent"
 msgstr "چوونەژوورەوەی چەپ"
 
 msgid "Left Margin"
-msgstr "پەراوێزی چەپ"
+msgstr "قەراغی چەپ"
 
 msgid "Left Only"
 msgstr "تەنها چەپ"
@@ -4145,7 +4145,7 @@ msgid "Letter template"
 msgstr "قاڵبی نامە"
 
 msgid "Letter-Like Symbols"
-msgstr "هێماکانەی وەک پیت"
+msgstr "هێماکانی وەک پیت"
 
 msgid "Letters"
 msgstr "پیتەکان"
@@ -4553,7 +4553,7 @@ msgid "Mirror indents"
 msgstr "چوونەژوورەوەکان ئاوێنە بکە"
 
 msgid "Mirror margins"
-msgstr "پەراوێزەکان ئاوێنە بکە"
+msgstr "قەراغەکان ئاوێنە بکە"
 
 msgid "Mirrored"
 msgstr "ئاوێنەکراو"
@@ -4679,7 +4679,7 @@ msgid "Moved from:"
 msgstr "جووڵێنرا لە:"
 
 msgid "Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely."
-msgstr "شتە جووڵێنراوەکان دەلکێن بە لایەکان و ناوەڕاستی پەڕە، پەراوێزەکان و شتەکانی تر. Alt دابگرە بۆ جووڵانی ئازاد."
+msgstr "شتە جووڵێنراوەکان دەلکێن بە لایەکان و ناوەڕاستی پەڕە، قەراغەکان و شتەکانی تر. Alt دابگرە بۆ جووڵانی ئازاد."
 
 msgid "Moved to"
 msgstr "جووڵێنرا بۆ"
@@ -4817,7 +4817,7 @@ msgid "Next Field"
 msgstr "خانەی داهاتوو"
 
 msgid "Next Footnote"
-msgstr "پێنووسی داهاتوو"
+msgstr "پەراوێزی داهاتوو"
 
 msgid "Next Record"
 msgstr "تۆماری داهاتوو"
@@ -5060,7 +5060,7 @@ msgid "Now used by {command}"
 msgstr "ئێستا لەلایەن {command} بەکاردێت"
 
 msgid "Nudge"
-msgstr "پاڵنەدان"
+msgstr "پاڵنانی کەم"
 
 msgid "Num Occurrences"
 msgstr "ژمارەی ڕوودان"
@@ -5096,7 +5096,7 @@ msgid "Number style for this level:"
 msgstr "شێوازی ژمارە بۆ ئەم ئاستە:"
 
 msgid "Number the equation; the number sits at the right margin (or type # then the number)"
-msgstr "هاوکێشەکە ژمارە بکە؛ ژمارەکە لە پەراوێزی ڕاست دادەنیشێت (یان # بنووسە پاشان ژمارەکە)"
+msgstr "هاوکێشەکە ژمارە بکە؛ ژمارەکە لە قەراغی ڕاست دادەنیشێت (یان # بنووسە پاشان ژمارەکە)"
 
 msgid "Numbering"
 msgstr "ژمارەکردن"
@@ -5421,7 +5421,7 @@ msgid "Page numbering"
 msgstr "ژمارەکردنی پەڕە"
 
 msgid "Page numbers at the right margin"
-msgstr "ژمارەکانی پەڕە لە پەراوێزی ڕاست"
+msgstr "ژمارەکانی پەڕە لە قەراغی ڕاست"
 
 msgid "Page on which a bookmarked passage falls"
 msgstr "ئەو پەڕەیەی پارچەیەکی نیشانەکراو لەسەری دەکەوێت"
@@ -5874,7 +5874,7 @@ msgid "Qatar"
 msgstr "قەتەر"
 
 msgid "Quadratic Root"
-msgstr "ڕەگی دووجا"
+msgstr "ڕەگی هاوکێشەی دووجا"
 
 msgid "Quick Access Toolbar"
 msgstr "شریتی ئامرازی دەستگەیشتنی خێرا"
@@ -6315,7 +6315,7 @@ msgid "Right indent"
 msgstr "چوونەژوورەوەی ڕاست"
 
 msgid "Right Margin"
-msgstr "پەراوێزی ڕاست"
+msgstr "قەراغی ڕاست"
 
 msgid "Right Only"
 msgstr "تەنها ڕاست"
@@ -6471,10 +6471,10 @@ msgid "Script"
 msgstr "سکریپت"
 
 msgid "Scroll ribbon left"
-msgstr "شریتی ئامرازەکان بۆ چەپ بگەڕێ"
+msgstr "شریتی ئامرازەکان بۆ چەپ بخزێنە"
 
 msgid "Scroll ribbon right"
-msgstr "شریتی ئامرازەکان بۆ ڕاست بگەڕێ"
+msgstr "شریتی ئامرازەکان بۆ ڕاست بخزێنە"
 
 msgid "Scrolling"
 msgstr ""
@@ -6543,7 +6543,7 @@ msgid "select a drawing canvas first"
 msgstr "سەرەتا کانواسی وێنەکێشانێک هەڵبژێرە"
 
 msgid "select a floating picture or shape first"
-msgstr "سەرەتا وێنەیەکی سەلکە یان شێوەیەک هەڵبژێرە"
+msgstr "سەرەتا وێنەیەکی سەرئاوکەوتوو یان شێوەیەک هەڵبژێرە"
 
 msgid "select a group first"
 msgstr "سەرەتا کۆمەڵەیەک هەڵبژێرە"
@@ -6957,7 +6957,7 @@ msgid "Shows items of equal weight as blocks in rows."
 msgstr "بەندەکانی هەمان کێش بە بلۆک لە ڕیزەکاندا پیشان دەدات."
 
 msgid "Shows overlapping ideas as overlapping circles."
-msgstr "بیرۆکەکانی سەروەری بە بازنەی سەروەر پیشان دەدات."
+msgstr "بیرۆکە بەیەکداچووەکان بە بازنەی بەیەکداچوو پیشان دەدات."
 
 msgid "Shows parts of a whole as quadrants."
 msgstr "بەشەکانی تەواوێک بە چارەک پیشان دەدات."
@@ -7107,7 +7107,7 @@ msgid "SmartArt Styles"
 msgstr "شێوازەکانی SmartArt"
 
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
-msgstr "گەڕانی نەرم و گەورەکردن، و پێڕست و دوگمەکان کە کاڵ دەبنەوە. کوژاو هەموو گۆڕانکارییەک یەکسەر پیشان دەدات."
+msgstr "خزاندنی نەرم و گەورەکردن، و پێڕست و دوگمەکان کە کاڵ دەبنەوە. کوژاو هەموو گۆڕانکارییەک یەکسەر پیشان دەدات."
 
 msgid "Soft Edge"
 msgstr "لای نەرم"
@@ -7134,7 +7134,7 @@ msgid "Sort by:"
 msgstr "ڕیزکردن بەپێی:"
 
 msgid "Sort order:"
-msgstr "ڕیزی ڕیزکردن:"
+msgstr "ڕیزبەندی ڕیزکردن:"
 
 msgid "Sort Recipients"
 msgstr "وەرگرەکان ڕیز بکە"
@@ -7242,10 +7242,10 @@ msgid "Spreadsheet Table"
 msgstr "خشتەی سپرێدشییت"
 
 msgid "Square Root"
-msgstr "ڕەگی چوارگۆشە"
+msgstr "ڕەگی دووجا"
 
 msgid "Square Root with Degree"
-msgstr "ڕەگی چوارگۆشە لەگەڵ پلە"
+msgstr "ڕەگی دووجا لەگەڵ پلە"
 
 msgid "Square Union"
 msgstr "یەکگرتنی چوارگۆشە"
@@ -7461,7 +7461,7 @@ msgid "Swahili"
 msgstr "سواحیلی"
 
 msgid "Swap footnotes and endnotes"
-msgstr "پێنووس و کۆتایینووسەکان بگۆڕە"
+msgstr "پەراوێز و کۆتایینووسەکان بگۆڕە"
 
 msgid "Swedish"
 msgstr "سویدی"
@@ -7762,7 +7762,7 @@ msgid "The document you are editing keeps the names and dates; only the saved fi
 msgstr "ئەو بەڵگەنامەیەی دەستکاری دەکەیت ناو و بەروارەکان دەپارێزێت؛ تەنها فایلە پاشەکەوتکراوەکە لێیان دەردەهێنێت."
 
 msgid "The margins don't fit on a page this size; make the margins smaller first."
-msgstr "پەراوێزەکان لە پەڕەیەکی ئەم قەبارەیەدا جێ نابن؛ سەرەتا پەراوێزەکان بچووکتر بکە."
+msgstr "قەراغەکان لە پەڕەیەکی ئەم قەبارەیەدا جێ نابن؛ سەرەتا قەراغەکان بچووکتر بکە."
 
 msgid "The measurement must be between {min} and {max}."
 msgstr "پێوانەکە دەبێت لە نێوان {min} و {max} بێت."
@@ -7798,7 +7798,7 @@ msgid "The preview could not be drawn"
 msgstr ""
 
 msgid "The printer, two-sided printing and pages per sheet are chosen in that dialog."
-msgstr "چاپکەر، چاپکردنی دوولایەنە و پەڕەی هەر پەڕەیەک لەو پەنجەرەیەدا هەڵدەبژێردرێن."
+msgstr "چاپکەر، چاپکردنی دوولایەنە و ژمارەی پەڕە لە هەر گەڵایەکدا لەو پەنجەرەیەدا هەڵدەبژێردرێن."
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "ئەو خانەیەی پێڕستی وەرگرەکان کە هەر بەشێکی بلۆکی ناونیشان و دێڕی سڵاوکردن پڕ دەکاتەوە."
@@ -8018,7 +8018,7 @@ msgid "Top Left Cell"
 msgstr "خانەی سەرەوەی چەپ"
 
 msgid "Top Margin"
-msgstr "پەراوێزی سەرەوە"
+msgstr "قەراغی سەرەوە"
 
 msgid "Top of Page"
 msgstr "سەرەوەی پەڕە"
@@ -8254,10 +8254,10 @@ msgid "unknown decorative text style `{id}`"
 msgstr ""
 
 msgid "Unlink Fields"
-msgstr "بەستەری خانەکان بکەرەوە"
+msgstr "لابردنی بەستەری خانەکان"
 
 msgid "Unlink\nCitations"
-msgstr "بەستەرنەکردنەوەی\nئاماژەکان"
+msgstr "لابردنی بەستەری\nئاماژەکان"
 
 msgid "Unlock Fields"
 msgstr "خانەکان بکەرەوە"

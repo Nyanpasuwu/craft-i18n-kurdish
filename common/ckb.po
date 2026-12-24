@@ -47,7 +47,7 @@ msgid "Absolute Colorimetric"
 msgstr "ڕەنگپێوەری ڕەها"
 
 msgid "Accented Edges"
-msgstr "لایە جەختکراوەکان"
+msgstr "لێوارە جەختکراوەکان"
 
 msgid "Accessibility"
 msgstr "دەستگەیشتن"
@@ -68,7 +68,7 @@ msgid "Actual Size"
 msgstr "قەبارەی ڕاستەقینە"
 
 msgid "Adaptive"
-msgstr "خۆگونجێن"
+msgstr "خۆگونجێنەر"
 
 msgid "Add"
 msgstr "زیادکردن"
@@ -1046,7 +1046,7 @@ msgid "Dotted"
 msgstr "خاڵخاڵی"
 
 msgid "Double-click"
-msgstr "دوو کلیک"
+msgstr "دوو جار کلیک"
 
 msgid "Down"
 msgstr "خوارەوە"
@@ -1067,16 +1067,16 @@ msgid "Drop Shadow…"
 msgstr "سێبەری داکەوتوو…"
 
 msgid "Duplicate"
-msgstr "لێکچووکردن"
+msgstr "دووپاتکردنەوە"
 
 msgid "Duplicate Layer"
-msgstr "چین لێکچوو بکە"
+msgstr "چین دووپات بکە"
 
 msgid "Duplicate…"
-msgstr "لێکچووکردن…"
+msgstr "دووپاتکردنەوە…"
 
 msgid "Duplication"
-msgstr "لێکچووکردن"
+msgstr "دووپاتکردنەوە"
 
 msgid "Duration"
 msgstr "ماوە"
@@ -1733,7 +1733,7 @@ msgid "Interface language"
 msgstr "زمانی ڕووکار"
 
 msgid "Interface Theme"
-msgstr "شێوازی ڕووکار"
+msgstr "ڕووکار"
 
 msgid "Interlaced"
 msgstr "ئینتەرلەیس"
@@ -1862,7 +1862,7 @@ msgid "Layout:"
 msgstr "شێوەڕێکخستن:"
 
 msgid "Leading"
-msgstr "پێشەڕەوی"
+msgstr "بۆشایی دێڕەکان"
 
 msgid "Left"
 msgstr "چەپ"
@@ -2054,7 +2054,7 @@ msgid "Magnification"
 msgstr "گەورەکردن"
 
 msgid "Margins"
-msgstr "پەراوێزەکان"
+msgstr "قەراغی لاپەڕە"
 
 msgid "Mask"
 msgstr "ماسک"
@@ -2447,10 +2447,10 @@ msgid "Oval"
 msgstr "خڕۆکە"
 
 msgid "Overlap:"
-msgstr "سەروەری:"
+msgstr "بەیەکداچوون:"
 
 msgid "Overlay"
-msgstr "سەروەر"
+msgstr "چینەسەر"
 
 msgid "Package…"
 msgstr "پاکێج…"
@@ -2696,7 +2696,7 @@ msgid "Profile"
 msgstr "پرۆفایل"
 
 msgid "Progressive"
-msgstr "بەرەکەوتوو"
+msgstr "قۆناغی"
 
 msgid "Proof Setup"
 msgstr "ڕێکخستنی پشکنین"
@@ -2795,7 +2795,7 @@ msgid "Red"
 msgstr "سوور"
 
 msgid "Redo"
-msgstr "دووبارەکردنەوە"
+msgstr "گەڕانەوە"
 
 msgid "Reduce Noise"
 msgstr "نۆیز کەم بکەرەوە"
